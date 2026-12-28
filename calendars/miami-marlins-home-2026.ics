@@ -1,0 +1,1710 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+PRODID:-//GameTimez//Sports Calendars//EN
+X-WR-CALNAME:GameTimez - Miami Marlins Home Games 2026
+X-WR-TIMEZONE:America/New_York
+X-WR-CALDESC:Miami Marlins 2026 regular-season home games only.
+BEGIN:VEVENT
+UID:marlins-home-2026-823893@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Colorado Rockies
+DESCRIPTION:Colorado Rockies at Miami Marlins.\nRegular Season at loanDepo
+ t park.\nHome-games-only calendar. Confirm promotions\, gates\, and broad
+ cast during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sc
+ hedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydra
+ te=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260327T231000Z
+DTEND:20260328T022000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Colorado Rockies
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823892@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Colorado Rockies
+DESCRIPTION:Colorado Rockies at Miami Marlins.\nRegular Season at loanDepo
+ t park.\nHome-games-only calendar. Confirm promotions\, gates\, and broad
+ cast during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sc
+ hedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydra
+ te=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260328T201000Z
+DTEND:20260328T232000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Colorado Rockies
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823891@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Colorado Rockies
+DESCRIPTION:Colorado Rockies at Miami Marlins.\nRegular Season at loanDepo
+ t park.\nHome-games-only calendar. Confirm promotions\, gates\, and broad
+ cast during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sc
+ hedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydra
+ te=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260329T174000Z
+DTEND:20260329T205000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Colorado Rockies
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823890@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Chicago White Sox
+DESCRIPTION:Chicago White Sox at Miami Marlins.\nRegular Season at loanDep
+ ot park.\nHome-games-only calendar. Confirm promotions\, gates\, and broa
+ dcast during series week.\nSource feed: https://statsapi.mlb.com/api/v1/s
+ chedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydr
+ ate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260330T224000Z
+DTEND:20260331T015000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Chicago White Sox
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823888@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Chicago White Sox
+DESCRIPTION:Chicago White Sox at Miami Marlins.\nRegular Season at loanDep
+ ot park.\nHome-games-only calendar. Confirm promotions\, gates\, and broa
+ dcast during series week.\nSource feed: https://statsapi.mlb.com/api/v1/s
+ chedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydr
+ ate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260331T224000Z
+DTEND:20260401T015000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Chicago White Sox
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823889@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Chicago White Sox
+DESCRIPTION:Chicago White Sox at Miami Marlins.\nRegular Season at loanDep
+ ot park.\nHome-games-only calendar. Confirm promotions\, gates\, and broa
+ dcast during series week.\nSource feed: https://statsapi.mlb.com/api/v1/s
+ chedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydr
+ ate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260401T171000Z
+DTEND:20260401T202000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Chicago White Sox
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823886@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Cincinnati Reds
+DESCRIPTION:Cincinnati Reds at Miami Marlins.\nRegular Season at loanDepot
+  park.\nHome-games-only calendar. Confirm promotions\, gates\, and broadc
+ ast during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sch
+ edule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydrat
+ e=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260406T224000Z
+DTEND:20260407T015000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Cincinnati Reds
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823887@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Cincinnati Reds
+DESCRIPTION:Cincinnati Reds at Miami Marlins.\nRegular Season at loanDepot
+  park.\nHome-games-only calendar. Confirm promotions\, gates\, and broadc
+ ast during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sch
+ edule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydrat
+ e=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260407T224000Z
+DTEND:20260408T015000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Cincinnati Reds
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823885@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Cincinnati Reds
+DESCRIPTION:Cincinnati Reds at Miami Marlins.\nRegular Season at loanDepot
+  park.\nHome-games-only calendar. Confirm promotions\, gates\, and broadc
+ ast during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sch
+ edule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydrat
+ e=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260408T224000Z
+DTEND:20260409T015000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Cincinnati Reds
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823884@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Cincinnati Reds
+DESCRIPTION:Cincinnati Reds at Miami Marlins.\nRegular Season at loanDepot
+  park.\nHome-games-only calendar. Confirm promotions\, gates\, and broadc
+ ast during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sch
+ edule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydrat
+ e=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260409T161000Z
+DTEND:20260409T192000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Cincinnati Reds
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823883@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Milwaukee Brewers
+DESCRIPTION:Milwaukee Brewers at Miami Marlins.\nRegular Season at loanDep
+ ot park.\nHome-games-only calendar. Confirm promotions\, gates\, and broa
+ dcast during series week.\nSource feed: https://statsapi.mlb.com/api/v1/s
+ chedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydr
+ ate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260417T231000Z
+DTEND:20260418T022000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Milwaukee Brewers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823882@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Milwaukee Brewers
+DESCRIPTION:Milwaukee Brewers at Miami Marlins.\nRegular Season at loanDep
+ ot park.\nHome-games-only calendar. Confirm promotions\, gates\, and broa
+ dcast during series week.\nSource feed: https://statsapi.mlb.com/api/v1/s
+ chedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydr
+ ate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260418T201000Z
+DTEND:20260418T232000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Milwaukee Brewers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823881@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Milwaukee Brewers
+DESCRIPTION:Milwaukee Brewers at Miami Marlins.\nRegular Season at loanDep
+ ot park.\nHome-games-only calendar. Confirm promotions\, gates\, and broa
+ dcast during series week.\nSource feed: https://statsapi.mlb.com/api/v1/s
+ chedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydr
+ ate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260419T174000Z
+DTEND:20260419T205000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Milwaukee Brewers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823879@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: St. Louis Cardinals
+DESCRIPTION:St. Louis Cardinals at Miami Marlins.\nRegular Season at loanD
+ epot park.\nHome-games-only calendar. Confirm promotions\, gates\, and br
+ oadcast during series week.\nSource feed: https://statsapi.mlb.com/api/v1
+ /schedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hy
+ drate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260420T224000Z
+DTEND:20260421T015000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: St. Louis Cardinals
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823880@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: St. Louis Cardinals
+DESCRIPTION:St. Louis Cardinals at Miami Marlins.\nRegular Season at loanD
+ epot park.\nHome-games-only calendar. Confirm promotions\, gates\, and br
+ oadcast during series week.\nSource feed: https://statsapi.mlb.com/api/v1
+ /schedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hy
+ drate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260421T224000Z
+DTEND:20260422T015000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: St. Louis Cardinals
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823878@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: St. Louis Cardinals
+DESCRIPTION:St. Louis Cardinals at Miami Marlins.\nRegular Season at loanD
+ epot park.\nHome-games-only calendar. Confirm promotions\, gates\, and br
+ oadcast during series week.\nSource feed: https://statsapi.mlb.com/api/v1
+ /schedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hy
+ drate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260422T161000Z
+DTEND:20260422T192000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: St. Louis Cardinals
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823877@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Philadelphia Phillies
+DESCRIPTION:Philadelphia Phillies at Miami Marlins.\nRegular Season at loa
+ nDepot park.\nHome-games-only calendar. Confirm promotions\, gates\, and 
+ broadcast during series week.\nSource feed: https://statsapi.mlb.com/api/
+ v1/schedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&
+ hydrate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260501T231000Z
+DTEND:20260502T022000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Philadelphia Phillies
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823876@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Philadelphia Phillies
+DESCRIPTION:Philadelphia Phillies at Miami Marlins.\nRegular Season at loa
+ nDepot park.\nHome-games-only calendar. Confirm promotions\, gates\, and 
+ broadcast during series week.\nSource feed: https://statsapi.mlb.com/api/
+ v1/schedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&
+ hydrate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260502T201000Z
+DTEND:20260502T232000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Philadelphia Phillies
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823875@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Philadelphia Phillies
+DESCRIPTION:Philadelphia Phillies at Miami Marlins.\nRegular Season at loa
+ nDepot park.\nHome-games-only calendar. Confirm promotions\, gates\, and 
+ broadcast during series week.\nSource feed: https://statsapi.mlb.com/api/
+ v1/schedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&
+ hydrate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260503T174000Z
+DTEND:20260503T205000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Philadelphia Phillies
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823874@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Philadelphia Phillies
+DESCRIPTION:Philadelphia Phillies at Miami Marlins.\nRegular Season at loa
+ nDepot park.\nHome-games-only calendar. Confirm promotions\, gates\, and 
+ broadcast during series week.\nSource feed: https://statsapi.mlb.com/api/
+ v1/schedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&
+ hydrate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260504T224000Z
+DTEND:20260505T015000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Philadelphia Phillies
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823873@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Baltimore Orioles
+DESCRIPTION:Baltimore Orioles at Miami Marlins.\nRegular Season at loanDep
+ ot park.\nHome-games-only calendar. Confirm promotions\, gates\, and broa
+ dcast during series week.\nSource feed: https://statsapi.mlb.com/api/v1/s
+ chedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydr
+ ate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260505T224000Z
+DTEND:20260506T015000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Baltimore Orioles
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823872@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Baltimore Orioles
+DESCRIPTION:Baltimore Orioles at Miami Marlins.\nRegular Season at loanDep
+ ot park.\nHome-games-only calendar. Confirm promotions\, gates\, and broa
+ dcast during series week.\nSource feed: https://statsapi.mlb.com/api/v1/s
+ chedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydr
+ ate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260506T224000Z
+DTEND:20260507T015000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Baltimore Orioles
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823870@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Baltimore Orioles
+DESCRIPTION:Baltimore Orioles at Miami Marlins.\nRegular Season at loanDep
+ ot park.\nHome-games-only calendar. Confirm promotions\, gates\, and broa
+ dcast during series week.\nSource feed: https://statsapi.mlb.com/api/v1/s
+ chedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydr
+ ate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260507T224000Z
+DTEND:20260508T015000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Baltimore Orioles
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823871@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Washington Nationals
+DESCRIPTION:Washington Nationals at Miami Marlins.\nRegular Season at loan
+ Depot park.\nHome-games-only calendar. Confirm promotions\, gates\, and b
+ roadcast during series week.\nSource feed: https://statsapi.mlb.com/api/v
+ 1/schedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&h
+ ydrate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260508T231000Z
+DTEND:20260509T022000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Washington Nationals
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823869@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Washington Nationals
+DESCRIPTION:Washington Nationals at Miami Marlins.\nRegular Season at loan
+ Depot park.\nHome-games-only calendar. Confirm promotions\, gates\, and b
+ roadcast during series week.\nSource feed: https://statsapi.mlb.com/api/v
+ 1/schedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&h
+ ydrate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260509T201000Z
+DTEND:20260509T232000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Washington Nationals
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823868@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Washington Nationals
+DESCRIPTION:Washington Nationals at Miami Marlins.\nRegular Season at loan
+ Depot park.\nHome-games-only calendar. Confirm promotions\, gates\, and b
+ roadcast during series week.\nSource feed: https://statsapi.mlb.com/api/v
+ 1/schedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&h
+ ydrate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260510T161500Z
+DTEND:20260510T192500Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Washington Nationals
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823867@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Atlanta Braves
+DESCRIPTION:Atlanta Braves at Miami Marlins.\nRegular Season at loanDepot 
+ park.\nHome-games-only calendar. Confirm promotions\, gates\, and broadca
+ st during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sche
+ dule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydrate
+ =team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260518T224000Z
+DTEND:20260519T015000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Atlanta Braves
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823865@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Atlanta Braves
+DESCRIPTION:Atlanta Braves at Miami Marlins.\nRegular Season at loanDepot 
+ park.\nHome-games-only calendar. Confirm promotions\, gates\, and broadca
+ st during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sche
+ dule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydrate
+ =team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260519T201000Z
+DTEND:20260519T232000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Atlanta Braves
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823866@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Atlanta Braves
+DESCRIPTION:Atlanta Braves at Miami Marlins.\nRegular Season at loanDepot 
+ park.\nHome-games-only calendar. Confirm promotions\, gates\, and broadca
+ st during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sche
+ dule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydrate
+ =team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260520T224000Z
+DTEND:20260521T015000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Atlanta Braves
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823864@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Atlanta Braves
+DESCRIPTION:Atlanta Braves at Miami Marlins.\nRegular Season at loanDepot 
+ park.\nHome-games-only calendar. Confirm promotions\, gates\, and broadca
+ st during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sche
+ dule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydrate
+ =team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260521T224000Z
+DTEND:20260522T015000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Atlanta Braves
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823863@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: New York Mets
+DESCRIPTION:New York Mets at Miami Marlins.\nRegular Season at loanDepot p
+ ark.\nHome-games-only calendar. Confirm promotions\, gates\, and broadcas
+ t during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sched
+ ule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydrate=
+ team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260522T231000Z
+DTEND:20260523T022000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: New York Mets
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823862@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: New York Mets
+DESCRIPTION:New York Mets at Miami Marlins.\nRegular Season at loanDepot p
+ ark.\nHome-games-only calendar. Confirm promotions\, gates\, and broadcas
+ t during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sched
+ ule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydrate=
+ team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260523T201000Z
+DTEND:20260523T232000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: New York Mets
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823861@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: New York Mets
+DESCRIPTION:New York Mets at Miami Marlins.\nRegular Season at loanDepot p
+ ark.\nHome-games-only calendar. Confirm promotions\, gates\, and broadcas
+ t during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sched
+ ule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydrate=
+ team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260524T174000Z
+DTEND:20260524T205000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: New York Mets
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823860@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Tampa Bay Rays
+DESCRIPTION:Tampa Bay Rays at Miami Marlins.\nRegular Season at loanDepot 
+ park.\nHome-games-only calendar. Confirm promotions\, gates\, and broadca
+ st during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sche
+ dule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydrate
+ =team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260605T231000Z
+DTEND:20260606T022000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Tampa Bay Rays
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823859@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Tampa Bay Rays
+DESCRIPTION:Tampa Bay Rays at Miami Marlins.\nRegular Season at loanDepot 
+ park.\nHome-games-only calendar. Confirm promotions\, gates\, and broadca
+ st during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sche
+ dule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydrate
+ =team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260606T201000Z
+DTEND:20260606T232000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Tampa Bay Rays
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823857@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Tampa Bay Rays
+DESCRIPTION:Tampa Bay Rays at Miami Marlins.\nRegular Season at loanDepot 
+ park.\nHome-games-only calendar. Confirm promotions\, gates\, and broadca
+ st during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sche
+ dule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydrate
+ =team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260607T174000Z
+DTEND:20260607T205000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Tampa Bay Rays
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823858@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Arizona Diamondbacks
+DESCRIPTION:Arizona Diamondbacks at Miami Marlins.\nRegular Season at loan
+ Depot park.\nHome-games-only calendar. Confirm promotions\, gates\, and b
+ roadcast during series week.\nSource feed: https://statsapi.mlb.com/api/v
+ 1/schedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&h
+ ydrate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260609T224000Z
+DTEND:20260610T015000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Arizona Diamondbacks
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823856@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Arizona Diamondbacks
+DESCRIPTION:Arizona Diamondbacks at Miami Marlins.\nRegular Season at loan
+ Depot park.\nHome-games-only calendar. Confirm promotions\, gates\, and b
+ roadcast during series week.\nSource feed: https://statsapi.mlb.com/api/v
+ 1/schedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&h
+ ydrate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260610T224000Z
+DTEND:20260611T015000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Arizona Diamondbacks
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823855@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Arizona Diamondbacks
+DESCRIPTION:Arizona Diamondbacks at Miami Marlins.\nRegular Season at loan
+ Depot park.\nHome-games-only calendar. Confirm promotions\, gates\, and b
+ roadcast during series week.\nSource feed: https://statsapi.mlb.com/api/v
+ 1/schedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&h
+ ydrate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260611T171000Z
+DTEND:20260611T202000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Arizona Diamondbacks
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823853@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: San Francisco Giants
+DESCRIPTION:San Francisco Giants at Miami Marlins.\nRegular Season at loan
+ Depot park.\nHome-games-only calendar. Confirm promotions\, gates\, and b
+ roadcast during series week.\nSource feed: https://statsapi.mlb.com/api/v
+ 1/schedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&h
+ ydrate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260619T231000Z
+DTEND:20260620T022000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: San Francisco Giants
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823854@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: San Francisco Giants
+DESCRIPTION:San Francisco Giants at Miami Marlins.\nRegular Season at loan
+ Depot park.\nHome-games-only calendar. Confirm promotions\, gates\, and b
+ roadcast during series week.\nSource feed: https://statsapi.mlb.com/api/v
+ 1/schedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&h
+ ydrate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260620T201000Z
+DTEND:20260620T232000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: San Francisco Giants
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823852@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: San Francisco Giants
+DESCRIPTION:San Francisco Giants at Miami Marlins.\nRegular Season at loan
+ Depot park.\nHome-games-only calendar. Confirm promotions\, gates\, and b
+ roadcast during series week.\nSource feed: https://statsapi.mlb.com/api/v
+ 1/schedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&h
+ ydrate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260621T174000Z
+DTEND:20260621T205000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: San Francisco Giants
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823851@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Texas Rangers
+DESCRIPTION:Texas Rangers at Miami Marlins.\nRegular Season at loanDepot p
+ ark.\nHome-games-only calendar. Confirm promotions\, gates\, and broadcas
+ t during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sched
+ ule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydrate=
+ team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260622T224000Z
+DTEND:20260623T015000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Texas Rangers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823849@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Texas Rangers
+DESCRIPTION:Texas Rangers at Miami Marlins.\nRegular Season at loanDepot p
+ ark.\nHome-games-only calendar. Confirm promotions\, gates\, and broadcas
+ t during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sched
+ ule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydrate=
+ team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260623T224000Z
+DTEND:20260624T015000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Texas Rangers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823850@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Texas Rangers
+DESCRIPTION:Texas Rangers at Miami Marlins.\nRegular Season at loanDepot p
+ ark.\nHome-games-only calendar. Confirm promotions\, gates\, and broadcas
+ t during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sched
+ ule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydrate=
+ team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260624T161000Z
+DTEND:20260624T192000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Texas Rangers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823847@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Seattle Mariners
+DESCRIPTION:Seattle Mariners at Miami Marlins.\nRegular Season at loanDepo
+ t park.\nHome-games-only calendar. Confirm promotions\, gates\, and broad
+ cast during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sc
+ hedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydra
+ te=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260707T224000Z
+DTEND:20260708T015000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Seattle Mariners
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823848@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Seattle Mariners
+DESCRIPTION:Seattle Mariners at Miami Marlins.\nRegular Season at loanDepo
+ t park.\nHome-games-only calendar. Confirm promotions\, gates\, and broad
+ cast during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sc
+ hedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydra
+ te=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260708T224000Z
+DTEND:20260709T015000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Seattle Mariners
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823846@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Seattle Mariners
+DESCRIPTION:Seattle Mariners at Miami Marlins.\nRegular Season at loanDepo
+ t park.\nHome-games-only calendar. Confirm promotions\, gates\, and broad
+ cast during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sc
+ hedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydra
+ te=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260709T224000Z
+DTEND:20260710T015000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Seattle Mariners
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823845@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Cleveland Guardians
+DESCRIPTION:Cleveland Guardians at Miami Marlins.\nRegular Season at loanD
+ epot park.\nHome-games-only calendar. Confirm promotions\, gates\, and br
+ oadcast during series week.\nSource feed: https://statsapi.mlb.com/api/v1
+ /schedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hy
+ drate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260710T231000Z
+DTEND:20260711T022000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Cleveland Guardians
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823844@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Cleveland Guardians
+DESCRIPTION:Cleveland Guardians at Miami Marlins.\nRegular Season at loanD
+ epot park.\nHome-games-only calendar. Confirm promotions\, gates\, and br
+ oadcast during series week.\nSource feed: https://statsapi.mlb.com/api/v1
+ /schedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hy
+ drate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260711T201000Z
+DTEND:20260711T232000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Cleveland Guardians
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823842@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Cleveland Guardians
+DESCRIPTION:Cleveland Guardians at Miami Marlins.\nRegular Season at loanD
+ epot park.\nHome-games-only calendar. Confirm promotions\, gates\, and br
+ oadcast during series week.\nSource feed: https://statsapi.mlb.com/api/v1
+ /schedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hy
+ drate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260712T174000Z
+DTEND:20260712T205000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Cleveland Guardians
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823843@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: San Diego Padres
+DESCRIPTION:San Diego Padres at Miami Marlins.\nRegular Season at loanDepo
+ t park.\nHome-games-only calendar. Confirm promotions\, gates\, and broad
+ cast during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sc
+ hedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydra
+ te=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260724T231000Z
+DTEND:20260725T022000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: San Diego Padres
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823841@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: San Diego Padres
+DESCRIPTION:San Diego Padres at Miami Marlins.\nRegular Season at loanDepo
+ t park.\nHome-games-only calendar. Confirm promotions\, gates\, and broad
+ cast during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sc
+ hedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydra
+ te=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260725T201000Z
+DTEND:20260725T232000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: San Diego Padres
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823840@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: San Diego Padres
+DESCRIPTION:San Diego Padres at Miami Marlins.\nRegular Season at loanDepo
+ t park.\nHome-games-only calendar. Confirm promotions\, gates\, and broad
+ cast during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sc
+ hedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydra
+ te=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260726T174000Z
+DTEND:20260726T205000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: San Diego Padres
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823839@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Philadelphia Phillies
+DESCRIPTION:Philadelphia Phillies at Miami Marlins.\nRegular Season at loa
+ nDepot park.\nHome-games-only calendar. Confirm promotions\, gates\, and 
+ broadcast during series week.\nSource feed: https://statsapi.mlb.com/api/
+ v1/schedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&
+ hydrate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260727T224000Z
+DTEND:20260728T015000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Philadelphia Phillies
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823838@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Philadelphia Phillies
+DESCRIPTION:Philadelphia Phillies at Miami Marlins.\nRegular Season at loa
+ nDepot park.\nHome-games-only calendar. Confirm promotions\, gates\, and 
+ broadcast during series week.\nSource feed: https://statsapi.mlb.com/api/
+ v1/schedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&
+ hydrate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260728T224000Z
+DTEND:20260729T015000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Philadelphia Phillies
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823837@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Philadelphia Phillies
+DESCRIPTION:Philadelphia Phillies at Miami Marlins.\nRegular Season at loa
+ nDepot park.\nHome-games-only calendar. Confirm promotions\, gates\, and 
+ broadcast during series week.\nSource feed: https://statsapi.mlb.com/api/
+ v1/schedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&
+ hydrate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260729T161000Z
+DTEND:20260729T192000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Philadelphia Phillies
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823836@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Los Angeles Angels
+DESCRIPTION:Los Angeles Angels at Miami Marlins.\nRegular Season at loanDe
+ pot park.\nHome-games-only calendar. Confirm promotions\, gates\, and bro
+ adcast during series week.\nSource feed: https://statsapi.mlb.com/api/v1/
+ schedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hyd
+ rate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260807T231000Z
+DTEND:20260808T022000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Los Angeles Angels
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823834@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Los Angeles Angels
+DESCRIPTION:Los Angeles Angels at Miami Marlins.\nRegular Season at loanDe
+ pot park.\nHome-games-only calendar. Confirm promotions\, gates\, and bro
+ adcast during series week.\nSource feed: https://statsapi.mlb.com/api/v1/
+ schedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hyd
+ rate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260808T201000Z
+DTEND:20260808T232000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Los Angeles Angels
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823835@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Los Angeles Angels
+DESCRIPTION:Los Angeles Angels at Miami Marlins.\nRegular Season at loanDe
+ pot park.\nHome-games-only calendar. Confirm promotions\, gates\, and bro
+ adcast during series week.\nSource feed: https://statsapi.mlb.com/api/v1/
+ schedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hyd
+ rate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260809T174000Z
+DTEND:20260809T205000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Los Angeles Angels
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823832@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Pittsburgh Pirates
+DESCRIPTION:Pittsburgh Pirates at Miami Marlins.\nRegular Season at loanDe
+ pot park.\nHome-games-only calendar. Confirm promotions\, gates\, and bro
+ adcast during series week.\nSource feed: https://statsapi.mlb.com/api/v1/
+ schedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hyd
+ rate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260811T224000Z
+DTEND:20260812T015000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Pittsburgh Pirates
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823833@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Pittsburgh Pirates
+DESCRIPTION:Pittsburgh Pirates at Miami Marlins.\nRegular Season at loanDe
+ pot park.\nHome-games-only calendar. Confirm promotions\, gates\, and bro
+ adcast during series week.\nSource feed: https://statsapi.mlb.com/api/v1/
+ schedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hyd
+ rate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260812T224000Z
+DTEND:20260813T015000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Pittsburgh Pirates
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823829@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Pittsburgh Pirates
+DESCRIPTION:Pittsburgh Pirates at Miami Marlins.\nRegular Season at loanDe
+ pot park.\nHome-games-only calendar. Confirm promotions\, gates\, and bro
+ adcast during series week.\nSource feed: https://statsapi.mlb.com/api/v1/
+ schedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hyd
+ rate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260813T171000Z
+DTEND:20260813T202000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Pittsburgh Pirates
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823830@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Washington Nationals
+DESCRIPTION:Washington Nationals at Miami Marlins.\nRegular Season at loan
+ Depot park.\nHome-games-only calendar. Confirm promotions\, gates\, and b
+ roadcast during series week.\nSource feed: https://statsapi.mlb.com/api/v
+ 1/schedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&h
+ ydrate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260821T231000Z
+DTEND:20260822T022000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Washington Nationals
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823831@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Washington Nationals
+DESCRIPTION:Washington Nationals at Miami Marlins.\nRegular Season at loan
+ Depot park.\nHome-games-only calendar. Confirm promotions\, gates\, and b
+ roadcast during series week.\nSource feed: https://statsapi.mlb.com/api/v
+ 1/schedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&h
+ ydrate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260822T201000Z
+DTEND:20260822T232000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Washington Nationals
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823827@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Washington Nationals
+DESCRIPTION:Washington Nationals at Miami Marlins.\nRegular Season at loan
+ Depot park.\nHome-games-only calendar. Confirm promotions\, gates\, and b
+ roadcast during series week.\nSource feed: https://statsapi.mlb.com/api/v
+ 1/schedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&h
+ ydrate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260823T174000Z
+DTEND:20260823T205000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Washington Nationals
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823828@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Boston Red Sox
+DESCRIPTION:Boston Red Sox at Miami Marlins.\nRegular Season at loanDepot 
+ park.\nHome-games-only calendar. Confirm promotions\, gates\, and broadca
+ st during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sche
+ dule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydrate
+ =team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260824T224000Z
+DTEND:20260825T015000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Boston Red Sox
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823826@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Boston Red Sox
+DESCRIPTION:Boston Red Sox at Miami Marlins.\nRegular Season at loanDepot 
+ park.\nHome-games-only calendar. Confirm promotions\, gates\, and broadca
+ st during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sche
+ dule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydrate
+ =team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260825T224000Z
+DTEND:20260826T015000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Boston Red Sox
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823825@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Boston Red Sox
+DESCRIPTION:Boston Red Sox at Miami Marlins.\nRegular Season at loanDepot 
+ park.\nHome-games-only calendar. Confirm promotions\, gates\, and broadca
+ st during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sche
+ dule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydrate
+ =team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260826T224000Z
+DTEND:20260827T015000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Boston Red Sox
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823824@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Chicago Cubs
+DESCRIPTION:Chicago Cubs at Miami Marlins.\nRegular Season at loanDepot pa
+ rk.\nHome-games-only calendar. Confirm promotions\, gates\, and broadcast
+  during series week.\nSource feed: https://statsapi.mlb.com/api/v1/schedu
+ le?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydrate=t
+ eam\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260904T231000Z
+DTEND:20260905T022000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Chicago Cubs
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823823@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Chicago Cubs
+DESCRIPTION:Chicago Cubs at Miami Marlins.\nRegular Season at loanDepot pa
+ rk.\nHome-games-only calendar. Confirm promotions\, gates\, and broadcast
+  during series week.\nSource feed: https://statsapi.mlb.com/api/v1/schedu
+ le?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydrate=t
+ eam\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260905T201000Z
+DTEND:20260905T232000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Chicago Cubs
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823822@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Chicago Cubs
+DESCRIPTION:Chicago Cubs at Miami Marlins.\nRegular Season at loanDepot pa
+ rk.\nHome-games-only calendar. Confirm promotions\, gates\, and broadcast
+  during series week.\nSource feed: https://statsapi.mlb.com/api/v1/schedu
+ le?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydrate=t
+ eam\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260906T174000Z
+DTEND:20260906T205000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Chicago Cubs
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823820@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: New York Mets
+DESCRIPTION:New York Mets at Miami Marlins.\nRegular Season at loanDepot p
+ ark.\nHome-games-only calendar. Confirm promotions\, gates\, and broadcas
+ t during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sched
+ ule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydrate=
+ team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260907T171000Z
+DTEND:20260907T202000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: New York Mets
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823821@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: New York Mets
+DESCRIPTION:New York Mets at Miami Marlins.\nRegular Season at loanDepot p
+ ark.\nHome-games-only calendar. Confirm promotions\, gates\, and broadcas
+ t during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sched
+ ule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydrate=
+ team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260908T224000Z
+DTEND:20260909T015000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: New York Mets
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823818@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: New York Mets
+DESCRIPTION:New York Mets at Miami Marlins.\nRegular Season at loanDepot p
+ ark.\nHome-games-only calendar. Confirm promotions\, gates\, and broadcas
+ t during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sched
+ ule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydrate=
+ team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260909T224000Z
+DTEND:20260910T015000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: New York Mets
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823817@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Los Angeles Dodgers
+DESCRIPTION:Los Angeles Dodgers at Miami Marlins.\nRegular Season at loanD
+ epot park.\nHome-games-only calendar. Confirm promotions\, gates\, and br
+ oadcast during series week.\nSource feed: https://statsapi.mlb.com/api/v1
+ /schedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hy
+ drate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260911T231000Z
+DTEND:20260912T022000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Los Angeles Dodgers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823819@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Los Angeles Dodgers
+DESCRIPTION:Los Angeles Dodgers at Miami Marlins.\nRegular Season at loanD
+ epot park.\nHome-games-only calendar. Confirm promotions\, gates\, and br
+ oadcast during series week.\nSource feed: https://statsapi.mlb.com/api/v1
+ /schedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hy
+ drate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260912T201000Z
+DTEND:20260912T232000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Los Angeles Dodgers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823815@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Los Angeles Dodgers
+DESCRIPTION:Los Angeles Dodgers at Miami Marlins.\nRegular Season at loanD
+ epot park.\nHome-games-only calendar. Confirm promotions\, gates\, and br
+ oadcast during series week.\nSource feed: https://statsapi.mlb.com/api/v1
+ /schedule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hy
+ drate=team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260913T174000Z
+DTEND:20260913T205000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Los Angeles Dodgers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823816@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Atlanta Braves
+DESCRIPTION:Atlanta Braves at Miami Marlins.\nRegular Season at loanDepot 
+ park.\nHome-games-only calendar. Confirm promotions\, gates\, and broadca
+ st during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sche
+ dule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydrate
+ =team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260925T231000Z
+DTEND:20260926T022000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Atlanta Braves
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823813@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Atlanta Braves
+DESCRIPTION:Atlanta Braves at Miami Marlins.\nRegular Season at loanDepot 
+ park.\nHome-games-only calendar. Confirm promotions\, gates\, and broadca
+ st during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sche
+ dule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydrate
+ =team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260926T201000Z
+DTEND:20260926T232000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Atlanta Braves
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marlins-home-2026-823814@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Marlins home: Atlanta Braves
+DESCRIPTION:Atlanta Braves at Miami Marlins.\nRegular Season at loanDepot 
+ park.\nHome-games-only calendar. Confirm promotions\, gates\, and broadca
+ st during series week.\nSource feed: https://statsapi.mlb.com/api/v1/sche
+ dule?sportId=1&teamId=146&startDate=2026-03-26&endDate=2026-10-31&hydrate
+ =team\,venue
+LOCATION:loanDepot park
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260927T191000Z
+DTEND:20260927T222000Z
+URL:https://www.mlb.com/marlins/schedule
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Marlins home: Atlanta Braves
+END:VALARM
+END:VEVENT
+END:VCALENDAR

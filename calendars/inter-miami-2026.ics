@@ -1,0 +1,790 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+PRODID:-//GameTimez//Sports Calendars//EN
+X-WR-CALNAME:GameTimez - Inter Miami 2026
+X-WR-TIMEZONE:America/New_York
+X-WR-CALDESC:Inter Miami CF 2026 match calendar from the official club schedule.
+BEGIN:VEVENT
+UID:inter-miami-2026-inter-miami-cf-at-lafc-2026-02-21@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Inter Miami: Inter Miami CF at LAFC
+DESCRIPTION:Inter Miami CF at LAFC.\nKickoff: 9:30 PM ET. Dates and times 
+ are subject to change.\nConfirm broadcast and kickoff changes during matc
+ h week.\nOfficial schedule page: https://www.intermiamicf.com/schedule/\n
+ Official printable schedule image: https://images.mlssoccer.com/image/upl
+ oad/v1773693287/assets/mia/0016-IMCF_-_2026_Schedule_316x9-Mar03_1_j2qfhm
+ .png
+LOCATION:Away
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260222T023000Z
+DTEND:20260222T043000Z
+URL:https://www.intermiamicf.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:Inter Miami: Inter Miami CF at LAFC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-miami-2026-inter-miami-cf-at-orlando-city-sc-2026-03-01@gametime
+ z.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Inter Miami: Inter Miami CF at Orlando City SC
+DESCRIPTION:Inter Miami CF at Orlando City SC.\nKickoff: 7:00 PM ET. Dates
+  and times are subject to change.\nConfirm broadcast and kickoff changes 
+ during match week.\nOfficial schedule page: https://www.intermiamicf.com/
+ schedule/\nOfficial printable schedule image: https://images.mlssoccer.co
+ m/image/upload/v1773693287/assets/mia/0016-IMCF_-_2026_Schedule_316x9-Mar
+ 03_1_j2qfhm.png
+LOCATION:Away
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260302T000000Z
+DTEND:20260302T020000Z
+URL:https://www.intermiamicf.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:Inter Miami: Inter Miami CF at Orlando City SC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-miami-2026-inter-miami-cf-at-d-c-united-2026-03-07@gametimez.loc
+ al
+DTSTAMP:20260516T091518Z
+SUMMARY:Inter Miami: Inter Miami CF at D.C. United
+DESCRIPTION:Inter Miami CF at D.C. United.\nKickoff: 4:30 PM ET. Dates and
+  times are subject to change.\nConfirm broadcast and kickoff changes duri
+ ng match week.\nOfficial schedule page: https://www.intermiamicf.com/sche
+ dule/\nOfficial printable schedule image: https://images.mlssoccer.com/im
+ age/upload/v1773693287/assets/mia/0016-IMCF_-_2026_Schedule_316x9-Mar03_1
+ _j2qfhm.png
+LOCATION:Away
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260307T213000Z
+DTEND:20260307T233000Z
+URL:https://www.intermiamicf.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:Inter Miami: Inter Miami CF at D.C. United
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-miami-2026-inter-miami-cf-at-charlotte-fc-2026-03-14@gametimez.l
+ ocal
+DTSTAMP:20260516T091518Z
+SUMMARY:Inter Miami: Inter Miami CF at Charlotte FC
+DESCRIPTION:Inter Miami CF at Charlotte FC.\nKickoff: 7:30 PM ET. Dates an
+ d times are subject to change.\nConfirm broadcast and kickoff changes dur
+ ing match week.\nOfficial schedule page: https://www.intermiamicf.com/sch
+ edule/\nOfficial printable schedule image: https://images.mlssoccer.com/i
+ mage/upload/v1773693287/assets/mia/0016-IMCF_-_2026_Schedule_316x9-Mar03_
+ 1_j2qfhm.png
+LOCATION:Away
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260314T233000Z
+DTEND:20260315T013000Z
+URL:https://www.intermiamicf.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:Inter Miami: Inter Miami CF at Charlotte FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-miami-2026-inter-miami-cf-at-new-york-city-fc-2026-03-22@gametim
+ ez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Inter Miami: Inter Miami CF at New York City FC
+DESCRIPTION:Inter Miami CF at New York City FC.\nKickoff: 1:00 PM ET. Date
+ s and times are subject to change.\nConfirm broadcast and kickoff changes
+  during match week.\nOfficial schedule page: https://www.intermiamicf.com
+ /schedule/\nOfficial printable schedule image: https://images.mlssoccer.c
+ om/image/upload/v1773693287/assets/mia/0016-IMCF_-_2026_Schedule_316x9-Ma
+ r03_1_j2qfhm.png
+LOCATION:Away
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260322T170000Z
+DTEND:20260322T190000Z
+URL:https://www.intermiamicf.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:Inter Miami: Inter Miami CF at New York City FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-miami-2026-austin-fc-at-inter-miami-cf-2026-04-04@gametimez.loca
+ l
+DTSTAMP:20260516T091518Z
+SUMMARY:Inter Miami: Austin FC at Inter Miami CF
+DESCRIPTION:Austin FC at Inter Miami CF.\nKickoff: 7:30 PM ET. Dates and t
+ imes are subject to change.\nConfirm broadcast and kickoff changes during
+  match week.\nOfficial schedule page: https://www.intermiamicf.com/schedu
+ le/\nOfficial printable schedule image: https://images.mlssoccer.com/imag
+ e/upload/v1773693287/assets/mia/0016-IMCF_-_2026_Schedule_316x9-Mar03_1_j
+ 2qfhm.png
+LOCATION:Nu Stadium
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260404T233000Z
+DTEND:20260405T013000Z
+URL:https://www.intermiamicf.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:Inter Miami: Austin FC at Inter Miami CF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-miami-2026-red-bull-new-york-at-inter-miami-cf-2026-04-11@gameti
+ mez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Inter Miami: Red Bull New York at Inter Miami CF
+DESCRIPTION:Red Bull New York at Inter Miami CF.\nKickoff: 7:30 PM ET. Dat
+ es and times are subject to change.\nConfirm broadcast and kickoff change
+ s during match week.\nOfficial schedule page: https://www.intermiamicf.co
+ m/schedule/\nOfficial printable schedule image: https://images.mlssoccer.
+ com/image/upload/v1773693287/assets/mia/0016-IMCF_-_2026_Schedule_316x9-M
+ ar03_1_j2qfhm.png
+LOCATION:Nu Stadium
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260411T233000Z
+DTEND:20260412T013000Z
+URL:https://www.intermiamicf.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:Inter Miami: Red Bull New York at Inter Miami CF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-miami-2026-inter-miami-cf-at-colorado-rapids-2026-04-18@gametime
+ z.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Inter Miami: Inter Miami CF at Colorado Rapids
+DESCRIPTION:Inter Miami CF at Colorado Rapids.\nKickoff: 4:30 PM ET. Dates
+  and times are subject to change.\nConfirm broadcast and kickoff changes 
+ during match week.\nOfficial schedule page: https://www.intermiamicf.com/
+ schedule/\nOfficial printable schedule image: https://images.mlssoccer.co
+ m/image/upload/v1773693287/assets/mia/0016-IMCF_-_2026_Schedule_316x9-Mar
+ 03_1_j2qfhm.png
+LOCATION:Away
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260418T203000Z
+DTEND:20260418T223000Z
+URL:https://www.intermiamicf.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:Inter Miami: Inter Miami CF at Colorado Rapids
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-miami-2026-inter-miami-cf-at-real-salt-lake-2026-04-22@gametimez
+ .local
+DTSTAMP:20260516T091518Z
+SUMMARY:Inter Miami: Inter Miami CF at Real Salt Lake
+DESCRIPTION:Inter Miami CF at Real Salt Lake.\nKickoff: 9:30 PM ET. Dates 
+ and times are subject to change.\nConfirm broadcast and kickoff changes d
+ uring match week.\nOfficial schedule page: https://www.intermiamicf.com/s
+ chedule/\nOfficial printable schedule image: https://images.mlssoccer.com
+ /image/upload/v1773693287/assets/mia/0016-IMCF_-_2026_Schedule_316x9-Mar0
+ 3_1_j2qfhm.png
+LOCATION:Away
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260423T013000Z
+DTEND:20260423T033000Z
+URL:https://www.intermiamicf.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:Inter Miami: Inter Miami CF at Real Salt Lake
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-miami-2026-new-england-revolution-at-inter-miami-cf-2026-04-25@g
+ ametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Inter Miami: New England Revolution at Inter Miami CF
+DESCRIPTION:New England Revolution at Inter Miami CF.\nKickoff: 7:30 PM ET
+ . Dates and times are subject to change.\nConfirm broadcast and kickoff c
+ hanges during match week.\nOfficial schedule page: https://www.intermiami
+ cf.com/schedule/\nOfficial printable schedule image: https://images.mlsso
+ ccer.com/image/upload/v1773693287/assets/mia/0016-IMCF_-_2026_Schedule_31
+ 6x9-Mar03_1_j2qfhm.png
+LOCATION:Nu Stadium
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260425T233000Z
+DTEND:20260426T013000Z
+URL:https://www.intermiamicf.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:Inter Miami: New England Revolution at Inter Miami CF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-miami-2026-orlando-city-sc-at-inter-miami-cf-2026-05-02@gametime
+ z.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Inter Miami: Orlando City SC at Inter Miami CF
+DESCRIPTION:Orlando City SC at Inter Miami CF.\nKickoff: 7:00 PM ET. Dates
+  and times are subject to change.\nConfirm broadcast and kickoff changes 
+ during match week.\nOfficial schedule page: https://www.intermiamicf.com/
+ schedule/\nOfficial printable schedule image: https://images.mlssoccer.co
+ m/image/upload/v1773693287/assets/mia/0016-IMCF_-_2026_Schedule_316x9-Mar
+ 03_1_j2qfhm.png
+LOCATION:Nu Stadium
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260502T230000Z
+DTEND:20260503T010000Z
+URL:https://www.intermiamicf.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:Inter Miami: Orlando City SC at Inter Miami CF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-miami-2026-inter-miami-cf-at-toronto-fc-2026-05-09@gametimez.loc
+ al
+DTSTAMP:20260516T091518Z
+SUMMARY:Inter Miami: Inter Miami CF at Toronto FC
+DESCRIPTION:Inter Miami CF at Toronto FC.\nKickoff: 1:00 PM ET. Dates and 
+ times are subject to change.\nConfirm broadcast and kickoff changes durin
+ g match week.\nOfficial schedule page: https://www.intermiamicf.com/sched
+ ule/\nOfficial printable schedule image: https://images.mlssoccer.com/ima
+ ge/upload/v1773693287/assets/mia/0016-IMCF_-_2026_Schedule_316x9-Mar03_1_
+ j2qfhm.png
+LOCATION:Away
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260509T170000Z
+DTEND:20260509T190000Z
+URL:https://www.intermiamicf.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:Inter Miami: Inter Miami CF at Toronto FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-miami-2026-inter-miami-cf-at-fc-cincinnati-2026-05-13@gametimez.
+ local
+DTSTAMP:20260516T091518Z
+SUMMARY:Inter Miami: Inter Miami CF at FC Cincinnati
+DESCRIPTION:Inter Miami CF at FC Cincinnati.\nKickoff: 7:30 PM ET. Dates a
+ nd times are subject to change.\nConfirm broadcast and kickoff changes du
+ ring match week.\nOfficial schedule page: https://www.intermiamicf.com/sc
+ hedule/\nOfficial printable schedule image: https://images.mlssoccer.com/
+ image/upload/v1773693287/assets/mia/0016-IMCF_-_2026_Schedule_316x9-Mar03
+ _1_j2qfhm.png
+LOCATION:Away
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260513T233000Z
+DTEND:20260514T013000Z
+URL:https://www.intermiamicf.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:Inter Miami: Inter Miami CF at FC Cincinnati
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-miami-2026-portland-timbers-at-inter-miami-cf-2026-05-17@gametim
+ ez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Inter Miami: Portland Timbers at Inter Miami CF
+DESCRIPTION:Portland Timbers at Inter Miami CF.\nKickoff: 6:00 PM ET. Date
+ s and times are subject to change.\nConfirm broadcast and kickoff changes
+  during match week.\nOfficial schedule page: https://www.intermiamicf.com
+ /schedule/\nOfficial printable schedule image: https://images.mlssoccer.c
+ om/image/upload/v1773693287/assets/mia/0016-IMCF_-_2026_Schedule_316x9-Ma
+ r03_1_j2qfhm.png
+LOCATION:Nu Stadium
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260517T220000Z
+DTEND:20260518T000000Z
+URL:https://www.intermiamicf.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:Inter Miami: Portland Timbers at Inter Miami CF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-miami-2026-philadelphia-union-at-inter-miami-cf-2026-05-24@gamet
+ imez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Inter Miami: Philadelphia Union at Inter Miami CF
+DESCRIPTION:Philadelphia Union at Inter Miami CF.\nKickoff: 7:00 PM ET. Da
+ tes and times are subject to change.\nConfirm broadcast and kickoff chang
+ es during match week.\nOfficial schedule page: https://www.intermiamicf.c
+ om/schedule/\nOfficial printable schedule image: https://images.mlssoccer
+ .com/image/upload/v1773693287/assets/mia/0016-IMCF_-_2026_Schedule_316x9-
+ Mar03_1_j2qfhm.png
+LOCATION:Nu Stadium
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260524T230000Z
+DTEND:20260525T010000Z
+URL:https://www.intermiamicf.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:Inter Miami: Philadelphia Union at Inter Miami CF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-miami-2026-chicago-fire-fc-at-inter-miami-cf-2026-07-22@gametime
+ z.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Inter Miami: Chicago Fire FC at Inter Miami CF
+DESCRIPTION:Chicago Fire FC at Inter Miami CF.\nKickoff: 7:30 PM ET. Dates
+  and times are subject to change.\nConfirm broadcast and kickoff changes 
+ during match week.\nOfficial schedule page: https://www.intermiamicf.com/
+ schedule/\nOfficial printable schedule image: https://images.mlssoccer.co
+ m/image/upload/v1773693287/assets/mia/0016-IMCF_-_2026_Schedule_316x9-Mar
+ 03_1_j2qfhm.png
+LOCATION:Nu Stadium
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260722T233000Z
+DTEND:20260723T013000Z
+URL:https://www.intermiamicf.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:Inter Miami: Chicago Fire FC at Inter Miami CF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-miami-2026-inter-miami-cf-at-cf-montreal-2026-07-25@gametimez.lo
+ cal
+DTSTAMP:20260516T091518Z
+SUMMARY:Inter Miami: Inter Miami CF at CF Montreal
+DESCRIPTION:Inter Miami CF at CF Montreal.\nKickoff: 7:30 PM ET. Dates and
+  times are subject to change.\nConfirm broadcast and kickoff changes duri
+ ng match week.\nOfficial schedule page: https://www.intermiamicf.com/sche
+ dule/\nOfficial printable schedule image: https://images.mlssoccer.com/im
+ age/upload/v1773693287/assets/mia/0016-IMCF_-_2026_Schedule_316x9-Mar03_1
+ _j2qfhm.png
+LOCATION:Away
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260725T233000Z
+DTEND:20260726T013000Z
+URL:https://www.intermiamicf.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:Inter Miami: Inter Miami CF at CF Montreal
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-miami-2026-columbus-crew-at-inter-miami-cf-2026-08-01@gametimez.
+ local
+DTSTAMP:20260516T091518Z
+SUMMARY:Inter Miami: Columbus Crew at Inter Miami CF
+DESCRIPTION:Columbus Crew at Inter Miami CF.\nKickoff: 7:30 PM ET. Dates a
+ nd times are subject to change.\nConfirm broadcast and kickoff changes du
+ ring match week.\nOfficial schedule page: https://www.intermiamicf.com/sc
+ hedule/\nOfficial printable schedule image: https://images.mlssoccer.com/
+ image/upload/v1773693287/assets/mia/0016-IMCF_-_2026_Schedule_316x9-Mar03
+ _1_j2qfhm.png
+LOCATION:Nu Stadium
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260801T233000Z
+DTEND:20260802T013000Z
+URL:https://www.intermiamicf.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:Inter Miami: Columbus Crew at Inter Miami CF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-miami-2026-inter-miami-cf-at-nashville-sc-2026-08-15@gametimez.l
+ ocal
+DTSTAMP:20260516T091518Z
+SUMMARY:Inter Miami: Inter Miami CF at Nashville SC
+DESCRIPTION:Inter Miami CF at Nashville SC.\nKickoff: 8:30 PM ET. Dates an
+ d times are subject to change.\nConfirm broadcast and kickoff changes dur
+ ing match week.\nOfficial schedule page: https://www.intermiamicf.com/sch
+ edule/\nOfficial printable schedule image: https://images.mlssoccer.com/i
+ mage/upload/v1773693287/assets/mia/0016-IMCF_-_2026_Schedule_316x9-Mar03_
+ 1_j2qfhm.png
+LOCATION:Away
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260816T003000Z
+DTEND:20260816T023000Z
+URL:https://www.intermiamicf.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:Inter Miami: Inter Miami CF at Nashville SC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-miami-2026-inter-miami-cf-at-philadelphia-union-2026-08-19@gamet
+ imez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Inter Miami: Inter Miami CF at Philadelphia Union
+DESCRIPTION:Inter Miami CF at Philadelphia Union.\nKickoff: 7:30 PM ET. Da
+ tes and times are subject to change.\nConfirm broadcast and kickoff chang
+ es during match week.\nOfficial schedule page: https://www.intermiamicf.c
+ om/schedule/\nOfficial printable schedule image: https://images.mlssoccer
+ .com/image/upload/v1773693287/assets/mia/0016-IMCF_-_2026_Schedule_316x9-
+ Mar03_1_j2qfhm.png
+LOCATION:Away
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260819T233000Z
+DTEND:20260820T013000Z
+URL:https://www.intermiamicf.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:Inter Miami: Inter Miami CF at Philadelphia Union
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-miami-2026-toronto-fc-at-inter-miami-cf-2026-08-22@gametimez.loc
+ al
+DTSTAMP:20260516T091518Z
+SUMMARY:Inter Miami: Toronto FC at Inter Miami CF
+DESCRIPTION:Toronto FC at Inter Miami CF.\nKickoff: 7:30 PM ET. Dates and 
+ times are subject to change.\nConfirm broadcast and kickoff changes durin
+ g match week.\nOfficial schedule page: https://www.intermiamicf.com/sched
+ ule/\nOfficial printable schedule image: https://images.mlssoccer.com/ima
+ ge/upload/v1773693287/assets/mia/0016-IMCF_-_2026_Schedule_316x9-Mar03_1_
+ j2qfhm.png
+LOCATION:Nu Stadium
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260822T233000Z
+DTEND:20260823T013000Z
+URL:https://www.intermiamicf.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:Inter Miami: Toronto FC at Inter Miami CF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-miami-2026-cf-montreal-at-inter-miami-cf-2026-08-29@gametimez.lo
+ cal
+DTSTAMP:20260516T091518Z
+SUMMARY:Inter Miami: CF Montreal at Inter Miami CF
+DESCRIPTION:CF Montreal at Inter Miami CF.\nKickoff: 7:30 PM ET. Dates and
+  times are subject to change.\nConfirm broadcast and kickoff changes duri
+ ng match week.\nOfficial schedule page: https://www.intermiamicf.com/sche
+ dule/\nOfficial printable schedule image: https://images.mlssoccer.com/im
+ age/upload/v1773693287/assets/mia/0016-IMCF_-_2026_Schedule_316x9-Mar03_1
+ _j2qfhm.png
+LOCATION:Nu Stadium
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260829T233000Z
+DTEND:20260830T013000Z
+URL:https://www.intermiamicf.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:Inter Miami: CF Montreal at Inter Miami CF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-miami-2026-atlanta-united-fc-at-inter-miami-cf-2026-09-05@gameti
+ mez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Inter Miami: Atlanta United FC at Inter Miami CF
+DESCRIPTION:Atlanta United FC at Inter Miami CF.\nKickoff: 7:30 PM ET. Dat
+ es and times are subject to change.\nConfirm broadcast and kickoff change
+ s during match week.\nOfficial schedule page: https://www.intermiamicf.co
+ m/schedule/\nOfficial printable schedule image: https://images.mlssoccer.
+ com/image/upload/v1773693287/assets/mia/0016-IMCF_-_2026_Schedule_316x9-M
+ ar03_1_j2qfhm.png
+LOCATION:Nu Stadium
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260905T233000Z
+DTEND:20260906T013000Z
+URL:https://www.intermiamicf.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:Inter Miami: Atlanta United FC at Inter Miami CF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-miami-2026-inter-miami-cf-at-chicago-fire-fc-2026-09-09@gametime
+ z.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Inter Miami: Inter Miami CF at Chicago Fire FC
+DESCRIPTION:Inter Miami CF at Chicago Fire FC.\nKickoff: 8:30 PM ET. Dates
+  and times are subject to change.\nConfirm broadcast and kickoff changes 
+ during match week.\nOfficial schedule page: https://www.intermiamicf.com/
+ schedule/\nOfficial printable schedule image: https://images.mlssoccer.co
+ m/image/upload/v1773693287/assets/mia/0016-IMCF_-_2026_Schedule_316x9-Mar
+ 03_1_j2qfhm.png
+LOCATION:Away
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260910T003000Z
+DTEND:20260910T023000Z
+URL:https://www.intermiamicf.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:Inter Miami: Inter Miami CF at Chicago Fire FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-miami-2026-nashville-sc-at-inter-miami-cf-2026-09-12@gametimez.l
+ ocal
+DTSTAMP:20260516T091518Z
+SUMMARY:Inter Miami: Nashville SC at Inter Miami CF
+DESCRIPTION:Nashville SC at Inter Miami CF.\nKickoff: 7:30 PM ET. Dates an
+ d times are subject to change.\nConfirm broadcast and kickoff changes dur
+ ing match week.\nOfficial schedule page: https://www.intermiamicf.com/sch
+ edule/\nOfficial printable schedule image: https://images.mlssoccer.com/i
+ mage/upload/v1773693287/assets/mia/0016-IMCF_-_2026_Schedule_316x9-Mar03_
+ 1_j2qfhm.png
+LOCATION:Nu Stadium
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260912T233000Z
+DTEND:20260913T013000Z
+URL:https://www.intermiamicf.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:Inter Miami: Nashville SC at Inter Miami CF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-miami-2026-san-diego-fc-at-inter-miami-cf-2026-09-20@gametimez.l
+ ocal
+DTSTAMP:20260516T091518Z
+SUMMARY:Inter Miami: San Diego FC at Inter Miami CF
+DESCRIPTION:San Diego FC at Inter Miami CF.\nKickoff: 7:00 PM ET. Dates an
+ d times are subject to change.\nConfirm broadcast and kickoff changes dur
+ ing match week.\nOfficial schedule page: https://www.intermiamicf.com/sch
+ edule/\nOfficial printable schedule image: https://images.mlssoccer.com/i
+ mage/upload/v1773693287/assets/mia/0016-IMCF_-_2026_Schedule_316x9-Mar03_
+ 1_j2qfhm.png
+LOCATION:Nu Stadium
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260920T230000Z
+DTEND:20260921T010000Z
+URL:https://www.intermiamicf.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:Inter Miami: San Diego FC at Inter Miami CF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-miami-2026-inter-miami-cf-at-columbus-crew-2026-09-27@gametimez.
+ local
+DTSTAMP:20260516T091518Z
+SUMMARY:Inter Miami: Inter Miami CF at Columbus Crew
+DESCRIPTION:Inter Miami CF at Columbus Crew.\nKickoff: 7:00 PM ET. Dates a
+ nd times are subject to change.\nConfirm broadcast and kickoff changes du
+ ring match week.\nOfficial schedule page: https://www.intermiamicf.com/sc
+ hedule/\nOfficial printable schedule image: https://images.mlssoccer.com/
+ image/upload/v1773693287/assets/mia/0016-IMCF_-_2026_Schedule_316x9-Mar03
+ _1_j2qfhm.png
+LOCATION:Away
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260927T230000Z
+DTEND:20260928T010000Z
+URL:https://www.intermiamicf.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:Inter Miami: Inter Miami CF at Columbus Crew
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-miami-2026-d-c-united-at-inter-miami-cf-2026-10-10@gametimez.loc
+ al
+DTSTAMP:20260516T091518Z
+SUMMARY:Inter Miami: D.C. United at Inter Miami CF
+DESCRIPTION:D.C. United at Inter Miami CF.\nKickoff: 7:30 PM ET. Dates and
+  times are subject to change.\nConfirm broadcast and kickoff changes duri
+ ng match week.\nOfficial schedule page: https://www.intermiamicf.com/sche
+ dule/\nOfficial printable schedule image: https://images.mlssoccer.com/im
+ age/upload/v1773693287/assets/mia/0016-IMCF_-_2026_Schedule_316x9-Mar03_1
+ _j2qfhm.png
+LOCATION:Nu Stadium
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261010T233000Z
+DTEND:20261011T013000Z
+URL:https://www.intermiamicf.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:Inter Miami: D.C. United at Inter Miami CF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-miami-2026-new-york-city-fc-at-inter-miami-cf-2026-10-14@gametim
+ ez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Inter Miami: New York City FC at Inter Miami CF
+DESCRIPTION:New York City FC at Inter Miami CF.\nKickoff: 7:30 PM ET. Date
+ s and times are subject to change.\nConfirm broadcast and kickoff changes
+  during match week.\nOfficial schedule page: https://www.intermiamicf.com
+ /schedule/\nOfficial printable schedule image: https://images.mlssoccer.c
+ om/image/upload/v1773693287/assets/mia/0016-IMCF_-_2026_Schedule_316x9-Ma
+ r03_1_j2qfhm.png
+LOCATION:Nu Stadium
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261014T233000Z
+DTEND:20261015T013000Z
+URL:https://www.intermiamicf.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:Inter Miami: New York City FC at Inter Miami CF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-miami-2026-inter-miami-cf-at-atlanta-united-fc-2026-10-17@gameti
+ mez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Inter Miami: Inter Miami CF at Atlanta United FC
+DESCRIPTION:Inter Miami CF at Atlanta United FC.\nKickoff: 7:30 PM ET. Dat
+ es and times are subject to change.\nConfirm broadcast and kickoff change
+ s during match week.\nOfficial schedule page: https://www.intermiamicf.co
+ m/schedule/\nOfficial printable schedule image: https://images.mlssoccer.
+ com/image/upload/v1773693287/assets/mia/0016-IMCF_-_2026_Schedule_316x9-M
+ ar03_1_j2qfhm.png
+LOCATION:Away
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261017T233000Z
+DTEND:20261018T013000Z
+URL:https://www.intermiamicf.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:Inter Miami: Inter Miami CF at Atlanta United FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-miami-2026-inter-miami-cf-at-red-bull-new-york-2026-10-24@gameti
+ mez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Inter Miami: Inter Miami CF at Red Bull New York
+DESCRIPTION:Inter Miami CF at Red Bull New York.\nKickoff: 4:30 PM ET. Dat
+ es and times are subject to change.\nConfirm broadcast and kickoff change
+ s during match week.\nOfficial schedule page: https://www.intermiamicf.co
+ m/schedule/\nOfficial printable schedule image: https://images.mlssoccer.
+ com/image/upload/v1773693287/assets/mia/0016-IMCF_-_2026_Schedule_316x9-M
+ ar03_1_j2qfhm.png
+LOCATION:Away
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261024T203000Z
+DTEND:20261024T223000Z
+URL:https://www.intermiamicf.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:Inter Miami: Inter Miami CF at Red Bull New York
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-miami-2026-fc-cincinnati-at-inter-miami-cf-2026-10-28@gametimez.
+ local
+DTSTAMP:20260516T091518Z
+SUMMARY:Inter Miami: FC Cincinnati at Inter Miami CF
+DESCRIPTION:FC Cincinnati at Inter Miami CF.\nKickoff: 7:30 PM ET. Dates a
+ nd times are subject to change.\nConfirm broadcast and kickoff changes du
+ ring match week.\nOfficial schedule page: https://www.intermiamicf.com/sc
+ hedule/\nOfficial printable schedule image: https://images.mlssoccer.com/
+ image/upload/v1773693287/assets/mia/0016-IMCF_-_2026_Schedule_316x9-Mar03
+ _1_j2qfhm.png
+LOCATION:Nu Stadium
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261028T233000Z
+DTEND:20261029T013000Z
+URL:https://www.intermiamicf.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:Inter Miami: FC Cincinnati at Inter Miami CF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-miami-2026-inter-miami-cf-at-new-england-revolution-2026-11-01@g
+ ametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Inter Miami: Inter Miami CF at New England Revolution
+DESCRIPTION:Inter Miami CF at New England Revolution.\nKickoff: 7:00 PM ET
+ . Dates and times are subject to change.\nConfirm broadcast and kickoff c
+ hanges during match week.\nOfficial schedule page: https://www.intermiami
+ cf.com/schedule/\nOfficial printable schedule image: https://images.mlsso
+ ccer.com/image/upload/v1773693287/assets/mia/0016-IMCF_-_2026_Schedule_31
+ 6x9-Mar03_1_j2qfhm.png
+LOCATION:Away
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261102T000000Z
+DTEND:20261102T020000Z
+URL:https://www.intermiamicf.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:Inter Miami: Inter Miami CF at New England Revolution
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-miami-2026-charlotte-fc-at-inter-miami-cf-2026-11-07@gametimez.l
+ ocal
+DTSTAMP:20260516T091518Z
+SUMMARY:Inter Miami: Charlotte FC at Inter Miami CF
+DESCRIPTION:Charlotte FC at Inter Miami CF.\nKickoff: 4:00 PM ET. Dates an
+ d times are subject to change.\nConfirm broadcast and kickoff changes dur
+ ing match week.\nOfficial schedule page: https://www.intermiamicf.com/sch
+ edule/\nOfficial printable schedule image: https://images.mlssoccer.com/i
+ mage/upload/v1773693287/assets/mia/0016-IMCF_-_2026_Schedule_316x9-Mar03_
+ 1_j2qfhm.png
+LOCATION:Nu Stadium
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261107T210000Z
+DTEND:20261107T230000Z
+URL:https://www.intermiamicf.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:Inter Miami: Charlotte FC at Inter Miami CF
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+PRODID:-//GameTimez//Sports Calendars//EN
+X-WR-CALNAME:GameTimez - Miami Heat Schedule Watchlist
+X-WR-TIMEZONE:America/New_York
+X-WR-CALDESC:Reminder calendar for Miami Heat 2026-27 schedule publication.
+BEGIN:VEVENT
+UID:miami-heat-2026-27-schedule-watch-august@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Check Miami Heat 2026-27 schedule release
+DESCRIPTION:The Miami Heat 2026-27 regular-season schedule has not been pu
+ blished in the current public schedule feeds.\nUse this as a reminder to 
+ add the real Heat calendar once the NBA releases the full schedule.\nOffi
+ cial schedule page: https://www.nba.com/heat/schedule
+LOCATION:Miami\, FL
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20260815
+URL:https://www.nba.com/heat/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:miami-heat-2026-27-preseason-watch-september@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Check Miami Heat preseason and opening week dates
+DESCRIPTION:Check for Miami Heat preseason\, opening night\, and regular-s
+ eason updates.\nOfficial schedule page: https://www.nba.com/heat/schedule
+LOCATION:Miami\, FL
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+URL:https://www.nba.com/heat/schedule
+END:VEVENT
+END:VCALENDAR

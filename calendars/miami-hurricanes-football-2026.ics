@@ -1,0 +1,285 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+PRODID:-//GameTimez//Sports Calendars//EN
+X-WR-CALNAME:GameTimez - Miami Hurricanes Football 2026
+X-WR-TIMEZONE:America/New_York
+X-WR-CALDESC:Miami Hurricanes 2026 football schedule date-holders. Kickoff times and TV TBA.
+BEGIN:VEVENT
+UID:miami-hurricanes-2026-miami-hurricanes-at-stanford-2026-09-04@gametime
+ z.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Miami Hurricanes at Stanford
+DESCRIPTION:Miami Hurricanes 2026 football schedule. Kickoff time and TV a
+ re TBA unless updated by the school/conference.\nThis all-day event is a 
+ date-holder so fans can block the day now.\nOfficial source: https://miam
+ ihurricanes.com/news/2026/01/26/hurricanes-release-2026-football-schedule
+ /
+LOCATION:Stanford Stadium - Stanford\, CA
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+URL:https://miamihurricanes.com/news/2026/01/26/hurricanes-release-2026-fo
+ otball-schedule/
+BEGIN:VALARM
+TRIGGER:-PT1440M
+ACTION:DISPLAY
+DESCRIPTION:Miami Hurricanes at Stanford
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:miami-hurricanes-2026-florida-aandm-at-miami-hurricanes-2026-09-10@gam
+ etimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Florida A&M at Miami Hurricanes
+DESCRIPTION:Miami Hurricanes 2026 football schedule. Kickoff time and TV a
+ re TBA unless updated by the school/conference.\nThis all-day event is a 
+ date-holder so fans can block the day now.\nOfficial source: https://miam
+ ihurricanes.com/news/2026/01/26/hurricanes-release-2026-football-schedule
+ /
+LOCATION:Hard Rock Stadium - Miami Gardens\, FL
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260911
+URL:https://miamihurricanes.com/news/2026/01/26/hurricanes-release-2026-fo
+ otball-schedule/
+BEGIN:VALARM
+TRIGGER:-PT1440M
+ACTION:DISPLAY
+DESCRIPTION:Florida A&M at Miami Hurricanes
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:miami-hurricanes-2026-miami-hurricanes-at-wake-forest-2026-09-18@gamet
+ imez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Miami Hurricanes at Wake Forest
+DESCRIPTION:Miami Hurricanes 2026 football schedule. Kickoff time and TV a
+ re TBA unless updated by the school/conference.\nThis all-day event is a 
+ date-holder so fans can block the day now.\nOfficial source: https://miam
+ ihurricanes.com/news/2026/01/26/hurricanes-release-2026-football-schedule
+ /
+LOCATION:Allegacy Federal Credit Union Stadium - Winston-Salem\, NC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+URL:https://miamihurricanes.com/news/2026/01/26/hurricanes-release-2026-fo
+ otball-schedule/
+BEGIN:VALARM
+TRIGGER:-PT1440M
+ACTION:DISPLAY
+DESCRIPTION:Miami Hurricanes at Wake Forest
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:miami-hurricanes-2026-central-michigan-at-miami-hurricanes-2026-09-26@
+ gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Central Michigan at Miami Hurricanes
+DESCRIPTION:Miami Hurricanes 2026 football schedule. Kickoff time and TV a
+ re TBA unless updated by the school/conference.\nThis all-day event is a 
+ date-holder so fans can block the day now.\nOfficial source: https://miam
+ ihurricanes.com/news/2026/01/26/hurricanes-release-2026-football-schedule
+ /
+LOCATION:Hard Rock Stadium - Miami Gardens\, FL
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+URL:https://miamihurricanes.com/news/2026/01/26/hurricanes-release-2026-fo
+ otball-schedule/
+BEGIN:VALARM
+TRIGGER:-PT1440M
+ACTION:DISPLAY
+DESCRIPTION:Central Michigan at Miami Hurricanes
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:miami-hurricanes-2026-miami-hurricanes-at-clemson-2026-10-03@gametimez
+ .local
+DTSTAMP:20260516T091518Z
+SUMMARY:Miami Hurricanes at Clemson
+DESCRIPTION:Miami Hurricanes 2026 football schedule. Kickoff time and TV a
+ re TBA unless updated by the school/conference.\nThis all-day event is a 
+ date-holder so fans can block the day now.\nOfficial source: https://miam
+ ihurricanes.com/news/2026/01/26/hurricanes-release-2026-football-schedule
+ /
+LOCATION:Memorial Stadium - Clemson\, SC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+URL:https://miamihurricanes.com/news/2026/01/26/hurricanes-release-2026-fo
+ otball-schedule/
+BEGIN:VALARM
+TRIGGER:-PT1440M
+ACTION:DISPLAY
+DESCRIPTION:Miami Hurricanes at Clemson
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:miami-hurricanes-2026-florida-state-at-miami-hurricanes-2026-10-17@gam
+ etimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Florida State at Miami Hurricanes
+DESCRIPTION:Miami Hurricanes 2026 football schedule. Kickoff time and TV a
+ re TBA unless updated by the school/conference.\nThis all-day event is a 
+ date-holder so fans can block the day now.\nOfficial source: https://miam
+ ihurricanes.com/news/2026/01/26/hurricanes-release-2026-football-schedule
+ /
+LOCATION:Hard Rock Stadium - Miami Gardens\, FL
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+URL:https://miamihurricanes.com/news/2026/01/26/hurricanes-release-2026-fo
+ otball-schedule/
+BEGIN:VALARM
+TRIGGER:-PT1440M
+ACTION:DISPLAY
+DESCRIPTION:Florida State at Miami Hurricanes
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:miami-hurricanes-2026-pittsburgh-at-miami-hurricanes-2026-10-24@gameti
+ mez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Pittsburgh at Miami Hurricanes
+DESCRIPTION:Miami Hurricanes 2026 football schedule. Kickoff time and TV a
+ re TBA unless updated by the school/conference.\nThis all-day event is a 
+ date-holder so fans can block the day now.\nOfficial source: https://miam
+ ihurricanes.com/news/2026/01/26/hurricanes-release-2026-football-schedule
+ /
+LOCATION:Hard Rock Stadium - Miami Gardens\, FL
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+URL:https://miamihurricanes.com/news/2026/01/26/hurricanes-release-2026-fo
+ otball-schedule/
+BEGIN:VALARM
+TRIGGER:-PT1440M
+ACTION:DISPLAY
+DESCRIPTION:Pittsburgh at Miami Hurricanes
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:miami-hurricanes-2026-miami-hurricanes-at-north-carolina-2026-10-31@ga
+ metimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Miami Hurricanes at North Carolina
+DESCRIPTION:Miami Hurricanes 2026 football schedule. Kickoff time and TV a
+ re TBA unless updated by the school/conference.\nThis all-day event is a 
+ date-holder so fans can block the day now.\nOfficial source: https://miam
+ ihurricanes.com/news/2026/01/26/hurricanes-release-2026-football-schedule
+ /
+LOCATION:Kenan Memorial Stadium - Chapel Hill\, NC
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+URL:https://miamihurricanes.com/news/2026/01/26/hurricanes-release-2026-fo
+ otball-schedule/
+BEGIN:VALARM
+TRIGGER:-PT1440M
+ACTION:DISPLAY
+DESCRIPTION:Miami Hurricanes at North Carolina
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:miami-hurricanes-2026-miami-hurricanes-at-notre-dame-2026-11-07@gameti
+ mez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Miami Hurricanes at Notre Dame
+DESCRIPTION:Miami Hurricanes 2026 football schedule. Kickoff time and TV a
+ re TBA unless updated by the school/conference.\nThis all-day event is a 
+ date-holder so fans can block the day now.\nOfficial source: https://miam
+ ihurricanes.com/news/2026/01/26/hurricanes-release-2026-football-schedule
+ /
+LOCATION:Notre Dame Stadium - Notre Dame\, IN
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+URL:https://miamihurricanes.com/news/2026/01/26/hurricanes-release-2026-fo
+ otball-schedule/
+BEGIN:VALARM
+TRIGGER:-PT1440M
+ACTION:DISPLAY
+DESCRIPTION:Miami Hurricanes at Notre Dame
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:miami-hurricanes-2026-duke-at-miami-hurricanes-2026-11-14@gametimez.lo
+ cal
+DTSTAMP:20260516T091518Z
+SUMMARY:Duke at Miami Hurricanes
+DESCRIPTION:Miami Hurricanes 2026 football schedule. Kickoff time and TV a
+ re TBA unless updated by the school/conference.\nThis all-day event is a 
+ date-holder so fans can block the day now.\nOfficial source: https://miam
+ ihurricanes.com/news/2026/01/26/hurricanes-release-2026-football-schedule
+ /
+LOCATION:Hard Rock Stadium - Miami Gardens\, FL
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+URL:https://miamihurricanes.com/news/2026/01/26/hurricanes-release-2026-fo
+ otball-schedule/
+BEGIN:VALARM
+TRIGGER:-PT1440M
+ACTION:DISPLAY
+DESCRIPTION:Duke at Miami Hurricanes
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:miami-hurricanes-2026-virginia-tech-at-miami-hurricanes-2026-11-20@gam
+ etimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Virginia Tech at Miami Hurricanes
+DESCRIPTION:Miami Hurricanes 2026 football schedule. Kickoff time and TV a
+ re TBA unless updated by the school/conference.\nThis all-day event is a 
+ date-holder so fans can block the day now.\nOfficial source: https://miam
+ ihurricanes.com/news/2026/01/26/hurricanes-release-2026-football-schedule
+ /
+LOCATION:Hard Rock Stadium - Miami Gardens\, FL
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+URL:https://miamihurricanes.com/news/2026/01/26/hurricanes-release-2026-fo
+ otball-schedule/
+BEGIN:VALARM
+TRIGGER:-PT1440M
+ACTION:DISPLAY
+DESCRIPTION:Virginia Tech at Miami Hurricanes
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:miami-hurricanes-2026-boston-college-at-miami-hurricanes-2026-11-28@ga
+ metimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Boston College at Miami Hurricanes
+DESCRIPTION:Miami Hurricanes 2026 football schedule. Kickoff time and TV a
+ re TBA unless updated by the school/conference.\nThis all-day event is a 
+ date-holder so fans can block the day now.\nOfficial source: https://miam
+ ihurricanes.com/news/2026/01/26/hurricanes-release-2026-football-schedule
+ /
+LOCATION:Hard Rock Stadium - Miami Gardens\, FL
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+URL:https://miamihurricanes.com/news/2026/01/26/hurricanes-release-2026-fo
+ otball-schedule/
+BEGIN:VALARM
+TRIGGER:-PT1440M
+ACTION:DISPLAY
+DESCRIPTION:Boston College at Miami Hurricanes
+END:VALARM
+END:VEVENT
+END:VCALENDAR

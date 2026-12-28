@@ -1,0 +1,2089 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+PRODID:-//GameTimez//Sports Calendars//EN
+X-WR-CALNAME:GameTimez - World Cup 2026
+X-WR-TIMEZONE:America/New_York
+X-WR-CALDESC:2026 FIFA World Cup match calendar with stadiums and reminders.
+BEGIN:VEVENT
+UID:world-cup-2026-760415@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: South Africa at Mexico
+DESCRIPTION:2026 FIFA World Cup match: South Africa at Mexico.\nStage: gro
+ up-stage.\nConfirm broadcast and lineup details during match week.\nSourc
+ e feed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/s
+ coreboard?dates=20260611-20260719&limit=200
+LOCATION:Estadio Banorte - Mexico City
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260611T190000Z
+DTEND:20260611T211500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: South Africa at Mexico
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760414@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Czechia at South Korea
+DESCRIPTION:2026 FIFA World Cup match: Czechia at South Korea.\nStage: gro
+ up-stage.\nConfirm broadcast and lineup details during match week.\nSourc
+ e feed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/s
+ coreboard?dates=20260611-20260719&limit=200
+LOCATION:Estadio Akron - Guadalajara
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260612T020000Z
+DTEND:20260612T041500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Czechia at South Korea
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760416@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Bosnia-Herzegovina at Canada
+DESCRIPTION:2026 FIFA World Cup match: Bosnia-Herzegovina at Canada.\nStag
+ e: group-stage.\nConfirm broadcast and lineup details during match week.\
+ nSource feed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.w
+ orld/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:BMO Field - Toronto
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260612T190000Z
+DTEND:20260612T211500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Bosnia-Herzegovina at Canada
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760417@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Paraguay at United States
+DESCRIPTION:2026 FIFA World Cup match: Paraguay at United States.\nStage: 
+ group-stage.\nConfirm broadcast and lineup details during match week.\nSo
+ urce feed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.worl
+ d/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:SoFi Stadium - Inglewood\, California
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260613T010000Z
+DTEND:20260613T031500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Paraguay at United States
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760420@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Switzerland at Qatar
+DESCRIPTION:2026 FIFA World Cup match: Switzerland at Qatar.\nStage: group
+ -stage.\nConfirm broadcast and lineup details during match week.\nSource 
+ feed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/sco
+ reboard?dates=20260611-20260719&limit=200
+LOCATION:Levi's Stadium - Santa Clara\, California
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260613T190000Z
+DTEND:20260613T211500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Switzerland at Qatar
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760419@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Morocco at Brazil
+DESCRIPTION:2026 FIFA World Cup match: Morocco at Brazil.\nStage: group-st
+ age.\nConfirm broadcast and lineup details during match week.\nSource fee
+ d: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreb
+ oard?dates=20260611-20260719&limit=200
+LOCATION:MetLife Stadium - East Rutherford\, New Jersey
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260613T220000Z
+DTEND:20260614T001500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Morocco at Brazil
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760418@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Scotland at Haiti
+DESCRIPTION:2026 FIFA World Cup match: Scotland at Haiti.\nStage: group-st
+ age.\nConfirm broadcast and lineup details during match week.\nSource fee
+ d: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreb
+ oard?dates=20260611-20260719&limit=200
+LOCATION:Gillette Stadium - Foxborough\, Massachusetts
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260614T010000Z
+DTEND:20260614T031500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Scotland at Haiti
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760421@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Türkiye at Australia
+DESCRIPTION:2026 FIFA World Cup match: Türkiye at Australia.\nStage: group
+ -stage.\nConfirm broadcast and lineup details during match week.\nSource 
+ feed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/sco
+ reboard?dates=20260611-20260719&limit=200
+LOCATION:BC Place - Vancouver
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260614T040000Z
+DTEND:20260614T061500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Türkiye at Australia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760422@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Curacao at Germany
+DESCRIPTION:2026 FIFA World Cup match: Curacao at Germany.\nStage: group-s
+ tage.\nConfirm broadcast and lineup details during match week.\nSource fe
+ ed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/score
+ board?dates=20260611-20260719&limit=200
+LOCATION:NRG Stadium - Houston\, Texas
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260614T170000Z
+DTEND:20260614T191500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Curacao at Germany
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760425@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Japan at Netherlands
+DESCRIPTION:2026 FIFA World Cup match: Japan at Netherlands.\nStage: group
+ -stage.\nConfirm broadcast and lineup details during match week.\nSource 
+ feed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/sco
+ reboard?dates=20260611-20260719&limit=200
+LOCATION:AT&T Stadium - Arlington\, Texas
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260614T200000Z
+DTEND:20260614T221500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Japan at Netherlands
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760423@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Ecuador at Ivory Coast
+DESCRIPTION:2026 FIFA World Cup match: Ecuador at Ivory Coast.\nStage: gro
+ up-stage.\nConfirm broadcast and lineup details during match week.\nSourc
+ e feed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/s
+ coreboard?dates=20260611-20260719&limit=200
+LOCATION:Lincoln Financial Field - Philadelphia\, Pennsylvania
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260614T230000Z
+DTEND:20260615T011500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Ecuador at Ivory Coast
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760424@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Tunisia at Sweden
+DESCRIPTION:2026 FIFA World Cup match: Tunisia at Sweden.\nStage: group-st
+ age.\nConfirm broadcast and lineup details during match week.\nSource fee
+ d: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreb
+ oard?dates=20260611-20260719&limit=200
+LOCATION:Estadio BBVA - Guadalupe
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260615T020000Z
+DTEND:20260615T041500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Tunisia at Sweden
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760428@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Cape Verde at Spain
+DESCRIPTION:2026 FIFA World Cup match: Cape Verde at Spain.\nStage: group-
+ stage.\nConfirm broadcast and lineup details during match week.\nSource f
+ eed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scor
+ eboard?dates=20260611-20260719&limit=200
+LOCATION:Mercedes-Benz Stadium - Atlanta\, Georgia
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260615T160000Z
+DTEND:20260615T181500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Cape Verde at Spain
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760426@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Egypt at Belgium
+DESCRIPTION:2026 FIFA World Cup match: Egypt at Belgium.\nStage: group-sta
+ ge.\nConfirm broadcast and lineup details during match week.\nSource feed
+ : https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scorebo
+ ard?dates=20260611-20260719&limit=200
+LOCATION:Lumen Field - Seattle\, Washington
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260615T190000Z
+DTEND:20260615T211500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Egypt at Belgium
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760429@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Uruguay at Saudi Arabia
+DESCRIPTION:2026 FIFA World Cup match: Uruguay at Saudi Arabia.\nStage: gr
+ oup-stage.\nConfirm broadcast and lineup details during match week.\nSour
+ ce feed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/
+ scoreboard?dates=20260611-20260719&limit=200
+LOCATION:Hard Rock Stadium - Miami Gardens\, Florida
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260615T220000Z
+DTEND:20260616T001500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Uruguay at Saudi Arabia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760427@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: New Zealand at Iran
+DESCRIPTION:2026 FIFA World Cup match: New Zealand at Iran.\nStage: group-
+ stage.\nConfirm broadcast and lineup details during match week.\nSource f
+ eed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scor
+ eboard?dates=20260611-20260719&limit=200
+LOCATION:SoFi Stadium - Inglewood\, California
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260616T010000Z
+DTEND:20260616T031500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: New Zealand at Iran
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760432@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Senegal at France
+DESCRIPTION:2026 FIFA World Cup match: Senegal at France.\nStage: group-st
+ age.\nConfirm broadcast and lineup details during match week.\nSource fee
+ d: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreb
+ oard?dates=20260611-20260719&limit=200
+LOCATION:MetLife Stadium - East Rutherford\, New Jersey
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260616T190000Z
+DTEND:20260616T211500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Senegal at France
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760430@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Norway at Iraq
+DESCRIPTION:2026 FIFA World Cup match: Norway at Iraq.\nStage: group-stage
+ .\nConfirm broadcast and lineup details during match week.\nSource feed: 
+ https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboar
+ d?dates=20260611-20260719&limit=200
+LOCATION:Gillette Stadium - Foxborough\, Massachusetts
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260616T220000Z
+DTEND:20260617T001500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Norway at Iraq
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760433@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Algeria at Argentina
+DESCRIPTION:2026 FIFA World Cup match: Algeria at Argentina.\nStage: group
+ -stage.\nConfirm broadcast and lineup details during match week.\nSource 
+ feed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/sco
+ reboard?dates=20260611-20260719&limit=200
+LOCATION:GEHA Field at Arrowhead Stadium - Kansas City\, Missouri
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260617T010000Z
+DTEND:20260617T031500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Algeria at Argentina
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760431@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Jordan at Austria
+DESCRIPTION:2026 FIFA World Cup match: Jordan at Austria.\nStage: group-st
+ age.\nConfirm broadcast and lineup details during match week.\nSource fee
+ d: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreb
+ oard?dates=20260611-20260719&limit=200
+LOCATION:Levi's Stadium - Santa Clara\, California
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260617T040000Z
+DTEND:20260617T061500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Jordan at Austria
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760435@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Congo DR at Portugal
+DESCRIPTION:2026 FIFA World Cup match: Congo DR at Portugal.\nStage: group
+ -stage.\nConfirm broadcast and lineup details during match week.\nSource 
+ feed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/sco
+ reboard?dates=20260611-20260719&limit=200
+LOCATION:NRG Stadium - Houston\, Texas
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260617T170000Z
+DTEND:20260617T191500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Congo DR at Portugal
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760437@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Croatia at England
+DESCRIPTION:2026 FIFA World Cup match: Croatia at England.\nStage: group-s
+ tage.\nConfirm broadcast and lineup details during match week.\nSource fe
+ ed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/score
+ board?dates=20260611-20260719&limit=200
+LOCATION:AT&T Stadium - Arlington\, Texas
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260617T200000Z
+DTEND:20260617T221500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Croatia at England
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760434@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Panama at Ghana
+DESCRIPTION:2026 FIFA World Cup match: Panama at Ghana.\nStage: group-stag
+ e.\nConfirm broadcast and lineup details during match week.\nSource feed:
+  https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboa
+ rd?dates=20260611-20260719&limit=200
+LOCATION:BMO Field - Toronto
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260617T230000Z
+DTEND:20260618T011500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Panama at Ghana
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760436@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Colombia at Uzbekistan
+DESCRIPTION:2026 FIFA World Cup match: Colombia at Uzbekistan.\nStage: gro
+ up-stage.\nConfirm broadcast and lineup details during match week.\nSourc
+ e feed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/s
+ coreboard?dates=20260611-20260719&limit=200
+LOCATION:Estadio Banorte - Mexico City
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260618T020000Z
+DTEND:20260618T041500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Colombia at Uzbekistan
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760438@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: South Africa at Czechia
+DESCRIPTION:2026 FIFA World Cup match: South Africa at Czechia.\nStage: gr
+ oup-stage.\nConfirm broadcast and lineup details during match week.\nSour
+ ce feed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/
+ scoreboard?dates=20260611-20260719&limit=200
+LOCATION:Mercedes-Benz Stadium - Atlanta\, Georgia
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260618T160000Z
+DTEND:20260618T181500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: South Africa at Czechia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760439@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Bosnia-Herzegovina at Switzerland
+DESCRIPTION:2026 FIFA World Cup match: Bosnia-Herzegovina at Switzerland.\
+ nStage: group-stage.\nConfirm broadcast and lineup details during match w
+ eek.\nSource feed: https://site.api.espn.com/apis/site/v2/sports/soccer/f
+ ifa.world/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:SoFi Stadium - Inglewood\, California
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260618T190000Z
+DTEND:20260618T211500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Bosnia-Herzegovina at Switzerland
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760440@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Qatar at Canada
+DESCRIPTION:2026 FIFA World Cup match: Qatar at Canada.\nStage: group-stag
+ e.\nConfirm broadcast and lineup details during match week.\nSource feed:
+  https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboa
+ rd?dates=20260611-20260719&limit=200
+LOCATION:BC Place - Vancouver
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260618T220000Z
+DTEND:20260619T001500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Qatar at Canada
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760441@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: South Korea at Mexico
+DESCRIPTION:2026 FIFA World Cup match: South Korea at Mexico.\nStage: grou
+ p-stage.\nConfirm broadcast and lineup details during match week.\nSource
+  feed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/sc
+ oreboard?dates=20260611-20260719&limit=200
+LOCATION:Estadio Akron - Guadalajara
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260619T010000Z
+DTEND:20260619T031500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: South Korea at Mexico
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760442@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Australia at United States
+DESCRIPTION:2026 FIFA World Cup match: Australia at United States.\nStage:
+  group-stage.\nConfirm broadcast and lineup details during match week.\nS
+ ource feed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wor
+ ld/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:Lumen Field - Seattle\, Washington
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260619T190000Z
+DTEND:20260619T211500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Australia at United States
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760445@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Morocco at Scotland
+DESCRIPTION:2026 FIFA World Cup match: Morocco at Scotland.\nStage: group-
+ stage.\nConfirm broadcast and lineup details during match week.\nSource f
+ eed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scor
+ eboard?dates=20260611-20260719&limit=200
+LOCATION:Gillette Stadium - Foxborough\, Massachusetts
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260619T220000Z
+DTEND:20260620T001500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Morocco at Scotland
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760444@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Haiti at Brazil
+DESCRIPTION:2026 FIFA World Cup match: Haiti at Brazil.\nStage: group-stag
+ e.\nConfirm broadcast and lineup details during match week.\nSource feed:
+  https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboa
+ rd?dates=20260611-20260719&limit=200
+LOCATION:Lincoln Financial Field - Philadelphia\, Pennsylvania
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260620T003000Z
+DTEND:20260620T024500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Haiti at Brazil
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760443@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Paraguay at Türkiye
+DESCRIPTION:2026 FIFA World Cup match: Paraguay at Türkiye.\nStage: group-
+ stage.\nConfirm broadcast and lineup details during match week.\nSource f
+ eed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scor
+ eboard?dates=20260611-20260719&limit=200
+LOCATION:Levi's Stadium - Santa Clara\, California
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260620T030000Z
+DTEND:20260620T051500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Paraguay at Türkiye
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760447@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Sweden at Netherlands
+DESCRIPTION:2026 FIFA World Cup match: Sweden at Netherlands.\nStage: grou
+ p-stage.\nConfirm broadcast and lineup details during match week.\nSource
+  feed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/sc
+ oreboard?dates=20260611-20260719&limit=200
+LOCATION:NRG Stadium - Houston\, Texas
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260620T170000Z
+DTEND:20260620T191500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Sweden at Netherlands
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760448@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Ivory Coast at Germany
+DESCRIPTION:2026 FIFA World Cup match: Ivory Coast at Germany.\nStage: gro
+ up-stage.\nConfirm broadcast and lineup details during match week.\nSourc
+ e feed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/s
+ coreboard?dates=20260611-20260719&limit=200
+LOCATION:BMO Field - Toronto
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260620T200000Z
+DTEND:20260620T221500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Ivory Coast at Germany
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760446@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Curacao at Ecuador
+DESCRIPTION:2026 FIFA World Cup match: Curacao at Ecuador.\nStage: group-s
+ tage.\nConfirm broadcast and lineup details during match week.\nSource fe
+ ed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/score
+ board?dates=20260611-20260719&limit=200
+LOCATION:GEHA Field at Arrowhead Stadium - Kansas City\, Missouri
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260621T000000Z
+DTEND:20260621T021500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Curacao at Ecuador
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760449@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Japan at Tunisia
+DESCRIPTION:2026 FIFA World Cup match: Japan at Tunisia.\nStage: group-sta
+ ge.\nConfirm broadcast and lineup details during match week.\nSource feed
+ : https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scorebo
+ ard?dates=20260611-20260719&limit=200
+LOCATION:Estadio BBVA - Guadalupe
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260621T040000Z
+DTEND:20260621T061500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Japan at Tunisia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760453@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Saudi Arabia at Spain
+DESCRIPTION:2026 FIFA World Cup match: Saudi Arabia at Spain.\nStage: grou
+ p-stage.\nConfirm broadcast and lineup details during match week.\nSource
+  feed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/sc
+ oreboard?dates=20260611-20260719&limit=200
+LOCATION:Mercedes-Benz Stadium - Atlanta\, Georgia
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260621T160000Z
+DTEND:20260621T181500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Saudi Arabia at Spain
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760451@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Iran at Belgium
+DESCRIPTION:2026 FIFA World Cup match: Iran at Belgium.\nStage: group-stag
+ e.\nConfirm broadcast and lineup details during match week.\nSource feed:
+  https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboa
+ rd?dates=20260611-20260719&limit=200
+LOCATION:SoFi Stadium - Inglewood\, California
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260621T190000Z
+DTEND:20260621T211500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Iran at Belgium
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760450@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Cape Verde at Uruguay
+DESCRIPTION:2026 FIFA World Cup match: Cape Verde at Uruguay.\nStage: grou
+ p-stage.\nConfirm broadcast and lineup details during match week.\nSource
+  feed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/sc
+ oreboard?dates=20260611-20260719&limit=200
+LOCATION:Hard Rock Stadium - Miami Gardens\, Florida
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260621T220000Z
+DTEND:20260622T001500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Cape Verde at Uruguay
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760452@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Egypt at New Zealand
+DESCRIPTION:2026 FIFA World Cup match: Egypt at New Zealand.\nStage: group
+ -stage.\nConfirm broadcast and lineup details during match week.\nSource 
+ feed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/sco
+ reboard?dates=20260611-20260719&limit=200
+LOCATION:BC Place - Vancouver
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260622T010000Z
+DTEND:20260622T031500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Egypt at New Zealand
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760456@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Austria at Argentina
+DESCRIPTION:2026 FIFA World Cup match: Austria at Argentina.\nStage: group
+ -stage.\nConfirm broadcast and lineup details during match week.\nSource 
+ feed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/sco
+ reboard?dates=20260611-20260719&limit=200
+LOCATION:AT&T Stadium - Arlington\, Texas
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260622T170000Z
+DTEND:20260622T191500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Austria at Argentina
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760457@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Iraq at France
+DESCRIPTION:2026 FIFA World Cup match: Iraq at France.\nStage: group-stage
+ .\nConfirm broadcast and lineup details during match week.\nSource feed: 
+ https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboar
+ d?dates=20260611-20260719&limit=200
+LOCATION:Lincoln Financial Field - Philadelphia\, Pennsylvania
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260622T210000Z
+DTEND:20260622T231500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Iraq at France
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760454@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Senegal at Norway
+DESCRIPTION:2026 FIFA World Cup match: Senegal at Norway.\nStage: group-st
+ age.\nConfirm broadcast and lineup details during match week.\nSource fee
+ d: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreb
+ oard?dates=20260611-20260719&limit=200
+LOCATION:MetLife Stadium - East Rutherford\, New Jersey
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260623T000000Z
+DTEND:20260623T021500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Senegal at Norway
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760455@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Algeria at Jordan
+DESCRIPTION:2026 FIFA World Cup match: Algeria at Jordan.\nStage: group-st
+ age.\nConfirm broadcast and lineup details during match week.\nSource fee
+ d: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreb
+ oard?dates=20260611-20260719&limit=200
+LOCATION:Levi's Stadium - Santa Clara\, California
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260623T030000Z
+DTEND:20260623T051500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Algeria at Jordan
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760461@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Uzbekistan at Portugal
+DESCRIPTION:2026 FIFA World Cup match: Uzbekistan at Portugal.\nStage: gro
+ up-stage.\nConfirm broadcast and lineup details during match week.\nSourc
+ e feed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/s
+ coreboard?dates=20260611-20260719&limit=200
+LOCATION:NRG Stadium - Houston\, Texas
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260623T170000Z
+DTEND:20260623T191500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Uzbekistan at Portugal
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760458@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Ghana at England
+DESCRIPTION:2026 FIFA World Cup match: Ghana at England.\nStage: group-sta
+ ge.\nConfirm broadcast and lineup details during match week.\nSource feed
+ : https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scorebo
+ ard?dates=20260611-20260719&limit=200
+LOCATION:Gillette Stadium - Foxborough\, Massachusetts
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260623T200000Z
+DTEND:20260623T221500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Ghana at England
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760460@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Croatia at Panama
+DESCRIPTION:2026 FIFA World Cup match: Croatia at Panama.\nStage: group-st
+ age.\nConfirm broadcast and lineup details during match week.\nSource fee
+ d: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreb
+ oard?dates=20260611-20260719&limit=200
+LOCATION:BMO Field - Toronto
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260623T230000Z
+DTEND:20260624T011500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Croatia at Panama
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760459@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Congo DR at Colombia
+DESCRIPTION:2026 FIFA World Cup match: Congo DR at Colombia.\nStage: group
+ -stage.\nConfirm broadcast and lineup details during match week.\nSource 
+ feed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/sco
+ reboard?dates=20260611-20260719&limit=200
+LOCATION:Estadio Akron - Guadalajara
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260624T020000Z
+DTEND:20260624T041500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Congo DR at Colombia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760462@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Qatar at Bosnia-Herzegovina
+DESCRIPTION:2026 FIFA World Cup match: Qatar at Bosnia-Herzegovina.\nStage
+ : group-stage.\nConfirm broadcast and lineup details during match week.\n
+ Source feed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wo
+ rld/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:Lumen Field - Seattle\, Washington
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260624T190000Z
+DTEND:20260624T211500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Qatar at Bosnia-Herzegovina
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760463@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Canada at Switzerland
+DESCRIPTION:2026 FIFA World Cup match: Canada at Switzerland.\nStage: grou
+ p-stage.\nConfirm broadcast and lineup details during match week.\nSource
+  feed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/sc
+ oreboard?dates=20260611-20260719&limit=200
+LOCATION:BC Place - Vancouver
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260624T190000Z
+DTEND:20260624T211500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Canada at Switzerland
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760464@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Haiti at Morocco
+DESCRIPTION:2026 FIFA World Cup match: Haiti at Morocco.\nStage: group-sta
+ ge.\nConfirm broadcast and lineup details during match week.\nSource feed
+ : https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scorebo
+ ard?dates=20260611-20260719&limit=200
+LOCATION:Mercedes-Benz Stadium - Atlanta\, Georgia
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260624T220000Z
+DTEND:20260625T001500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Haiti at Morocco
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760465@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Brazil at Scotland
+DESCRIPTION:2026 FIFA World Cup match: Brazil at Scotland.\nStage: group-s
+ tage.\nConfirm broadcast and lineup details during match week.\nSource fe
+ ed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/score
+ board?dates=20260611-20260719&limit=200
+LOCATION:Hard Rock Stadium - Miami Gardens\, Florida
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260624T220000Z
+DTEND:20260625T001500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Brazil at Scotland
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760467@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Mexico at Czechia
+DESCRIPTION:2026 FIFA World Cup match: Mexico at Czechia.\nStage: group-st
+ age.\nConfirm broadcast and lineup details during match week.\nSource fee
+ d: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreb
+ oard?dates=20260611-20260719&limit=200
+LOCATION:Estadio Banorte - Mexico City
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260625T010000Z
+DTEND:20260625T031500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Mexico at Czechia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760466@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: South Korea at South Africa
+DESCRIPTION:2026 FIFA World Cup match: South Korea at South Africa.\nStage
+ : group-stage.\nConfirm broadcast and lineup details during match week.\n
+ Source feed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wo
+ rld/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:Estadio BBVA - Guadalupe
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260625T010000Z
+DTEND:20260625T031500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: South Korea at South Africa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760473@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Ivory Coast at Curacao
+DESCRIPTION:2026 FIFA World Cup match: Ivory Coast at Curacao.\nStage: gro
+ up-stage.\nConfirm broadcast and lineup details during match week.\nSourc
+ e feed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/s
+ coreboard?dates=20260611-20260719&limit=200
+LOCATION:Lincoln Financial Field - Philadelphia\, Pennsylvania
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260625T200000Z
+DTEND:20260625T221500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Ivory Coast at Curacao
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760468@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Germany at Ecuador
+DESCRIPTION:2026 FIFA World Cup match: Germany at Ecuador.\nStage: group-s
+ tage.\nConfirm broadcast and lineup details during match week.\nSource fe
+ ed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/score
+ board?dates=20260611-20260719&limit=200
+LOCATION:MetLife Stadium - East Rutherford\, New Jersey
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260625T200000Z
+DTEND:20260625T221500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Germany at Ecuador
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760471@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Sweden at Japan
+DESCRIPTION:2026 FIFA World Cup match: Sweden at Japan.\nStage: group-stag
+ e.\nConfirm broadcast and lineup details during match week.\nSource feed:
+  https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboa
+ rd?dates=20260611-20260719&limit=200
+LOCATION:AT&T Stadium - Arlington\, Texas
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260625T230000Z
+DTEND:20260626T011500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Sweden at Japan
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760472@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Netherlands at Tunisia
+DESCRIPTION:2026 FIFA World Cup match: Netherlands at Tunisia.\nStage: gro
+ up-stage.\nConfirm broadcast and lineup details during match week.\nSourc
+ e feed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/s
+ coreboard?dates=20260611-20260719&limit=200
+LOCATION:GEHA Field at Arrowhead Stadium - Kansas City\, Missouri
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260625T230000Z
+DTEND:20260626T011500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Netherlands at Tunisia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760469@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Australia at Paraguay
+DESCRIPTION:2026 FIFA World Cup match: Australia at Paraguay.\nStage: grou
+ p-stage.\nConfirm broadcast and lineup details during match week.\nSource
+  feed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/sc
+ oreboard?dates=20260611-20260719&limit=200
+LOCATION:Levi's Stadium - Santa Clara\, California
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260626T020000Z
+DTEND:20260626T041500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Australia at Paraguay
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760470@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: United States at Türkiye
+DESCRIPTION:2026 FIFA World Cup match: United States at Türkiye.\nStage: g
+ roup-stage.\nConfirm broadcast and lineup details during match week.\nSou
+ rce feed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world
+ /scoreboard?dates=20260611-20260719&limit=200
+LOCATION:SoFi Stadium - Inglewood\, California
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260626T020000Z
+DTEND:20260626T041500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: United States at Türkiye
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760475@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: France at Norway
+DESCRIPTION:2026 FIFA World Cup match: France at Norway.\nStage: group-sta
+ ge.\nConfirm broadcast and lineup details during match week.\nSource feed
+ : https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scorebo
+ ard?dates=20260611-20260719&limit=200
+LOCATION:Gillette Stadium - Foxborough\, Massachusetts
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260626T190000Z
+DTEND:20260626T211500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: France at Norway
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760474@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Iraq at Senegal
+DESCRIPTION:2026 FIFA World Cup match: Iraq at Senegal.\nStage: group-stag
+ e.\nConfirm broadcast and lineup details during match week.\nSource feed:
+  https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboa
+ rd?dates=20260611-20260719&limit=200
+LOCATION:BMO Field - Toronto
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260626T190000Z
+DTEND:20260626T211500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Iraq at Senegal
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760478@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Saudi Arabia at Cape Verde
+DESCRIPTION:2026 FIFA World Cup match: Saudi Arabia at Cape Verde.\nStage:
+  group-stage.\nConfirm broadcast and lineup details during match week.\nS
+ ource feed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wor
+ ld/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:NRG Stadium - Houston\, Texas
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260627T000000Z
+DTEND:20260627T021500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Saudi Arabia at Cape Verde
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760479@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Spain at Uruguay
+DESCRIPTION:2026 FIFA World Cup match: Spain at Uruguay.\nStage: group-sta
+ ge.\nConfirm broadcast and lineup details during match week.\nSource feed
+ : https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scorebo
+ ard?dates=20260611-20260719&limit=200
+LOCATION:Estadio Akron - Guadalajara
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260627T000000Z
+DTEND:20260627T021500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Spain at Uruguay
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760476@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Iran at Egypt
+DESCRIPTION:2026 FIFA World Cup match: Iran at Egypt.\nStage: group-stage.
+ \nConfirm broadcast and lineup details during match week.\nSource feed: h
+ ttps://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard
+ ?dates=20260611-20260719&limit=200
+LOCATION:Lumen Field - Seattle\, Washington
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260627T030000Z
+DTEND:20260627T051500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Iran at Egypt
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760477@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Belgium at New Zealand
+DESCRIPTION:2026 FIFA World Cup match: Belgium at New Zealand.\nStage: gro
+ up-stage.\nConfirm broadcast and lineup details during match week.\nSourc
+ e feed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/s
+ coreboard?dates=20260611-20260719&limit=200
+LOCATION:BC Place - Vancouver
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260627T030000Z
+DTEND:20260627T051500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Belgium at New Zealand
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760480@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Ghana at Croatia
+DESCRIPTION:2026 FIFA World Cup match: Ghana at Croatia.\nStage: group-sta
+ ge.\nConfirm broadcast and lineup details during match week.\nSource feed
+ : https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scorebo
+ ard?dates=20260611-20260719&limit=200
+LOCATION:Lincoln Financial Field - Philadelphia\, Pennsylvania
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260627T210000Z
+DTEND:20260627T231500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Ghana at Croatia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760485@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: England at Panama
+DESCRIPTION:2026 FIFA World Cup match: England at Panama.\nStage: group-st
+ age.\nConfirm broadcast and lineup details during match week.\nSource fee
+ d: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreb
+ oard?dates=20260611-20260719&limit=200
+LOCATION:MetLife Stadium - East Rutherford\, New Jersey
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260627T210000Z
+DTEND:20260627T231500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: England at Panama
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760481@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Portugal at Colombia
+DESCRIPTION:2026 FIFA World Cup match: Portugal at Colombia.\nStage: group
+ -stage.\nConfirm broadcast and lineup details during match week.\nSource 
+ feed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/sco
+ reboard?dates=20260611-20260719&limit=200
+LOCATION:Hard Rock Stadium - Miami Gardens\, Florida
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260627T233000Z
+DTEND:20260628T014500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Portugal at Colombia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760482@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Uzbekistan at Congo DR
+DESCRIPTION:2026 FIFA World Cup match: Uzbekistan at Congo DR.\nStage: gro
+ up-stage.\nConfirm broadcast and lineup details during match week.\nSourc
+ e feed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/s
+ coreboard?dates=20260611-20260719&limit=200
+LOCATION:Mercedes-Benz Stadium - Atlanta\, Georgia
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260627T233000Z
+DTEND:20260628T014500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Uzbekistan at Congo DR
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760484@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Austria at Algeria
+DESCRIPTION:2026 FIFA World Cup match: Austria at Algeria.\nStage: group-s
+ tage.\nConfirm broadcast and lineup details during match week.\nSource fe
+ ed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/score
+ board?dates=20260611-20260719&limit=200
+LOCATION:GEHA Field at Arrowhead Stadium - Kansas City\, Missouri
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260628T020000Z
+DTEND:20260628T041500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Austria at Algeria
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760483@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Argentina at Jordan
+DESCRIPTION:2026 FIFA World Cup match: Argentina at Jordan.\nStage: group-
+ stage.\nConfirm broadcast and lineup details during match week.\nSource f
+ eed: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scor
+ eboard?dates=20260611-20260719&limit=200
+LOCATION:AT&T Stadium - Arlington\, Texas
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260628T020000Z
+DTEND:20260628T041500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Argentina at Jordan
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760486@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Group B 2nd Place at Group A 2nd Place
+DESCRIPTION:2026 FIFA World Cup match: Group B 2nd Place at Group A 2nd Pl
+ ace.\nStage: round-of-32.\nConfirm broadcast and lineup details during ma
+ tch week.\nSource feed: https://site.api.espn.com/apis/site/v2/sports/soc
+ cer/fifa.world/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:SoFi Stadium - Inglewood\, California
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260628T190000Z
+DTEND:20260628T211500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Group B 2nd Place at Group A 2nd Place
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760487@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Group F 2nd Place at Group C Winner
+DESCRIPTION:2026 FIFA World Cup match: Group F 2nd Place at Group C Winner
+ .\nStage: round-of-32.\nConfirm broadcast and lineup details during match
+  week.\nSource feed: https://site.api.espn.com/apis/site/v2/sports/soccer
+ /fifa.world/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:NRG Stadium - Houston\, Texas
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260629T170000Z
+DTEND:20260629T191500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Group F 2nd Place at Group C Winner
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760489@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Third Place Group A/B/C/D/F at Group E Winner
+DESCRIPTION:2026 FIFA World Cup match: Third Place Group A/B/C/D/F at Grou
+ p E Winner.\nStage: round-of-32.\nConfirm broadcast and lineup details du
+ ring match week.\nSource feed: https://site.api.espn.com/apis/site/v2/spo
+ rts/soccer/fifa.world/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:Gillette Stadium - Foxborough\, Massachusetts
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260629T203000Z
+DTEND:20260629T224500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Third Place Group A/B/C/D/F at Group E Winner
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760488@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Group C 2nd Place at Group F Winner
+DESCRIPTION:2026 FIFA World Cup match: Group C 2nd Place at Group F Winner
+ .\nStage: round-of-32.\nConfirm broadcast and lineup details during match
+  week.\nSource feed: https://site.api.espn.com/apis/site/v2/sports/soccer
+ /fifa.world/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:Estadio BBVA - Guadalupe
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260630T010000Z
+DTEND:20260630T031500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Group C 2nd Place at Group F Winner
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760490@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Group I 2nd Place at Group E 2nd Place
+DESCRIPTION:2026 FIFA World Cup match: Group I 2nd Place at Group E 2nd Pl
+ ace.\nStage: round-of-32.\nConfirm broadcast and lineup details during ma
+ tch week.\nSource feed: https://site.api.espn.com/apis/site/v2/sports/soc
+ cer/fifa.world/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:AT&T Stadium - Arlington\, Texas
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260630T170000Z
+DTEND:20260630T191500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Group I 2nd Place at Group E 2nd Place
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760492@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Third Place Group C/D/F/G/H at Group I Winner
+DESCRIPTION:2026 FIFA World Cup match: Third Place Group C/D/F/G/H at Grou
+ p I Winner.\nStage: round-of-32.\nConfirm broadcast and lineup details du
+ ring match week.\nSource feed: https://site.api.espn.com/apis/site/v2/spo
+ rts/soccer/fifa.world/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:MetLife Stadium - East Rutherford\, New Jersey
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260630T210000Z
+DTEND:20260630T231500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Third Place Group C/D/F/G/H at Group I Winner
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760491@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Third Place Group C/E/F/H/I at Group A Winner
+DESCRIPTION:2026 FIFA World Cup match: Third Place Group C/E/F/H/I at Grou
+ p A Winner.\nStage: round-of-32.\nConfirm broadcast and lineup details du
+ ring match week.\nSource feed: https://site.api.espn.com/apis/site/v2/spo
+ rts/soccer/fifa.world/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:Estadio Banorte - Mexico City
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260701T010000Z
+DTEND:20260701T031500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Third Place Group C/E/F/H/I at Group A Winner
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760495@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Third Place Group E/H/I/J/K at Group L Winner
+DESCRIPTION:2026 FIFA World Cup match: Third Place Group E/H/I/J/K at Grou
+ p L Winner.\nStage: round-of-32.\nConfirm broadcast and lineup details du
+ ring match week.\nSource feed: https://site.api.espn.com/apis/site/v2/spo
+ rts/soccer/fifa.world/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:Mercedes-Benz Stadium - Atlanta\, Georgia
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260701T160000Z
+DTEND:20260701T181500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Third Place Group E/H/I/J/K at Group L Winner
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760493@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Third Place Group A/E/H/I/J at Group G Winner
+DESCRIPTION:2026 FIFA World Cup match: Third Place Group A/E/H/I/J at Grou
+ p G Winner.\nStage: round-of-32.\nConfirm broadcast and lineup details du
+ ring match week.\nSource feed: https://site.api.espn.com/apis/site/v2/spo
+ rts/soccer/fifa.world/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:Lumen Field - Seattle\, Washington
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260701T200000Z
+DTEND:20260701T221500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Third Place Group A/E/H/I/J at Group G Winner
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760494@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Third Place Group B/E/F/I/J at Group D Winner
+DESCRIPTION:2026 FIFA World Cup match: Third Place Group B/E/F/I/J at Grou
+ p D Winner.\nStage: round-of-32.\nConfirm broadcast and lineup details du
+ ring match week.\nSource feed: https://site.api.espn.com/apis/site/v2/spo
+ rts/soccer/fifa.world/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:Levi's Stadium - Santa Clara\, California
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260702T000000Z
+DTEND:20260702T021500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Third Place Group B/E/F/I/J at Group D Winner
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760497@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Group J 2nd Place at Group H Winner
+DESCRIPTION:2026 FIFA World Cup match: Group J 2nd Place at Group H Winner
+ .\nStage: round-of-32.\nConfirm broadcast and lineup details during match
+  week.\nSource feed: https://site.api.espn.com/apis/site/v2/sports/soccer
+ /fifa.world/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:SoFi Stadium - Inglewood\, California
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260702T190000Z
+DTEND:20260702T211500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Group J 2nd Place at Group H Winner
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760496@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Group L 2nd Place at Group K 2nd Place
+DESCRIPTION:2026 FIFA World Cup match: Group L 2nd Place at Group K 2nd Pl
+ ace.\nStage: round-of-32.\nConfirm broadcast and lineup details during ma
+ tch week.\nSource feed: https://site.api.espn.com/apis/site/v2/sports/soc
+ cer/fifa.world/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:BMO Field - Toronto
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260702T230000Z
+DTEND:20260703T011500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Group L 2nd Place at Group K 2nd Place
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760498@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Third Place Group E/F/G/I/J at Group B Winner
+DESCRIPTION:2026 FIFA World Cup match: Third Place Group E/F/G/I/J at Grou
+ p B Winner.\nStage: round-of-32.\nConfirm broadcast and lineup details du
+ ring match week.\nSource feed: https://site.api.espn.com/apis/site/v2/spo
+ rts/soccer/fifa.world/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:BC Place - Vancouver
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260703T030000Z
+DTEND:20260703T051500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Third Place Group E/F/G/I/J at Group B Winner
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760499@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Group G 2nd Place at Group D 2nd Place
+DESCRIPTION:2026 FIFA World Cup match: Group G 2nd Place at Group D 2nd Pl
+ ace.\nStage: round-of-32.\nConfirm broadcast and lineup details during ma
+ tch week.\nSource feed: https://site.api.espn.com/apis/site/v2/sports/soc
+ cer/fifa.world/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:AT&T Stadium - Arlington\, Texas
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260703T180000Z
+DTEND:20260703T201500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Group G 2nd Place at Group D 2nd Place
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760500@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Group H 2nd Place at Group J Winner
+DESCRIPTION:2026 FIFA World Cup match: Group H 2nd Place at Group J Winner
+ .\nStage: round-of-32.\nConfirm broadcast and lineup details during match
+  week.\nSource feed: https://site.api.espn.com/apis/site/v2/sports/soccer
+ /fifa.world/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:Hard Rock Stadium - Miami Gardens\, Florida
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260703T220000Z
+DTEND:20260704T001500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Group H 2nd Place at Group J Winner
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760501@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Third Place Group D/E/I/J/L at Group K Winner
+DESCRIPTION:2026 FIFA World Cup match: Third Place Group D/E/I/J/L at Grou
+ p K Winner.\nStage: round-of-32.\nConfirm broadcast and lineup details du
+ ring match week.\nSource feed: https://site.api.espn.com/apis/site/v2/spo
+ rts/soccer/fifa.world/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:GEHA Field at Arrowhead Stadium - Kansas City\, Missouri
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260704T013000Z
+DTEND:20260704T034500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Third Place Group D/E/I/J/L at Group K Winner
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760502@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Round of 32 3 Winner at Round of 32 1 Winner
+DESCRIPTION:2026 FIFA World Cup match: Round of 32 3 Winner at Round of 32
+  1 Winner.\nStage: round-of-16.\nConfirm broadcast and lineup details dur
+ ing match week.\nSource feed: https://site.api.espn.com/apis/site/v2/spor
+ ts/soccer/fifa.world/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:NRG Stadium - Houston\, Texas
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260704T170000Z
+DTEND:20260704T191500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Round of 32 3 Winner at Round of 32 1 Winner
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760503@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Round of 32 5 Winner at Round of 32 2 Winner
+DESCRIPTION:2026 FIFA World Cup match: Round of 32 5 Winner at Round of 32
+  2 Winner.\nStage: round-of-16.\nConfirm broadcast and lineup details dur
+ ing match week.\nSource feed: https://site.api.espn.com/apis/site/v2/spor
+ ts/soccer/fifa.world/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:Lincoln Financial Field - Philadelphia\, Pennsylvania
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260704T210000Z
+DTEND:20260704T231500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Round of 32 5 Winner at Round of 32 2 Winner
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760504@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Round of 32 6 Winner at Round of 32 4 Winner
+DESCRIPTION:2026 FIFA World Cup match: Round of 32 6 Winner at Round of 32
+  4 Winner.\nStage: round-of-16.\nConfirm broadcast and lineup details dur
+ ing match week.\nSource feed: https://site.api.espn.com/apis/site/v2/spor
+ ts/soccer/fifa.world/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:MetLife Stadium - East Rutherford\, New Jersey
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260705T200000Z
+DTEND:20260705T221500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Round of 32 6 Winner at Round of 32 4 Winner
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760505@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Round of 32 8 Winner at Round of 32 7 Winner
+DESCRIPTION:2026 FIFA World Cup match: Round of 32 8 Winner at Round of 32
+  7 Winner.\nStage: round-of-16.\nConfirm broadcast and lineup details dur
+ ing match week.\nSource feed: https://site.api.espn.com/apis/site/v2/spor
+ ts/soccer/fifa.world/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:Estadio Banorte - Mexico City
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260706T000000Z
+DTEND:20260706T021500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Round of 32 8 Winner at Round of 32 7 Winner
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760506@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Round of 32 12 Winner at Round of 32 11 Winner
+DESCRIPTION:2026 FIFA World Cup match: Round of 32 12 Winner at Round of 3
+ 2 11 Winner.\nStage: round-of-16.\nConfirm broadcast and lineup details d
+ uring match week.\nSource feed: https://site.api.espn.com/apis/site/v2/sp
+ orts/soccer/fifa.world/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:AT&T Stadium - Arlington\, Texas
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260706T190000Z
+DTEND:20260706T211500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Round of 32 12 Winner at Round of 32 11 Winner
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760507@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Round of 32 10 Winner at Round of 32 9 Winner
+DESCRIPTION:2026 FIFA World Cup match: Round of 32 10 Winner at Round of 3
+ 2 9 Winner.\nStage: round-of-16.\nConfirm broadcast and lineup details du
+ ring match week.\nSource feed: https://site.api.espn.com/apis/site/v2/spo
+ rts/soccer/fifa.world/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:Lumen Field - Seattle\, Washington
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260707T000000Z
+DTEND:20260707T021500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Round of 32 10 Winner at Round of 32 9 Winner
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760509@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Round of 32 16 Winner at Round of 32 14 Winner
+DESCRIPTION:2026 FIFA World Cup match: Round of 32 16 Winner at Round of 3
+ 2 14 Winner.\nStage: round-of-16.\nConfirm broadcast and lineup details d
+ uring match week.\nSource feed: https://site.api.espn.com/apis/site/v2/sp
+ orts/soccer/fifa.world/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:Mercedes-Benz Stadium - Atlanta\, Georgia
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260707T160000Z
+DTEND:20260707T181500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Round of 32 16 Winner at Round of 32 14 Winner
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760508@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Round of 32 15 Winner at Round of 32 13 Winner
+DESCRIPTION:2026 FIFA World Cup match: Round of 32 15 Winner at Round of 3
+ 2 13 Winner.\nStage: round-of-16.\nConfirm broadcast and lineup details d
+ uring match week.\nSource feed: https://site.api.espn.com/apis/site/v2/sp
+ orts/soccer/fifa.world/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:BC Place - Vancouver
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260707T200000Z
+DTEND:20260707T221500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Round of 32 15 Winner at Round of 32 13 Winner
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760510@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Round of 16 2 Winner at Round of 16 1 Winner
+DESCRIPTION:2026 FIFA World Cup match: Round of 16 2 Winner at Round of 16
+  1 Winner.\nStage: quarterfinals.\nConfirm broadcast and lineup details d
+ uring match week.\nSource feed: https://site.api.espn.com/apis/site/v2/sp
+ orts/soccer/fifa.world/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:Gillette Stadium - Foxborough\, Massachusetts
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260709T200000Z
+DTEND:20260709T221500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Round of 16 2 Winner at Round of 16 1 Winner
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760511@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Round of 16 6 Winner at Round of 16 5 Winner
+DESCRIPTION:2026 FIFA World Cup match: Round of 16 6 Winner at Round of 16
+  5 Winner.\nStage: quarterfinals.\nConfirm broadcast and lineup details d
+ uring match week.\nSource feed: https://site.api.espn.com/apis/site/v2/sp
+ orts/soccer/fifa.world/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:SoFi Stadium - Inglewood\, California
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260710T190000Z
+DTEND:20260710T211500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Round of 16 6 Winner at Round of 16 5 Winner
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760512@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Round of 16 4 Winner at Round of 16 3 Winner
+DESCRIPTION:2026 FIFA World Cup match: Round of 16 4 Winner at Round of 16
+  3 Winner.\nStage: quarterfinals.\nConfirm broadcast and lineup details d
+ uring match week.\nSource feed: https://site.api.espn.com/apis/site/v2/sp
+ orts/soccer/fifa.world/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:Hard Rock Stadium - Miami Gardens\, Florida
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260711T210000Z
+DTEND:20260711T231500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Round of 16 4 Winner at Round of 16 3 Winner
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760513@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Round of 16 8 Winner at Round of 16 7 Winner
+DESCRIPTION:2026 FIFA World Cup match: Round of 16 8 Winner at Round of 16
+  7 Winner.\nStage: quarterfinals.\nConfirm broadcast and lineup details d
+ uring match week.\nSource feed: https://site.api.espn.com/apis/site/v2/sp
+ orts/soccer/fifa.world/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:GEHA Field at Arrowhead Stadium - Kansas City\, Missouri
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260712T010000Z
+DTEND:20260712T031500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Round of 16 8 Winner at Round of 16 7 Winner
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760514@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Quarterfinal 2 Winner at Quarterfinal 1 Winner
+DESCRIPTION:2026 FIFA World Cup match: Quarterfinal 2 Winner at Quarterfin
+ al 1 Winner.\nStage: semifinals.\nConfirm broadcast and lineup details du
+ ring match week.\nSource feed: https://site.api.espn.com/apis/site/v2/spo
+ rts/soccer/fifa.world/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:AT&T Stadium - Arlington\, Texas
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260714T190000Z
+DTEND:20260714T211500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Quarterfinal 2 Winner at Quarterfinal 1 Winner
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760515@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Quarterfinal 4 Winner at Quarterfinal 3 Winner
+DESCRIPTION:2026 FIFA World Cup match: Quarterfinal 4 Winner at Quarterfin
+ al 3 Winner.\nStage: semifinals.\nConfirm broadcast and lineup details du
+ ring match week.\nSource feed: https://site.api.espn.com/apis/site/v2/spo
+ rts/soccer/fifa.world/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:Mercedes-Benz Stadium - Atlanta\, Georgia
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260715T190000Z
+DTEND:20260715T211500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Quarterfinal 4 Winner at Quarterfinal 3 Winner
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760516@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Semifinal 2 Loser at Semifinal 1 Loser
+DESCRIPTION:2026 FIFA World Cup match: Semifinal 2 Loser at Semifinal 1 Lo
+ ser.\nStage: 3rd-place-match.\nConfirm broadcast and lineup details durin
+ g match week.\nSource feed: https://site.api.espn.com/apis/site/v2/sports
+ /soccer/fifa.world/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:Hard Rock Stadium - Miami Gardens\, Florida
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260718T210000Z
+DTEND:20260718T231500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Semifinal 2 Loser at Semifinal 1 Loser
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-cup-2026-760517@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:World Cup: Semifinal 2 Winner at Semifinal 1 Winner
+DESCRIPTION:2026 FIFA World Cup match: Semifinal 2 Winner at Semifinal 1 W
+ inner.\nStage: final.\nConfirm broadcast and lineup details during match 
+ week.\nSource feed: https://site.api.espn.com/apis/site/v2/sports/soccer/
+ fifa.world/scoreboard?dates=20260611-20260719&limit=200
+LOCATION:MetLife Stadium - East Rutherford\, New Jersey
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260719T190000Z
+DTEND:20260719T211500Z
+URL:https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:World Cup: Semifinal 2 Winner at Semifinal 1 Winner
+END:VALARM
+END:VEVENT
+END:VCALENDAR

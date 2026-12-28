@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Baseball">
+  <defs>
+    <radialGradient id="g" cx="34%" cy="26%" r="76%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.62" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#d9e2ec"/>
+    </radialGradient>
+  </defs>
+  <circle cx="80" cy="80" r="70" fill="url(#g)" stroke="#101522" stroke-width="6"/>
+  <g fill="none" stroke="#e11d48" stroke-width="5" stroke-linecap="round">
+    <path d="M45 20c26 31 26 89 0 120"/>
+    <path d="M115 20c-26 31-26 89 0 120"/>
+    <path d="M53 42l-12 8M56 62l-13 6M56 82l-14 3M53 102l-13-2M46 122l-11-6"/>
+    <path d="M107 42l12 8M104 62l13 6M104 82l14 3M107 102l13-2M114 122l11-6"/>
+  </g>
+  <circle cx="58" cy="38" r="12" fill="#ffffff" opacity="0.78"/>
+</svg>

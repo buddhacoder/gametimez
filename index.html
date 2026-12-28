@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GameTimez | Know what is on before the group chat does</title>
+    <meta
+      name="description"
+      content="GameTimez helps fans choose sports calendars by sport and region, with dates, watch links, local teams, official resources, and reminders."
+    >
+    <meta property="og:title" content="GameTimez">
+    <meta
+      property="og:description"
+      content="Choose a sport, pick whole-sport or local-team calendars, then add the schedule to Google Calendar or any app that supports ICS."
+    >
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#061510">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Sora:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="GameTimez home">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="brand-mark-top">G</span>
+          <span class="brand-mark-bottom">TZ</span>
+        </span>
+        <span class="brand-copy">
+          <span class="brand-name">GameTimez</span>
+          <span class="brand-line">sports calendars</span>
+        </span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#finder">Find calendars</a>
+        <a href="#week">This week</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section id="finder" class="hero finder-hero">
+        <div class="hero-art" aria-hidden="true">
+          <span class="field-line line-one"></span>
+          <span class="field-line line-two"></span>
+          <span class="field-line line-three"></span>
+          <span class="motion-ball ball-one"></span>
+          <span class="motion-ball ball-two"></span>
+          <span class="motion-ball ball-three"></span>
+        </div>
+
+        <div class="finder-layout">
+          <div class="finder-copy">
+            <p class="eyebrow">GameTimez</p>
+            <h1>I want to follow <span id="hero-sport">pickleball</span>.</h1>
+            <p class="hero-copy">
+              Choose a sport. Follow the whole league, the big events, or the teams
+              near you. GameTimez builds the calendar for your market, then reuses
+              the cached feed for the next fan who wants the same thing.
+            </p>
+            <div class="format-mini" aria-label="Supported calendar formats">
+              <span>Google Calendar</span>
+              <span>Apple Calendar</span>
+              <span>Outlook</span>
+              <span>ICS feeds</span>
+            </div>
+          </div>
+
+          <section class="finder-card" aria-label="Calendar finder">
+            <div class="finder-card-top">
+              <span class="finder-stage">
+                <span class="sport-icon" aria-hidden="true"></span>
+                <span>Pick your calendar</span>
+              </span>
+            </div>
+
+            <div class="sport-tabs" role="tablist" aria-label="Choose a sport">
+              <button class="sport-tab is-active" type="button" data-sport-target="pickleball">Pickleball</button>
+              <button class="sport-tab" type="button" data-sport-target="basketball">Basketball</button>
+              <button class="sport-tab" type="button" data-sport-target="football">Football</button>
+              <button class="sport-tab" type="button" data-sport-target="soccer">Soccer</button>
+              <button class="sport-tab" type="button" data-sport-target="baseball">Baseball</button>
+              <button class="sport-tab" type="button" data-sport-target="hockey">Hockey</button>
+              <button class="sport-tab" type="button" data-sport-target="racing">Racing</button>
+              <button class="sport-tab" type="button" data-sport-target="all-sports">All sports</button>
+            </div>
+
+            <div class="location-row">
+              <div>
+                <strong>Your local teams</strong>
+                <span id="region-status">Choose an area or let the browser detect it.</span>
+              </div>
+              <div class="location-actions">
+                <select id="region-select" aria-label="Choose local market">
+                  <option value="none">Choose area</option>
+                  <option value="south-florida">Miami / South Florida</option>
+                  <option value="new-york">New York</option>
+                  <option value="los-angeles">Los Angeles</option>
+                  <option value="chicago">Chicago</option>
+                  <option value="dallas">Dallas</option>
+                  <option value="bay-area">Bay Area</option>
+                  <option value="atlanta">Atlanta</option>
+                  <option value="boston">Boston</option>
+                </select>
+                <button class="small-button" type="button" id="detect-location">Use my location</button>
+              </div>
+            </div>
+
+            <div class="dynamic-calendar" aria-live="polite">
+              <div>
+                <span class="dynamic-kicker">Built for you</span>
+                <h2 id="dynamic-title">Download South Florida pickleball calendar</h2>
+                <p id="dynamic-copy">
+                  Pick a sport and area. The hosted feed updates from schedule sources and serves from cache when it already exists.
+                </p>
+              </div>
+              <div class="calendar-actions dynamic-actions">
+                <a class="button download" id="dynamic-download" href="/api/calendar?market=south-florida&sport=pickleball" download>
+                  Download South Florida pickleball calendar
+                </a>
+                <a class="button secondary light" id="dynamic-feed" href="/api/calendar?market=south-florida&sport=pickleball">
+                  Open hosted ICS feed
+                </a>
+              </div>
+              <div class="dynamic-preview">
+                <strong id="dynamic-status">Ready to generate.</strong>
+                <ul id="dynamic-events">
+                  <li>Choose a market to preview upcoming events.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="finder-panels">
+              <article class="finder-panel is-active" data-sport-panel="pickleball">
+                <h2>Pickleball calendars</h2>
+                <p>Follow the pro game, find nearby tournaments, or share a beginner-friendly calendar with friends.</p>
+                <div class="scope-grid">
+                  <div class="scope-card live-card">
+                    <span>Whole sport</span>
+                    <h3>Pro and Fan Calendar</h3>
+                    <p>PPA, MLP, APP, majors, watch links, replays, tickets, and official pages.</p>
+                    <div class="calendar-actions">
+                      <a
+                        class="button primary"
+                        href="https://calendar.google.com/calendar/u/0?cid=904a297ddd543d7a20e33c8a8d1ad906ab85461e3907c8bd6bec47d1a77aee76%40group.calendar.google.com"
+                        target="_blank"
+                        rel="noopener"
+                      >
+                        Subscribe in Google
+                      </a>
+                      <a
+                        class="button secondary light"
+                        href="https://calendar.google.com/calendar/ical/904a297ddd543d7a20e33c8a8d1ad906ab85461e3907c8bd6bec47d1a77aee76%40group.calendar.google.com/public/basic.ics"
+                        target="_blank"
+                        rel="noopener"
+                      >
+                        Apple / Outlook feed
+                      </a>
+                      <a
+                        class="button download"
+                        href="calendars/pickleball-fan.ics"
+                        download
+                      >
+                        Download pickleball fan calendar
+                      </a>
+                    </div>
+                    <p class="calendar-note">Google opens Google Calendar. ICS works with Apple Calendar, Outlook, and most calendar apps.</p>
+                  </div>
+                  <div class="scope-card live-card">
+                    <span>Local journey</span>
+                    <h3>Local Pickleball Events</h3>
+                    <p>Local tournaments, camps, registration windows, nearby pro stops, and youth/senior-friendly pathways.</p>
+                    <div class="calendar-actions">
+                      <a
+                        class="button primary"
+                        href="https://calendar.google.com/calendar/u/0?cid=7e82d8cd4757f375e94aa3797499173d943cddb648e6984aa91e18d2c646d45d%40group.calendar.google.com"
+                        target="_blank"
+                        rel="noopener"
+                      >
+                        Subscribe in Google
+                      </a>
+                      <a
+                        class="button secondary light"
+                        href="https://calendar.google.com/calendar/ical/7e82d8cd4757f375e94aa3797499173d943cddb648e6984aa91e18d2c646d45d%40group.calendar.google.com/public/basic.ics"
+                        target="_blank"
+                        rel="noopener"
+                      >
+                        Apple / Outlook feed
+                      </a>
+                      <a
+                        class="button download"
+                        href="calendars/south-florida-pickleball.ics"
+                        download
+                      >
+                        Download South Florida pickleball calendar
+                      </a>
+                    </div>
+                    <p class="calendar-note">Google opens Google Calendar. ICS works with Apple Calendar, Outlook, and most calendar apps.</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="finder-panel" data-sport-panel="basketball" hidden>
+                <h2>Basketball calendars</h2>
+                <p>Get your market’s NBA team when the schedule is live. If the league has not released dates yet, GameTimez gives you a watchlist instead of fake games.</p>
+                <div class="scope-grid single">
+                  <div class="scope-card">
+                    <span>NBA</span>
+                    <h3>Market NBA Calendar</h3>
+                    <p>Team schedule when available, release reminders when the season has not been published yet.</p>
+                    <div class="calendar-actions">
+                      <a class="button download" href="calendars/miami-heat-schedule-watchlist.ics" download>
+                        Download basketball calendar
+                      </a>
+                    </div>
+                    <p class="calendar-note">No fake game dates. This becomes a real Heat calendar after the NBA publishes the schedule.</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="finder-panel" data-sport-panel="football" hidden>
+                <h2>Football calendars</h2>
+                <p>Your NFL team first, with college football added when a verified local college schedule is mapped.</p>
+                <div class="scope-grid">
+                  <div class="scope-card">
+                    <span>NFL</span>
+                    <h3>Market NFL Calendar</h3>
+                    <p>Regular-season games with kickoff times, opponents, venues, and reminders.</p>
+                    <div class="calendar-actions">
+                      <a class="button download" href="calendars/miami-dolphins-2026.ics" download>
+                        Download football calendar
+                      </a>
+                    </div>
+                  </div>
+                  <div class="scope-card">
+                    <span>College</span>
+                    <h3>Local College Football</h3>
+                    <p>Official date-holders where a local college schedule is verified.</p>
+                    <div class="calendar-actions">
+                      <a class="button download" href="calendars/miami-hurricanes-football-2026.ics" download>
+                        Download Hurricanes calendar
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="finder-panel" data-sport-panel="soccer" hidden>
+                <h2>Soccer calendars</h2>
+                <p>Your local MLS club plus the World Cup, because soccer calendars should work for both club nights and global windows.</p>
+                <div class="scope-grid">
+                  <div class="scope-card">
+                    <span>World Cup</span>
+                    <h3>World Cup 2026</h3>
+                    <p>All 104 matches with stadiums, kickoff times, and match-day reminders.</p>
+                    <div class="calendar-actions">
+                      <a class="button download" href="calendars/world-cup-2026.ics" download>
+                        Download soccer calendar
+                      </a>
+                    </div>
+                  </div>
+                  <div class="scope-card">
+                    <span>MLS</span>
+                    <h3>Market MLS Calendar</h3>
+                    <p>Local club schedule when available, including home and away matches.</p>
+                    <div class="calendar-actions">
+                      <a class="button download" href="calendars/inter-miami-2026.ics" download>
+                        Download Inter Miami calendar
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="finder-panel" data-sport-panel="baseball" hidden>
+                <h2>Baseball calendars</h2>
+                <p>A home-games-only MLB calendar, because that is the one you can actually use to decide when to go.</p>
+                <div class="scope-grid single">
+                  <div class="scope-card">
+                    <span>Home games</span>
+                    <h3>Market MLB Home Games</h3>
+                    <p>Regular-season home games with opponent, first pitch, ballpark, and reminders.</p>
+                    <div class="calendar-actions">
+                      <a class="button download" href="calendars/miami-marlins-home-2026.ics" download>
+                        Download baseball calendar
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="finder-panel" data-sport-panel="hockey" hidden>
+                <h2>Hockey calendars</h2>
+                <p>Your market’s NHL team when the schedule is live, with a clean watchlist when next season has not been published yet.</p>
+                <div class="scope-grid single">
+                  <div class="scope-card">
+                    <span>NHL</span>
+                    <h3>Market NHL Calendar</h3>
+                    <p>Team schedule, arena, reminders, and release watchlist behavior when the league calendar is still pending.</p>
+                    <div class="calendar-actions">
+                      <a class="button download" href="/api/calendar?market=south-florida&sport=hockey" download>
+                        Download hockey calendar
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="finder-panel" data-sport-panel="racing" hidden>
+                <h2>Racing calendars</h2>
+                <p>Practice, qualifying, sprint sessions, and race starts without waiting for somebody to text “it already started.”</p>
+                <div class="scope-grid single">
+                  <div class="scope-card">
+                    <span>Formula 1</span>
+                    <h3>F1 2026 Sessions</h3>
+                    <p>Race weekends with practice, qualifying, sprints when scheduled, and Grand Prix start times.</p>
+                    <div class="calendar-actions">
+                      <a class="button download" href="calendars/f1-2026.ics" download>
+                        Download racing calendar
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="finder-panel" data-sport-panel="all-sports" hidden>
+                <h2>All-sports weekly calendar</h2>
+                <p>For fans who want fewer tabs, fewer “what time is it?” texts, and more games already blocked.</p>
+                <div class="scope-grid single">
+                  <div class="scope-card">
+                    <span>Bundle</span>
+                    <h3>Market Sports Bundle</h3>
+                    <p>Mapped local teams for your area across basketball, football, soccer, baseball, and hockey.</p>
+                    <div class="calendar-actions">
+                      <a class="button download" href="calendars/south-florida-sports-bundle.ics" download>
+                        Download all-sports calendar
+                      </a>
+                    </div>
+                    <p class="calendar-note">The Heat portion is a watchlist until the NBA releases the 2026-27 schedule.</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section id="week" class="week-section">
+        <div class="section-heading wide">
+          <p class="eyebrow">This week in sports</p>
+          <h2>A quick-hit board for what is actually on.</h2>
+          <p>
+            A sports calendar should show the actual dates first. This weekly board
+            is the preview: major games, championships, race weekends, and watch windows
+            you can drop straight onto your calendar.
+          </p>
+        </div>
+
+        <div class="week-event-list" aria-label="This week in sports event list">
+          <article class="event-row hot">
+            <span class="event-date">Sat<br>May 16</span>
+            <div>
+              <p class="event-sport">Horse racing</p>
+              <h3>Preakness Stakes</h3>
+              <p>Coverage starts on NBC and Peacock at 4:00 PM ET; expected post time is about 7:01 PM ET.</p>
+            </div>
+            <span class="event-tag">National</span>
+          </article>
+          <article class="event-row">
+            <span class="event-date">May<br>14-17</span>
+            <div>
+              <p class="event-sport">Golf</p>
+              <h3>PGA Championship at Aronimink</h3>
+              <p>Second men's major of the season, with weekend coverage across ESPN, CBS, ESPN+, and Paramount+.</p>
+            </div>
+            <span class="event-tag">Major</span>
+          </article>
+          <article class="event-row">
+            <span class="event-date">Sat<br>May 16</span>
+            <div>
+              <p class="event-sport">Baseball</p>
+              <h3>Marlins at Rays</h3>
+              <p>Florida matchup at 4:10 PM ET. Good example of why local-team calendars should be region-aware.</p>
+            </div>
+            <span class="event-tag">Local</span>
+          </article>
+          <article class="event-row">
+            <span class="event-date">May<br>22-24</span>
+            <div>
+              <p class="event-sport">Racing</p>
+              <h3>Formula 1 Canadian Grand Prix weekend</h3>
+              <p>Practice, qualifying, and race sessions start the next F1 race weekend in Montreal.</p>
+            </div>
+            <span class="event-tag">Race week</span>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>GameTimez is an independent fan resource. Always confirm official brackets, start times, and broadcast windows during event week.</p>
+      <a href="#top">Back to top</a>
+    </footer>
+  </body>
+</html>

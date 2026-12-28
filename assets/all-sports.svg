@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-label="All sports">
+  <defs>
+    <linearGradient id="g" x1="22" y1="22" x2="158" y2="158">
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset="0.34" stop-color="#34a6ff"/>
+      <stop offset="0.68" stop-color="#ffcb17"/>
+      <stop offset="1" stop-color="#f04438"/>
+    </linearGradient>
+  </defs>
+  <circle cx="90" cy="90" r="74" fill="url(#g)" stroke="#101522" stroke-width="6"/>
+  <path d="M42 90h96M90 42v96" stroke="#101522" stroke-width="8" stroke-linecap="round" opacity="0.72"/>
+  <path d="M58 48c31 31 31 53 0 84M122 48c-31 31-31 53 0 84" fill="none" stroke="#fffaf0" stroke-width="7" stroke-linecap="round" opacity="0.78"/>
+  <circle cx="66" cy="54" r="12" fill="#ffffff" opacity="0.45"/>
+</svg>

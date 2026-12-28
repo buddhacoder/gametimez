@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Soccer ball">
+  <circle cx="80" cy="80" r="70" fill="#f8fafc" stroke="#101522" stroke-width="6"/>
+  <polygon points="80,45 109,66 98,101 62,101 51,66" fill="#101522"/>
+  <g fill="none" stroke="#101522" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M80 45 78 16"/>
+    <path d="M109 66 138 54"/>
+    <path d="M98 101 116 127"/>
+    <path d="M62 101 44 127"/>
+    <path d="M51 66 22 54"/>
+    <path d="M78 16c23 0 43 10 56 27"/>
+    <path d="M138 54c8 22 5 45-8 64"/>
+    <path d="M116 127c-20 15-49 15-72 0"/>
+    <path d="M22 54c-8 22-5 45 8 64"/>
+    <path d="M26 43c13-17 31-27 52-27"/>
+  </g>
+  <circle cx="58" cy="37" r="11" fill="#ffffff" opacity="0.7"/>
+</svg>

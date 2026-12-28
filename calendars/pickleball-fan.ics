@@ -1,0 +1,1478 @@
+BEGIN:VCALENDAR
+PRODID:-//Google Inc//Google Calendar 70.9054//EN
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pickleball Fan Calendar 2026
+X-WR-TIMEZONE:America/New_York
+X-WR-CALDESC:Shareable 2026 pickleball calendar for fans following pro tour
+ s\, MLP teams\, major championships\, and player-development events. Genera
+ ted by Codex on 2026-05-15 from public schedule sources.
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20260817
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-mlp-playoffs-newport-beach-2026-08-14@codex.local
+CREATED:20260515T201109Z
+DESCRIPTION:Major League Pickleball event. Use the source link for team par
+ ticipation\, tickets\, and match updates.\n\nHigh-utility notes:\nWatch liv
+ e / replay: official MLP Watch/Follow page\, PickleballTV when listed\, and
+  MLP YouTube for match replays.\nMLP watch/follow: https://majorleaguepickl
+ eball.co/watchfollow/\nPickleballTV: https://pickleballtv.com/\nMLP YouTube
+ : https://www.youtube.com/@MajorLeaguePickleball\n\nTickets / team/event de
+ tails: https://majorleaguepickleball.co/events-2026/mlp-newport-beach-2026/
+ \nTip: exact match streams and replays are usually easiest to confirm on ML
+ P Watch/Follow during event week.\n\nCategory: Major League Pickleball\nOff
+ icial source: https://majorleaguepickleball.co/events-2026/mlp-newport-beac
+ h-2026/
+LAST-MODIFIED:20260515T201912Z
+LOCATION:Newport Beach\, CA
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:MLP Playoffs: Newport Beach
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260601
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-macao-open-2026-05-27@codex.local
+CREATED:20260515T201039Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201836Z
+LOCATION:Macao\, China
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Macao Open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260601
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-fort-collins-challenger-2026-05-29@codex.local
+CREATED:20260515T201040Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201837Z
+LOCATION:Fort Collins\, CO
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Fort Collins Challenger
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260715
+DTEND;VALUE=DATE:20260720
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-melbourne-open-2026-07-15@codex.local
+CREATED:20260515T201043Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201841Z
+LOCATION:Melbourne\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Melbourne Open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260820
+DTEND;VALUE=DATE:20260824
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-china-open-2-2026-08-20@codex.local
+CREATED:20260515T201049Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201848Z
+LOCATION:China
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: China Open 2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260824
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-vancouver-open-2026-08-19@codex.local
+CREATED:20260515T201048Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201847Z
+LOCATION:Vancouver\, Canada
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Vancouver Open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260611
+DTEND;VALUE=DATE:20260615
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-wellington-open-2026-06-11@codex.local
+CREATED:20260515T201040Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201837Z
+LOCATION:Wellington\, New Zealand
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Wellington Open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260618
+DTEND;VALUE=DATE:20260622
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-app-pickleball-d-joy-event-2026-06-18@codex.local
+CREATED:20260515T201112Z
+DESCRIPTION:APP International event. Check source link for registration\, t
+ ickets\, player development\, and broadcast details.\n\nHigh-utility notes:
+ \nWatch / follow: APP Tour YouTube and official APP event pages.\nAPP YouTu
+ be: https://www.youtube.com/@TheAPPTour\nAPP events: https://www.theapp.glo
+ bal/tour?category=APP+Tour\nAPP tickets: https://shop.theapp.global/collect
+ ions/tickets\n\nTickets / registration / event details: https://www.theapp.
+ global/tour-schedule/2026-pickleball-d-joy-2\nTip: APP event pages can chan
+ ge registration\, tickets\, and livestream details close to tournament week
+ .\n\nCategory: APP International\nOfficial source: https://www.theapp.globa
+ l/tour-schedule/2026-pickleball-d-joy-2
+LAST-MODIFIED:20260515T201916Z
+LOCATION:International
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:APP Pickleball D-Joy Event
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260722
+DTEND;VALUE=DATE:20260727
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-portoroz-open-2026-07-22@codex.local
+CREATED:20260515T201044Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201843Z
+LOCATION:Portoroz\, Italy
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Portoroz Open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260807
+DTEND;VALUE=DATE:20260810
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-mlp-playoffs-dallas-2026-08-07@codex.local
+CREATED:20260515T201108Z
+DESCRIPTION:Major League Pickleball event. Use the source link for team par
+ ticipation\, tickets\, and match updates.\n\nHigh-utility notes:\nWatch liv
+ e / replay: official MLP Watch/Follow page\, PickleballTV when listed\, and
+  MLP YouTube for match replays.\nMLP watch/follow: https://majorleaguepickl
+ eball.co/watchfollow/\nPickleballTV: https://pickleballtv.com/\nMLP YouTube
+ : https://www.youtube.com/@MajorLeaguePickleball\n\nTickets / team/event de
+ tails: https://majorleaguepickleball.co/events-2026/mlp-playoffs-dallas-202
+ 6/\nTip: exact match streams and replays are usually easiest to confirm on 
+ MLP Watch/Follow during event week.\n\nCategory: Major League Pickleball\nO
+ fficial source: https://majorleaguepickleball.co/events-2026/mlp-playoffs-d
+ allas-2026/
+LAST-MODIFIED:20260515T201911Z
+LOCATION:Dallas\, TX
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:MLP Playoffs: Dallas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260907
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-veolia-pickleball-national-championships-2026-0
+ 8-31@codex.local
+CREATED:20260515T201050Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201850Z
+LOCATION:Cary\, NC
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Veolia Pickleball National Championships
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261109
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-pickleball-world-championships-2026-11-02@codex
+ .local
+CREATED:20260515T201059Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201900Z
+LOCATION:Farmers Branch\, TX
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Pickleball World Championships
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260522
+DTEND;VALUE=DATE:20260525
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-app-next-houston-2026-05-22@codex.local
+CREATED:20260515T201110Z
+DESCRIPTION:APP Next event. Check source link for registration\, tickets\, 
+ player development\, and broadcast details.\n\nHigh-utility notes:\nWatch /
+  follow: APP Tour YouTube and official APP event pages.\nAPP YouTube: https
+ ://www.youtube.com/@TheAPPTour\nAPP events: https://www.theapp.global/tour?
+ category=APP+Tour\nAPP tickets: https://shop.theapp.global/collections/tick
+ ets\n\nTickets / registration / event details: https://www.theapp.global/to
+ ur-schedule/2026-app-next-houston\nTip: APP event pages can change registra
+ tion\, tickets\, and livestream details close to tournament week.\n\nCatego
+ ry: APP Next\nOfficial source: https://www.theapp.global/tour-schedule/2026
+ -app-next-houston
+LAST-MODIFIED:20260515T201914Z
+LOCATION:Houston\, TX
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:APP Next Houston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261026
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-hong-kong-open-2026-10-19@codex.local
+CREATED:20260515T201058Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201859Z
+LOCATION:Hong Kong\, China
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Hong Kong Open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261116
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-app-arizona-open-2026-11-12@codex.local
+CREATED:20260515T201117Z
+DESCRIPTION:APP Tour event. Check source link for registration\, tickets\, 
+ player development\, and broadcast details.\n\nHigh-utility notes:\nWatch /
+  follow: APP Tour YouTube and official APP event pages.\nAPP YouTube: https
+ ://www.youtube.com/@TheAPPTour\nAPP events: https://www.theapp.global/tour?
+ category=APP+Tour\nAPP tickets: https://shop.theapp.global/collections/tick
+ ets\n\nTickets / registration / event details: https://www.theapp.global/to
+ ur?category=APP+Tour\nTip: APP event pages can change registration\, ticket
+ s\, and livestream details close to tournament week.\n\nCategory: APP Tour\
+ nOfficial source: https://www.theapp.global/tour?category=APP+Tour
+LAST-MODIFIED:20260515T201922Z
+LOCATION:Arizona Athletic Grounds\, AZ
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:APP Arizona Open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261019
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-virginia-beach-open-2026-10-12@codex.local
+CREATED:20260515T201056Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201857Z
+LOCATION:Virginia Beach\, VA
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Virginia Beach Open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260522
+DTEND;VALUE=DATE:20260525
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-app-npl-championships-melbourne-2026-05-22@codex.lo
+ cal
+CREATED:20260515T201111Z
+DESCRIPTION:APP International event. Check source link for registration\, t
+ ickets\, player development\, and broadcast details.\n\nHigh-utility notes:
+ \nWatch / follow: APP Tour YouTube and official APP event pages.\nAPP YouTu
+ be: https://www.youtube.com/@TheAPPTour\nAPP events: https://www.theapp.glo
+ bal/tour?category=APP+Tour\nAPP tickets: https://shop.theapp.global/collect
+ ions/tickets\n\nTickets / registration / event details: https://www.theapp.
+ global/tour-schedule/2026-npl-championships-melbourne\nTip: APP event pages
+  can change registration\, tickets\, and livestream details close to tourna
+ ment week.\n\nCategory: APP International\nOfficial source: https://www.the
+ app.global/tour-schedule/2026-npl-championships-melbourne
+LAST-MODIFIED:20260515T201914Z
+LOCATION:Melbourne\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:APP / NPL Championships Melbourne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20260817
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-seattle-challenger-2026-08-14@codex.local
+CREATED:20260515T201048Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201847Z
+LOCATION:Seattle\, WA
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Seattle Challenger
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260928
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-rochester-challenger-2026-09-25@codex.local
+CREATED:20260515T201054Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201855Z
+LOCATION:Rochester\, NY
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Rochester Challenger
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260723
+DTEND;VALUE=DATE:20260727
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-singapore-open-2026-07-23@codex.local
+CREATED:20260515T201045Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201843Z
+LOCATION:Singapore
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Singapore Open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261019
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-australia-open-2026-10-13@codex.local
+CREATED:20260515T201057Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201858Z
+LOCATION:Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Australia Open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260731
+DTEND;VALUE=DATE:20260803
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-wisconsin-challenger-2026-07-31@codex.local
+CREATED:20260515T201046Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201844Z
+LOCATION:Eau Claire / Lake Hallie\, WI
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Wisconsin Challenger
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260720
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-app-singapore-open-2026-07-17@codex.local
+CREATED:20260515T201114Z
+DESCRIPTION:APP International event. Check source link for registration\, t
+ ickets\, player development\, and broadcast details.\n\nHigh-utility notes:
+ \nWatch / follow: APP Tour YouTube and official APP event pages.\nAPP YouTu
+ be: https://www.youtube.com/@TheAPPTour\nAPP events: https://www.theapp.glo
+ bal/tour?category=APP+Tour\nAPP tickets: https://shop.theapp.global/collect
+ ions/tickets\n\nTickets / registration / event details: https://www.theapp.
+ global/tour-schedule/2026-app-singapore\nTip: APP event pages can change re
+ gistration\, tickets\, and livestream details close to tournament week.\n\n
+ Category: APP International\nOfficial source: https://www.theapp.global/tou
+ r-schedule/2026-app-singapore
+LAST-MODIFIED:20260515T201918Z
+LOCATION:Singapore
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:APP Singapore Open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260728
+DTEND;VALUE=DATE:20260803
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-app-monsoon-open-2026-07-28@codex.local
+CREATED:20260515T201115Z
+DESCRIPTION:APP International event. Check source link for registration\, t
+ ickets\, player development\, and broadcast details.\n\nHigh-utility notes:
+ \nWatch / follow: APP Tour YouTube and official APP event pages.\nAPP YouTu
+ be: https://www.youtube.com/@TheAPPTour\nAPP events: https://www.theapp.glo
+ bal/tour?category=APP+Tour\nAPP tickets: https://shop.theapp.global/collect
+ ions/tickets\n\nTickets / registration / event details: https://www.theapp.
+ global/tour-schedule/2026-monsoon-open\nTip: APP event pages can change reg
+ istration\, tickets\, and livestream details close to tournament week.\n\nC
+ ategory: APP International\nOfficial source: https://www.theapp.global/tour
+ -schedule/2026-monsoon-open
+LAST-MODIFIED:20260515T201920Z
+LOCATION:International
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:APP Monsoon Open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260617
+DTEND;VALUE=DATE:20260622
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-china-open-2026-06-17@codex.local
+CREATED:20260515T201041Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201839Z
+LOCATION:China
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: China Open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260716
+DTEND;VALUE=DATE:20260720
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-mlp-san-diego-2026-07-16@codex.local
+CREATED:20260515T201107Z
+DESCRIPTION:Major League Pickleball event. Use the source link for team par
+ ticipation\, tickets\, and match updates.\n\nHigh-utility notes:\nWatch liv
+ e / replay: official MLP Watch/Follow page\, PickleballTV when listed\, and
+  MLP YouTube for match replays.\nMLP watch/follow: https://majorleaguepickl
+ eball.co/watchfollow/\nPickleballTV: https://pickleballtv.com/\nMLP YouTube
+ : https://www.youtube.com/@MajorLeaguePickleball\n\nTickets / team/event de
+ tails: https://majorleaguepickleball.co/events-2026/mlp-san-diego-2026/\nTi
+ p: exact match streams and replays are usually easiest to confirm on MLP Wa
+ tch/Follow during event week.\n\nCategory: Major League Pickleball\nOfficia
+ l source: https://majorleaguepickleball.co/events-2026/mlp-san-diego-2026/
+LAST-MODIFIED:20260515T201909Z
+LOCATION:San Diego\, CA
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:MLP San Diego
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260522
+DTEND;VALUE=DATE:20260525
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-wilson-challenger-2026-05-22@codex.local
+CREATED:20260515T201038Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201835Z
+LOCATION:Wilson\, NC
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Wilson Challenger
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260813
+DTEND;VALUE=DATE:20260817
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-gold-coast-open-2026-08-13@codex.local
+CREATED:20260515T201047Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201846Z
+LOCATION:Gold Coast\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Gold Coast Open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260913
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-brescia-open-2026-09-06@codex.local
+CREATED:20260515T201051Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201851Z
+LOCATION:Brescia\, Italy
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Brescia Open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260708
+DTEND;VALUE=DATE:20260713
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-mlp-grand-rapids-2026-07-08@codex.local
+CREATED:20260515T201106Z
+DESCRIPTION:Major League Pickleball event. Use the source link for team par
+ ticipation\, tickets\, and match updates.\n\nHigh-utility notes:\nWatch liv
+ e / replay: official MLP Watch/Follow page\, PickleballTV when listed\, and
+  MLP YouTube for match replays.\nMLP watch/follow: https://majorleaguepickl
+ eball.co/watchfollow/\nPickleballTV: https://pickleballtv.com/\nMLP YouTube
+ : https://www.youtube.com/@MajorLeaguePickleball\n\nTickets / team/event de
+ tails: https://majorleaguepickleball.co/events-2026/mlp-grand-rapids-2026/\
+ nTip: exact match streams and replays are usually easiest to confirm on MLP
+  Watch/Follow during event week.\n\nCategory: Major League Pickleball\nOffi
+ cial source: https://majorleaguepickleball.co/events-2026/mlp-grand-rapids-
+ 2026/
+LAST-MODIFIED:20260515T201908Z
+LOCATION:Grand Rapids\, MI
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:MLP Grand Rapids
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261207
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-veolia-malibu-cup-2026-11-30@codex.local
+CREATED:20260515T201101Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201902Z
+LOCATION:Malibu\, CA
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Veolia Malibu Cup
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260914
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-kuala-lumpur-open-2-2026-09-09@codex.local
+CREATED:20260515T201052Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201852Z
+LOCATION:Kuala Lumpur\, Malaysia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Kuala Lumpur Open 2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260518
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-kuala-lumpur-open-2026-05-13@codex.local
+CREATED:20260515T201038Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201834Z
+LOCATION:Kuala Lumpur\, Malaysia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Kuala Lumpur Open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20261005
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-las-vegas-open-2026-09-28@codex.local
+CREATED:20260515T201055Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201855Z
+LOCATION:Las Vegas\, NV
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Las Vegas Open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260831
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-peachtree-city-challenger-2026-08-28@codex.loca
+ l
+CREATED:20260515T201050Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201849Z
+LOCATION:Peachtree City\, GA
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Peachtree City Challenger
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260730
+DTEND;VALUE=DATE:20260803
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-mlp-orlando-2026-07-30@codex.local
+CREATED:20260515T201108Z
+DESCRIPTION:Major League Pickleball event. Use the source link for team par
+ ticipation\, tickets\, and match updates.\n\nHigh-utility notes:\nWatch liv
+ e / replay: official MLP Watch/Follow page\, PickleballTV when listed\, and
+  MLP YouTube for match replays.\nMLP watch/follow: https://majorleaguepickl
+ eball.co/watchfollow/\nPickleballTV: https://pickleballtv.com/\nMLP YouTube
+ : https://www.youtube.com/@MajorLeaguePickleball\n\nTickets / team/event de
+ tails: https://majorleaguepickleball.co/events-2026/mlp-orlando-2026/\nTip:
+  exact match streams and replays are usually easiest to confirm on MLP Watc
+ h/Follow during event week.\n\nCategory: Major League Pickleball\nOfficial 
+ source: https://majorleaguepickleball.co/events-2026/mlp-orlando-2026/
+LAST-MODIFIED:20260515T201911Z
+LOCATION:Orlando\, FL
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:MLP Orlando
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260731
+DTEND;VALUE=DATE:20260803
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-app-next-st-louis-2026-07-31@codex.local
+CREATED:20260515T201116Z
+DESCRIPTION:APP Next event. Check source link for registration\, tickets\, 
+ player development\, and broadcast details.\n\nHigh-utility notes:\nWatch /
+  follow: APP Tour YouTube and official APP event pages.\nAPP YouTube: https
+ ://www.youtube.com/@TheAPPTour\nAPP events: https://www.theapp.global/tour?
+ category=APP+Tour\nAPP tickets: https://shop.theapp.global/collections/tick
+ ets\n\nTickets / registration / event details: https://www.theapp.global/to
+ ur-schedule/2026-app-next-st-louis\nTip: APP event pages can change registr
+ ation\, tickets\, and livestream details close to tournament week.\n\nCateg
+ ory: APP Next\nOfficial source: https://www.theapp.global/tour-schedule/202
+ 6-app-next-st-louis
+LAST-MODIFIED:20260515T201921Z
+LOCATION:St. Louis\, MO
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:APP Next St. Louis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20261012
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-chicago-open-2026-10-05@codex.local
+CREATED:20260515T201056Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201856Z
+LOCATION:Chicago\, IL
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Chicago Open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260831
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-mlp-finals-new-york-city-2026-08-28@codex.local
+CREATED:20260515T201110Z
+DESCRIPTION:Major League Pickleball event. Use the source link for team par
+ ticipation\, tickets\, and match updates.\n\nHigh-utility notes:\nWatch liv
+ e / replay: official MLP Watch/Follow page\, PickleballTV when listed\, and
+  MLP YouTube for match replays.\nMLP watch/follow: https://majorleaguepickl
+ eball.co/watchfollow/\nPickleballTV: https://pickleballtv.com/\nMLP YouTube
+ : https://www.youtube.com/@MajorLeaguePickleball\n\nTickets / team/event de
+ tails: https://majorleaguepickleball.co/events-2026/mlp-finals-new-york-cit
+ y-2026/\nTip: exact match streams and replays are usually easiest to confir
+ m on MLP Watch/Follow during event week.\n\nCategory: Major League Pickleba
+ ll\nOfficial source: https://majorleaguepickleball.co/events-2026/mlp-final
+ s-new-york-city-2026/
+LAST-MODIFIED:20260515T201913Z
+LOCATION:New York\, NY
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:MLP Finals: New York City
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260604
+DTEND;VALUE=DATE:20260608
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-mlp-st-louis-2026-06-04@codex.local
+CREATED:20260515T201103Z
+DESCRIPTION:Major League Pickleball event. Use the source link for team par
+ ticipation\, tickets\, and match updates.\n\nHigh-utility notes:\nWatch liv
+ e / replay: official MLP Watch/Follow page\, PickleballTV when listed\, and
+  MLP YouTube for match replays.\nMLP watch/follow: https://majorleaguepickl
+ eball.co/watchfollow/\nPickleballTV: https://pickleballtv.com/\nMLP YouTube
+ : https://www.youtube.com/@MajorLeaguePickleball\n\nTickets / team/event de
+ tails: https://majorleaguepickleball.co/events-2026/mlp-st-louis-2026/\nTip
+ : exact match streams and replays are usually easiest to confirm on MLP Wat
+ ch/Follow during event week.\n\nCategory: Major League Pickleball\nOfficial
+  source: https://majorleaguepickleball.co/events-2026/mlp-st-louis-2026/
+LAST-MODIFIED:20260515T201905Z
+LOCATION:St. Louis\, MO
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:MLP St. Louis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260921
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-cincinnati-cup-2026-09-14@codex.local
+CREATED:20260515T201053Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201853Z
+LOCATION:Cincinnati\, OH
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Cincinnati Cup
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261123
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-florida-open-proton-daytona-beach-open-2026-11-
+ 16@codex.local
+CREATED:20260515T201100Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201901Z
+LOCATION:Pictona at Holly Hill\, FL
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Florida Open / Proton Daytona Beach Open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260617
+DTEND;VALUE=DATE:20260622
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-mlp-st-petersburg-2026-06-17@codex.local
+CREATED:20260515T201105Z
+DESCRIPTION:Major League Pickleball event. Use the source link for team par
+ ticipation\, tickets\, and match updates.\n\nHigh-utility notes:\nWatch liv
+ e / replay: official MLP Watch/Follow page\, PickleballTV when listed\, and
+  MLP YouTube for match replays.\nMLP watch/follow: https://majorleaguepickl
+ eball.co/watchfollow/\nPickleballTV: https://pickleballtv.com/\nMLP YouTube
+ : https://www.youtube.com/@MajorLeaguePickleball\n\nTickets / team/event de
+ tails: https://majorleaguepickleball.co/events-2026/mlp-st-petersburg-2026/
+ \nTip: exact match streams and replays are usually easiest to confirm on ML
+ P Watch/Follow during event week.\n\nCategory: Major League Pickleball\nOff
+ icial source: https://majorleaguepickleball.co/events-2026/mlp-st-petersbur
+ g-2026/
+LAST-MODIFIED:20260515T201907Z
+LOCATION:St. Petersburg\, FL
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:MLP St. Petersburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261214
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-new-south-wales-open-2026-12-11@codex.local
+CREATED:20260515T201101Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201903Z
+LOCATION:New South Wales\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: New South Wales Open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261207
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-app-tour-championships-2026-12-03@codex.local
+CREATED:20260515T201118Z
+DESCRIPTION:APP Tour event. Check source link for registration\, tickets\, 
+ player development\, and broadcast details.\n\nHigh-utility notes:\nWatch /
+  follow: APP Tour YouTube and official APP event pages.\nAPP YouTube: https
+ ://www.youtube.com/@TheAPPTour\nAPP events: https://www.theapp.global/tour?
+ category=APP+Tour\nAPP tickets: https://shop.theapp.global/collections/tick
+ ets\n\nTickets / registration / event details: https://www.theapp.global/to
+ ur?category=APP+Tour\nTip: APP event pages can change registration\, ticket
+ s\, and livestream details close to tournament week.\n\nCategory: APP Tour\
+ nOfficial source: https://www.theapp.global/tour?category=APP+Tour
+LAST-MODIFIED:20260515T201923Z
+LOCATION:The Fort\, Fort Lauderdale\, FL
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:APP Tour Championships
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261130
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-toronto-open-2026-11-26@codex.local
+CREATED:20260515T201100Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201901Z
+LOCATION:Toronto\, Canada
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Toronto Open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260625
+DTEND;VALUE=DATE:20260629
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-mlp-new-york-randall-s-island-2026-06-25@codex.loca
+ l
+CREATED:20260515T201105Z
+DESCRIPTION:Major League Pickleball event. Use the source link for team par
+ ticipation\, tickets\, and match updates.\n\nHigh-utility notes:\nWatch liv
+ e / replay: official MLP Watch/Follow page\, PickleballTV when listed\, and
+  MLP YouTube for match replays.\nMLP watch/follow: https://majorleaguepickl
+ eball.co/watchfollow/\nPickleballTV: https://pickleballtv.com/\nMLP YouTube
+ : https://www.youtube.com/@MajorLeaguePickleball\n\nTickets / team/event de
+ tails: https://majorleaguepickleball.co/events-2026/mlp-new-york-randalls-i
+ sland-2026/\nTip: exact match streams and replays are usually easiest to co
+ nfirm on MLP Watch/Follow during event week.\n\nCategory: Major League Pick
+ leball\nOfficial source: https://majorleaguepickleball.co/events-2026/mlp-n
+ ew-york-randalls-island-2026/
+LAST-MODIFIED:20260515T201908Z
+LOCATION:New York\, NY
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:MLP New York - Randall’s Island
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260806
+DTEND;VALUE=DATE:20260810
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-ho-chi-minh-city-open-2026-08-06@codex.local
+CREATED:20260515T201046Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201845Z
+LOCATION:Ho Chi Minh City\, Vietnam
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Ho Chi Minh City Open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260710
+DTEND;VALUE=DATE:20260713
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-app-japan-open-2026-07-10@codex.local
+CREATED:20260515T201113Z
+DESCRIPTION:APP International event. Check source link for registration\, t
+ ickets\, player development\, and broadcast details.\n\nHigh-utility notes:
+ \nWatch / follow: APP Tour YouTube and official APP event pages.\nAPP YouTu
+ be: https://www.youtube.com/@TheAPPTour\nAPP events: https://www.theapp.glo
+ bal/tour?category=APP+Tour\nAPP tickets: https://shop.theapp.global/collect
+ ions/tickets\n\nTickets / registration / event details: https://www.theapp.
+ global/tour-schedule/2026-app-japan-open\nTip: APP event pages can change r
+ egistration\, tickets\, and livestream details close to tournament week.\n\
+ nCategory: APP International\nOfficial source: https://www.theapp.global/to
+ ur-schedule/2026-app-japan-open
+LAST-MODIFIED:20260515T201917Z
+LOCATION:Japan
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:APP Japan Open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260612
+DTEND;VALUE=DATE:20260615
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-boise-challenger-2026-06-12@codex.local
+CREATED:20260515T201041Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201838Z
+LOCATION:Boise\, ID
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Boise Challenger
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260611
+DTEND;VALUE=DATE:20260615
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-app-vlasic-classic-cincinnati-2026-06-11@codex.loca
+ l
+CREATED:20260515T201111Z
+DESCRIPTION:APP Tour event. Check source link for registration\, tickets\, 
+ player development\, and broadcast details.\n\nHigh-utility notes:\nWatch /
+  follow: APP Tour YouTube and official APP event pages.\nAPP YouTube: https
+ ://www.youtube.com/@TheAPPTour\nAPP events: https://www.theapp.global/tour?
+ category=APP+Tour\nAPP tickets: https://shop.theapp.global/collections/tick
+ ets\n\nTickets / registration / event details: https://www.theapp.global/to
+ ur-schedule/2026-app-cincinnati\nTip: APP event pages can change registrati
+ on\, tickets\, and livestream details close to tournament week.\n\nCategory
+ : APP Tour\nOfficial source: https://www.theapp.global/tour-schedule/2026-a
+ pp-cincinnati
+LAST-MODIFIED:20260515T201915Z
+LOCATION:Cincinnati\, OH
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:APP Vlasic Classic Cincinnati
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260921
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-grand-rapids-challenger-2026-09-18@codex.local
+CREATED:20260515T201053Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201854Z
+LOCATION:Grand Rapids\, MI
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Grand Rapids Challenger
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260723
+DTEND;VALUE=DATE:20260727
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-mlp-chicago-2026-07-23@codex.local
+CREATED:20260515T201107Z
+DESCRIPTION:Major League Pickleball event. Use the source link for team par
+ ticipation\, tickets\, and match updates.\n\nHigh-utility notes:\nWatch liv
+ e / replay: official MLP Watch/Follow page\, PickleballTV when listed\, and
+  MLP YouTube for match replays.\nMLP watch/follow: https://majorleaguepickl
+ eball.co/watchfollow/\nPickleballTV: https://pickleballtv.com/\nMLP YouTube
+ : https://www.youtube.com/@MajorLeaguePickleball\n\nTickets / team/event de
+ tails: https://majorleaguepickleball.co/events-2026/mlp-chicago-2026/\nTip:
+  exact match streams and replays are usually easiest to confirm on MLP Watc
+ h/Follow during event week.\n\nCategory: Major League Pickleball\nOfficial 
+ source: https://majorleaguepickleball.co/events-2026/mlp-chicago-2026/
+LAST-MODIFIED:20260515T201910Z
+LOCATION:Chicago\, IL
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:MLP Chicago
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260720
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-macon-challenger-2026-07-17@codex.local
+CREATED:20260515T201044Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201842Z
+LOCATION:Macon\, GA
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Macon Challenger
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260914
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-vancouver-open-2-2026-09-10@codex.local
+CREATED:20260515T201052Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201852Z
+LOCATION:Vancouver\, Canada
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Vancouver Open 2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261109
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-app-european-open-2026-11-02@codex.local
+CREATED:20260515T201117Z
+DESCRIPTION:APP International event. Check source link for registration\, t
+ ickets\, player development\, and broadcast details.\n\nHigh-utility notes:
+ \nWatch / follow: APP Tour YouTube and official APP event pages.\nAPP YouTu
+ be: https://www.youtube.com/@TheAPPTour\nAPP events: https://www.theapp.glo
+ bal/tour?category=APP+Tour\nAPP tickets: https://shop.theapp.global/collect
+ ions/tickets\n\nTickets / registration / event details: https://www.theapp.
+ global/tour?category=APP+Tour\nTip: APP event pages can change registration
+ \, tickets\, and livestream details close to tournament week.\n\nCategory: 
+ APP International\nOfficial source: https://www.theapp.global/tour?category
+ =APP+Tour
+LAST-MODIFIED:20260515T201921Z
+LOCATION:Europe
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:APP European Open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261026
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-ottawa-open-2026-10-22@codex.local
+CREATED:20260515T201058Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201859Z
+LOCATION:Ottawa\, Canada
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Ottawa Open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20260601
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-mlp-columbus-2026-05-28@codex.local
+CREATED:20260515T201103Z
+DESCRIPTION:Major League Pickleball event. Use the source link for team par
+ ticipation\, tickets\, and match updates.\n\nHigh-utility notes:\nWatch liv
+ e / replay: official MLP Watch/Follow page\, PickleballTV when listed\, and
+  MLP YouTube for match replays.\nMLP watch/follow: https://majorleaguepickl
+ eball.co/watchfollow/\nPickleballTV: https://pickleballtv.com/\nMLP YouTube
+ : https://www.youtube.com/@MajorLeaguePickleball\n\nTickets / team/event de
+ tails: https://majorleaguepickleball.co/events-2026/mlp-columbus-2026/\nTip
+ : exact match streams and replays are usually easiest to confirm on MLP Wat
+ ch/Follow during event week.\n\nCategory: Major League Pickleball\nOfficial
+  source: https://majorleaguepickleball.co/events-2026/mlp-columbus-2026/
+LAST-MODIFIED:20260515T201905Z
+LOCATION:Columbus\, OH
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:MLP Columbus
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260722
+DTEND;VALUE=DATE:20260727
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-app-penang-open-2026-07-22@codex.local
+CREATED:20260515T201115Z
+DESCRIPTION:APP International event. Check source link for registration\, t
+ ickets\, player development\, and broadcast details.\n\nHigh-utility notes:
+ \nWatch / follow: APP Tour YouTube and official APP event pages.\nAPP YouTu
+ be: https://www.youtube.com/@TheAPPTour\nAPP events: https://www.theapp.glo
+ bal/tour?category=APP+Tour\nAPP tickets: https://shop.theapp.global/collect
+ ions/tickets\n\nTickets / registration / event details: https://www.theapp.
+ global/tour-schedule/2026-app-penang-open\nTip: APP event pages can change 
+ registration\, tickets\, and livestream details close to tournament week.\n
+ \nCategory: APP International\nOfficial source: https://www.theapp.global/t
+ our-schedule/2026-app-penang-open
+LAST-MODIFIED:20260515T201919Z
+LOCATION:Penang\, Malaysia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:APP Penang Open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261214
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-app-next-fort-lauderdale-2026-12-11@codex.local
+CREATED:20260515T201119Z
+DESCRIPTION:APP Next event. Check source link for registration\, tickets\, 
+ player development\, and broadcast details.\n\nHigh-utility notes:\nWatch /
+  follow: APP Tour YouTube and official APP event pages.\nAPP YouTube: https
+ ://www.youtube.com/@TheAPPTour\nAPP events: https://www.theapp.global/tour?
+ category=APP+Tour\nAPP tickets: https://shop.theapp.global/collections/tick
+ ets\n\nTickets / registration / event details: https://www.theapp.global/ap
+ p-next\nTip: APP event pages can change registration\, tickets\, and livest
+ ream details close to tournament week.\n\nCategory: APP Next\nOfficial sour
+ ce: https://www.theapp.global/app-next
+LAST-MODIFIED:20260515T201924Z
+LOCATION:The Fort\, Fort Lauderdale\, FL
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:APP Next Fort Lauderdale
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260611
+DTEND;VALUE=DATE:20260615
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-mlp-austin-2026-06-11@codex.local
+CREATED:20260515T201104Z
+DESCRIPTION:Major League Pickleball event. Use the source link for team par
+ ticipation\, tickets\, and match updates.\n\nHigh-utility notes:\nWatch liv
+ e / replay: official MLP Watch/Follow page\, PickleballTV when listed\, and
+  MLP YouTube for match replays.\nMLP watch/follow: https://majorleaguepickl
+ eball.co/watchfollow/\nPickleballTV: https://pickleballtv.com/\nMLP YouTube
+ : https://www.youtube.com/@MajorLeaguePickleball\n\nTickets / team/event de
+ tails: https://majorleaguepickleball.co/events-2026/mlp-austin-2026/\nTip: 
+ exact match streams and replays are usually easiest to confirm on MLP Watch
+ /Follow during event week.\n\nCategory: Major League Pickleball\nOfficial s
+ ource: https://majorleaguepickleball.co/events-2026/mlp-austin-2026/
+LAST-MODIFIED:20260515T201906Z
+LOCATION:Austin\, TX
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:MLP Austin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260705
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-tokyo-open-2026-07-01@codex.local
+CREATED:20260515T201043Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201840Z
+LOCATION:Tokyo\, Japan
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Tokyo Open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260622
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-app-next-dallas-2026-06-19@codex.local
+CREATED:20260515T201113Z
+DESCRIPTION:APP Next event. Check source link for registration\, tickets\, 
+ player development\, and broadcast details.\n\nHigh-utility notes:\nWatch /
+  follow: APP Tour YouTube and official APP event pages.\nAPP YouTube: https
+ ://www.youtube.com/@TheAPPTour\nAPP events: https://www.theapp.global/tour?
+ category=APP+Tour\nAPP tickets: https://shop.theapp.global/collections/tick
+ ets\n\nTickets / registration / event details: https://www.theapp.global/to
+ ur-schedule/2026-app-next-dallas\nTip: APP event pages can change registrat
+ ion\, tickets\, and livestream details close to tournament week.\n\nCategor
+ y: APP Next\nOfficial source: https://www.theapp.global/tour-schedule/2026-
+ app-next-dallas
+LAST-MODIFIED:20260515T201917Z
+LOCATION:Dallas\, TX
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:APP Next Dallas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260626
+DTEND;VALUE=DATE:20260629
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-ppa-portland-challenger-2026-06-26@codex.local
+CREATED:20260515T201042Z
+DESCRIPTION:PPA Tour stop. Check the source link for tickets\, brackets\, b
+ roadcast updates\, and amateur registration where available.\n\nHigh-utilit
+ y notes:\nWatch live / replay: PickleballTV and the official PPA Watch page
+ .\nPickleballTV: https://pickleballtv.com/\nPPA watch schedule: https://ppa
+ tour.com/watch/\nPPA YouTube/replays: https://www.youtube.com/@PPAtour\n\nT
+ ickets / registration / event details: https://ppatour.com/schedule/\nTip: 
+ if the exact court/channel is not posted yet\, check the PPA Watch page dur
+ ing tournament week.\n\nCategory: PPA Tour\nOfficial source: https://ppatou
+ r.com/schedule/
+LAST-MODIFIED:20260515T201840Z
+LOCATION:Portland\, ME
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:PPA: Portland Challenger
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260522
+DTEND;VALUE=DATE:20260526
+DTSTAMP:20260516T072748Z
+UID:pickleball-fan-2026-mlp-dallas-2026-05-22@codex.local
+CREATED:20260515T201102Z
+DESCRIPTION:Major League Pickleball event. Use the source link for team par
+ ticipation\, tickets\, and match updates.\n\nHigh-utility notes:\nWatch liv
+ e / replay: official MLP Watch/Follow page\, PickleballTV when listed\, and
+  MLP YouTube for match replays.\nMLP watch/follow: https://majorleaguepickl
+ eball.co/watchfollow/\nPickleballTV: https://pickleballtv.com/\nMLP YouTube
+ : https://www.youtube.com/@MajorLeaguePickleball\n\nTickets / team/event de
+ tails: https://majorleaguepickleball.co/events-2026/mlp-dallas-2026/\nTip: 
+ exact match streams and replays are usually easiest to confirm on MLP Watch
+ /Follow during event week.\n\nCategory: Major League Pickleball\nOfficial s
+ ource: https://majorleaguepickleball.co/events-2026/mlp-dallas-2026/
+LAST-MODIFIED:20260515T201904Z
+LOCATION:Dallas\, TX
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:MLP Dallas
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

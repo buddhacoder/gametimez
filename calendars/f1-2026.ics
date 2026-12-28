@@ -1,0 +1,2099 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+PRODID:-//GameTimez//Sports Calendars//EN
+X-WR-CALNAME:GameTimez - Formula 1 2026
+X-WR-TIMEZONE:America/New_York
+X-WR-CALDESC:2026 Formula 1 practice\, qualifying\, sprint\, and race sessions.
+BEGIN:VEVENT
+UID:f1-2026-r1-practice-1@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Australian Grand Prix: Practice 1
+DESCRIPTION:Practice 1 for the Australian Grand Prix.\nCheck your local br
+ oadcaster for live coverage and replays.\nSource feed: https://api.jolpi.
+ ca/ergast/f1/2026.json
+LOCATION:Albert Park Grand Prix Circuit - Melbourne\, Australia
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260306T013000Z
+DTEND:20260306T023000Z
+URL:https://en.wikipedia.org/wiki/2026_Australian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Australian Grand Prix: Practice 1
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r1-practice-2@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Australian Grand Prix: Practice 2
+DESCRIPTION:Practice 2 for the Australian Grand Prix.\nCheck your local br
+ oadcaster for live coverage and replays.\nSource feed: https://api.jolpi.
+ ca/ergast/f1/2026.json
+LOCATION:Albert Park Grand Prix Circuit - Melbourne\, Australia
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260306T050000Z
+DTEND:20260306T060000Z
+URL:https://en.wikipedia.org/wiki/2026_Australian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Australian Grand Prix: Practice 2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r1-practice-3@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Australian Grand Prix: Practice 3
+DESCRIPTION:Practice 3 for the Australian Grand Prix.\nCheck your local br
+ oadcaster for live coverage and replays.\nSource feed: https://api.jolpi.
+ ca/ergast/f1/2026.json
+LOCATION:Albert Park Grand Prix Circuit - Melbourne\, Australia
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260307T013000Z
+DTEND:20260307T023000Z
+URL:https://en.wikipedia.org/wiki/2026_Australian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Australian Grand Prix: Practice 3
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r1-qualifying@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Australian Grand Prix: Qualifying
+DESCRIPTION:Qualifying for the Australian Grand Prix.\nCheck your local br
+ oadcaster for live coverage and replays.\nSource feed: https://api.jolpi.
+ ca/ergast/f1/2026.json
+LOCATION:Albert Park Grand Prix Circuit - Melbourne\, Australia
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260307T050000Z
+DTEND:20260307T063000Z
+URL:https://en.wikipedia.org/wiki/2026_Australian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Australian Grand Prix: Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r1-race@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Race: Australian Grand Prix
+DESCRIPTION:Australian Grand Prix race day at Albert Park Grand Prix Circu
+ it.\nCheck ESPN/F1 TV/local listings during race week for coverage.\nSour
+ ce feed: https://api.jolpi.ca/ergast/f1/2026.json
+LOCATION:Albert Park Grand Prix Circuit - Melbourne\, Australia
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260308T040000Z
+DTEND:20260308T063000Z
+URL:https://en.wikipedia.org/wiki/2026_Australian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:F1 Race: Australian Grand Prix
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r2-practice-1@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Chinese Grand Prix: Practice 1
+DESCRIPTION:Practice 1 for the Chinese Grand Prix.\nCheck your local broad
+ caster for live coverage and replays.\nSource feed: https://api.jolpi.ca/
+ ergast/f1/2026.json
+LOCATION:Shanghai International Circuit - Shanghai\, China
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260313T033000Z
+DTEND:20260313T043000Z
+URL:https://en.wikipedia.org/wiki/2026_Chinese_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Chinese Grand Prix: Practice 1
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r2-sprint-qualifying@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Chinese Grand Prix: Sprint Qualifying
+DESCRIPTION:Sprint Qualifying for the Chinese Grand Prix.\nCheck your loca
+ l broadcaster for live coverage and replays.\nSource feed: https://api.jo
+ lpi.ca/ergast/f1/2026.json
+LOCATION:Shanghai International Circuit - Shanghai\, China
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260313T073000Z
+DTEND:20260313T083000Z
+URL:https://en.wikipedia.org/wiki/2026_Chinese_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Chinese Grand Prix: Sprint Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r2-sprint@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Chinese Grand Prix: Sprint
+DESCRIPTION:Sprint for the Chinese Grand Prix.\nCheck your local broadcast
+ er for live coverage and replays.\nSource feed: https://api.jolpi.ca/erga
+ st/f1/2026.json
+LOCATION:Shanghai International Circuit - Shanghai\, China
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260314T030000Z
+DTEND:20260314T040000Z
+URL:https://en.wikipedia.org/wiki/2026_Chinese_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Chinese Grand Prix: Sprint
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r2-qualifying@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Chinese Grand Prix: Qualifying
+DESCRIPTION:Qualifying for the Chinese Grand Prix.\nCheck your local broad
+ caster for live coverage and replays.\nSource feed: https://api.jolpi.ca/
+ ergast/f1/2026.json
+LOCATION:Shanghai International Circuit - Shanghai\, China
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260314T070000Z
+DTEND:20260314T083000Z
+URL:https://en.wikipedia.org/wiki/2026_Chinese_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Chinese Grand Prix: Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r2-race@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Race: Chinese Grand Prix
+DESCRIPTION:Chinese Grand Prix race day at Shanghai International Circuit.
+ \nCheck ESPN/F1 TV/local listings during race week for coverage.\nSource 
+ feed: https://api.jolpi.ca/ergast/f1/2026.json
+LOCATION:Shanghai International Circuit - Shanghai\, China
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260315T070000Z
+DTEND:20260315T093000Z
+URL:https://en.wikipedia.org/wiki/2026_Chinese_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:F1 Race: Chinese Grand Prix
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r3-practice-1@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Japanese Grand Prix: Practice 1
+DESCRIPTION:Practice 1 for the Japanese Grand Prix.\nCheck your local broa
+ dcaster for live coverage and replays.\nSource feed: https://api.jolpi.ca
+ /ergast/f1/2026.json
+LOCATION:Suzuka Circuit - Suzuka\, Japan
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260327T023000Z
+DTEND:20260327T033000Z
+URL:https://en.wikipedia.org/wiki/2026_Japanese_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Japanese Grand Prix: Practice 1
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r3-practice-2@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Japanese Grand Prix: Practice 2
+DESCRIPTION:Practice 2 for the Japanese Grand Prix.\nCheck your local broa
+ dcaster for live coverage and replays.\nSource feed: https://api.jolpi.ca
+ /ergast/f1/2026.json
+LOCATION:Suzuka Circuit - Suzuka\, Japan
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260327T060000Z
+DTEND:20260327T070000Z
+URL:https://en.wikipedia.org/wiki/2026_Japanese_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Japanese Grand Prix: Practice 2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r3-practice-3@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Japanese Grand Prix: Practice 3
+DESCRIPTION:Practice 3 for the Japanese Grand Prix.\nCheck your local broa
+ dcaster for live coverage and replays.\nSource feed: https://api.jolpi.ca
+ /ergast/f1/2026.json
+LOCATION:Suzuka Circuit - Suzuka\, Japan
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260328T023000Z
+DTEND:20260328T033000Z
+URL:https://en.wikipedia.org/wiki/2026_Japanese_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Japanese Grand Prix: Practice 3
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r3-qualifying@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Japanese Grand Prix: Qualifying
+DESCRIPTION:Qualifying for the Japanese Grand Prix.\nCheck your local broa
+ dcaster for live coverage and replays.\nSource feed: https://api.jolpi.ca
+ /ergast/f1/2026.json
+LOCATION:Suzuka Circuit - Suzuka\, Japan
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260328T060000Z
+DTEND:20260328T073000Z
+URL:https://en.wikipedia.org/wiki/2026_Japanese_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Japanese Grand Prix: Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r3-race@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Race: Japanese Grand Prix
+DESCRIPTION:Japanese Grand Prix race day at Suzuka Circuit.\nCheck ESPN/F1
+  TV/local listings during race week for coverage.\nSource feed: https://a
+ pi.jolpi.ca/ergast/f1/2026.json
+LOCATION:Suzuka Circuit - Suzuka\, Japan
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260329T050000Z
+DTEND:20260329T073000Z
+URL:https://en.wikipedia.org/wiki/2026_Japanese_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:F1 Race: Japanese Grand Prix
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r4-practice-1@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Miami Grand Prix: Practice 1
+DESCRIPTION:Practice 1 for the Miami Grand Prix.\nCheck your local broadca
+ ster for live coverage and replays.\nSource feed: https://api.jolpi.ca/er
+ gast/f1/2026.json
+LOCATION:Miami International Autodrome - Miami\, USA
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260501T160000Z
+DTEND:20260501T170000Z
+URL:https://en.wikipedia.org/wiki/2026_Miami_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Miami Grand Prix: Practice 1
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r4-sprint-qualifying@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Miami Grand Prix: Sprint Qualifying
+DESCRIPTION:Sprint Qualifying for the Miami Grand Prix.\nCheck your local 
+ broadcaster for live coverage and replays.\nSource feed: https://api.jolp
+ i.ca/ergast/f1/2026.json
+LOCATION:Miami International Autodrome - Miami\, USA
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260501T203000Z
+DTEND:20260501T213000Z
+URL:https://en.wikipedia.org/wiki/2026_Miami_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Miami Grand Prix: Sprint Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r4-sprint@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Miami Grand Prix: Sprint
+DESCRIPTION:Sprint for the Miami Grand Prix.\nCheck your local broadcaster
+  for live coverage and replays.\nSource feed: https://api.jolpi.ca/ergast
+ /f1/2026.json
+LOCATION:Miami International Autodrome - Miami\, USA
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260502T160000Z
+DTEND:20260502T170000Z
+URL:https://en.wikipedia.org/wiki/2026_Miami_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Miami Grand Prix: Sprint
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r4-qualifying@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Miami Grand Prix: Qualifying
+DESCRIPTION:Qualifying for the Miami Grand Prix.\nCheck your local broadca
+ ster for live coverage and replays.\nSource feed: https://api.jolpi.ca/er
+ gast/f1/2026.json
+LOCATION:Miami International Autodrome - Miami\, USA
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260502T200000Z
+DTEND:20260502T213000Z
+URL:https://en.wikipedia.org/wiki/2026_Miami_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Miami Grand Prix: Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r4-race@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Race: Miami Grand Prix
+DESCRIPTION:Miami Grand Prix race day at Miami International Autodrome.\nC
+ heck ESPN/F1 TV/local listings during race week for coverage.\nSource fee
+ d: https://api.jolpi.ca/ergast/f1/2026.json
+LOCATION:Miami International Autodrome - Miami\, USA
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260503T200000Z
+DTEND:20260503T223000Z
+URL:https://en.wikipedia.org/wiki/2026_Miami_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:F1 Race: Miami Grand Prix
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r5-practice-1@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Canadian Grand Prix: Practice 1
+DESCRIPTION:Practice 1 for the Canadian Grand Prix.\nCheck your local broa
+ dcaster for live coverage and replays.\nSource feed: https://api.jolpi.ca
+ /ergast/f1/2026.json
+LOCATION:Circuit Gilles Villeneuve - Montreal\, Canada
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260522T163000Z
+DTEND:20260522T173000Z
+URL:https://en.wikipedia.org/wiki/2026_Canadian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Canadian Grand Prix: Practice 1
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r5-sprint-qualifying@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Canadian Grand Prix: Sprint Qualifying
+DESCRIPTION:Sprint Qualifying for the Canadian Grand Prix.\nCheck your loc
+ al broadcaster for live coverage and replays.\nSource feed: https://api.j
+ olpi.ca/ergast/f1/2026.json
+LOCATION:Circuit Gilles Villeneuve - Montreal\, Canada
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260522T203000Z
+DTEND:20260522T213000Z
+URL:https://en.wikipedia.org/wiki/2026_Canadian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Canadian Grand Prix: Sprint Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r5-sprint@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Canadian Grand Prix: Sprint
+DESCRIPTION:Sprint for the Canadian Grand Prix.\nCheck your local broadcas
+ ter for live coverage and replays.\nSource feed: https://api.jolpi.ca/erg
+ ast/f1/2026.json
+LOCATION:Circuit Gilles Villeneuve - Montreal\, Canada
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260523T160000Z
+DTEND:20260523T170000Z
+URL:https://en.wikipedia.org/wiki/2026_Canadian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Canadian Grand Prix: Sprint
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r5-qualifying@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Canadian Grand Prix: Qualifying
+DESCRIPTION:Qualifying for the Canadian Grand Prix.\nCheck your local broa
+ dcaster for live coverage and replays.\nSource feed: https://api.jolpi.ca
+ /ergast/f1/2026.json
+LOCATION:Circuit Gilles Villeneuve - Montreal\, Canada
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260523T200000Z
+DTEND:20260523T213000Z
+URL:https://en.wikipedia.org/wiki/2026_Canadian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Canadian Grand Prix: Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r5-race@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Race: Canadian Grand Prix
+DESCRIPTION:Canadian Grand Prix race day at Circuit Gilles Villeneuve.\nCh
+ eck ESPN/F1 TV/local listings during race week for coverage.\nSource feed
+ : https://api.jolpi.ca/ergast/f1/2026.json
+LOCATION:Circuit Gilles Villeneuve - Montreal\, Canada
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260524T200000Z
+DTEND:20260524T223000Z
+URL:https://en.wikipedia.org/wiki/2026_Canadian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:F1 Race: Canadian Grand Prix
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r6-practice-1@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Monaco Grand Prix: Practice 1
+DESCRIPTION:Practice 1 for the Monaco Grand Prix.\nCheck your local broadc
+ aster for live coverage and replays.\nSource feed: https://api.jolpi.ca/e
+ rgast/f1/2026.json
+LOCATION:Circuit de Monaco - Monte Carlo\, Monaco
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260605T113000Z
+DTEND:20260605T123000Z
+URL:https://en.wikipedia.org/wiki/2026_Monaco_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Monaco Grand Prix: Practice 1
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r6-practice-2@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Monaco Grand Prix: Practice 2
+DESCRIPTION:Practice 2 for the Monaco Grand Prix.\nCheck your local broadc
+ aster for live coverage and replays.\nSource feed: https://api.jolpi.ca/e
+ rgast/f1/2026.json
+LOCATION:Circuit de Monaco - Monte Carlo\, Monaco
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260605T150000Z
+DTEND:20260605T160000Z
+URL:https://en.wikipedia.org/wiki/2026_Monaco_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Monaco Grand Prix: Practice 2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r6-practice-3@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Monaco Grand Prix: Practice 3
+DESCRIPTION:Practice 3 for the Monaco Grand Prix.\nCheck your local broadc
+ aster for live coverage and replays.\nSource feed: https://api.jolpi.ca/e
+ rgast/f1/2026.json
+LOCATION:Circuit de Monaco - Monte Carlo\, Monaco
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260606T103000Z
+DTEND:20260606T113000Z
+URL:https://en.wikipedia.org/wiki/2026_Monaco_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Monaco Grand Prix: Practice 3
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r6-qualifying@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Monaco Grand Prix: Qualifying
+DESCRIPTION:Qualifying for the Monaco Grand Prix.\nCheck your local broadc
+ aster for live coverage and replays.\nSource feed: https://api.jolpi.ca/e
+ rgast/f1/2026.json
+LOCATION:Circuit de Monaco - Monte Carlo\, Monaco
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260606T140000Z
+DTEND:20260606T153000Z
+URL:https://en.wikipedia.org/wiki/2026_Monaco_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Monaco Grand Prix: Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r6-race@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Race: Monaco Grand Prix
+DESCRIPTION:Monaco Grand Prix race day at Circuit de Monaco.\nCheck ESPN/F
+ 1 TV/local listings during race week for coverage.\nSource feed: https://
+ api.jolpi.ca/ergast/f1/2026.json
+LOCATION:Circuit de Monaco - Monte Carlo\, Monaco
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260607T130000Z
+DTEND:20260607T153000Z
+URL:https://en.wikipedia.org/wiki/2026_Monaco_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:F1 Race: Monaco Grand Prix
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r7-practice-1@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Barcelona Grand Prix: Practice 1
+DESCRIPTION:Practice 1 for the Barcelona Grand Prix.\nCheck your local bro
+ adcaster for live coverage and replays.\nSource feed: https://api.jolpi.c
+ a/ergast/f1/2026.json
+LOCATION:Circuit de Barcelona-Catalunya - Barcelona\, Spain
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260612T113000Z
+DTEND:20260612T123000Z
+URL:https://en.wikipedia.org/wiki/2026_Barcelona-Catalunya
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Barcelona Grand Prix: Practice 1
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r7-practice-2@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Barcelona Grand Prix: Practice 2
+DESCRIPTION:Practice 2 for the Barcelona Grand Prix.\nCheck your local bro
+ adcaster for live coverage and replays.\nSource feed: https://api.jolpi.c
+ a/ergast/f1/2026.json
+LOCATION:Circuit de Barcelona-Catalunya - Barcelona\, Spain
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260612T150000Z
+DTEND:20260612T160000Z
+URL:https://en.wikipedia.org/wiki/2026_Barcelona-Catalunya
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Barcelona Grand Prix: Practice 2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r7-practice-3@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Barcelona Grand Prix: Practice 3
+DESCRIPTION:Practice 3 for the Barcelona Grand Prix.\nCheck your local bro
+ adcaster for live coverage and replays.\nSource feed: https://api.jolpi.c
+ a/ergast/f1/2026.json
+LOCATION:Circuit de Barcelona-Catalunya - Barcelona\, Spain
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260613T103000Z
+DTEND:20260613T113000Z
+URL:https://en.wikipedia.org/wiki/2026_Barcelona-Catalunya
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Barcelona Grand Prix: Practice 3
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r7-qualifying@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Barcelona Grand Prix: Qualifying
+DESCRIPTION:Qualifying for the Barcelona Grand Prix.\nCheck your local bro
+ adcaster for live coverage and replays.\nSource feed: https://api.jolpi.c
+ a/ergast/f1/2026.json
+LOCATION:Circuit de Barcelona-Catalunya - Barcelona\, Spain
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260613T140000Z
+DTEND:20260613T153000Z
+URL:https://en.wikipedia.org/wiki/2026_Barcelona-Catalunya
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Barcelona Grand Prix: Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r7-race@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Race: Barcelona Grand Prix
+DESCRIPTION:Barcelona Grand Prix race day at Circuit de Barcelona-Cataluny
+ a.\nCheck ESPN/F1 TV/local listings during race week for coverage.\nSourc
+ e feed: https://api.jolpi.ca/ergast/f1/2026.json
+LOCATION:Circuit de Barcelona-Catalunya - Barcelona\, Spain
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260614T130000Z
+DTEND:20260614T153000Z
+URL:https://en.wikipedia.org/wiki/2026_Barcelona-Catalunya
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:F1 Race: Barcelona Grand Prix
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r8-practice-1@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Austrian Grand Prix: Practice 1
+DESCRIPTION:Practice 1 for the Austrian Grand Prix.\nCheck your local broa
+ dcaster for live coverage and replays.\nSource feed: https://api.jolpi.ca
+ /ergast/f1/2026.json
+LOCATION:Red Bull Ring - Spielberg\, Austria
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260626T113000Z
+DTEND:20260626T123000Z
+URL:https://en.wikipedia.org/wiki/2026_Austrian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Austrian Grand Prix: Practice 1
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r8-practice-2@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Austrian Grand Prix: Practice 2
+DESCRIPTION:Practice 2 for the Austrian Grand Prix.\nCheck your local broa
+ dcaster for live coverage and replays.\nSource feed: https://api.jolpi.ca
+ /ergast/f1/2026.json
+LOCATION:Red Bull Ring - Spielberg\, Austria
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260626T150000Z
+DTEND:20260626T160000Z
+URL:https://en.wikipedia.org/wiki/2026_Austrian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Austrian Grand Prix: Practice 2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r8-practice-3@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Austrian Grand Prix: Practice 3
+DESCRIPTION:Practice 3 for the Austrian Grand Prix.\nCheck your local broa
+ dcaster for live coverage and replays.\nSource feed: https://api.jolpi.ca
+ /ergast/f1/2026.json
+LOCATION:Red Bull Ring - Spielberg\, Austria
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260627T103000Z
+DTEND:20260627T113000Z
+URL:https://en.wikipedia.org/wiki/2026_Austrian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Austrian Grand Prix: Practice 3
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r8-qualifying@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Austrian Grand Prix: Qualifying
+DESCRIPTION:Qualifying for the Austrian Grand Prix.\nCheck your local broa
+ dcaster for live coverage and replays.\nSource feed: https://api.jolpi.ca
+ /ergast/f1/2026.json
+LOCATION:Red Bull Ring - Spielberg\, Austria
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260627T140000Z
+DTEND:20260627T153000Z
+URL:https://en.wikipedia.org/wiki/2026_Austrian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Austrian Grand Prix: Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r8-race@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Race: Austrian Grand Prix
+DESCRIPTION:Austrian Grand Prix race day at Red Bull Ring.\nCheck ESPN/F1 
+ TV/local listings during race week for coverage.\nSource feed: https://ap
+ i.jolpi.ca/ergast/f1/2026.json
+LOCATION:Red Bull Ring - Spielberg\, Austria
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260628T130000Z
+DTEND:20260628T153000Z
+URL:https://en.wikipedia.org/wiki/2026_Austrian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:F1 Race: Austrian Grand Prix
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r9-practice-1@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 British Grand Prix: Practice 1
+DESCRIPTION:Practice 1 for the British Grand Prix.\nCheck your local broad
+ caster for live coverage and replays.\nSource feed: https://api.jolpi.ca/
+ ergast/f1/2026.json
+LOCATION:Silverstone Circuit - Silverstone\, UK
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260703T113000Z
+DTEND:20260703T123000Z
+URL:https://en.wikipedia.org/wiki/2026_British_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 British Grand Prix: Practice 1
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r9-sprint-qualifying@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 British Grand Prix: Sprint Qualifying
+DESCRIPTION:Sprint Qualifying for the British Grand Prix.\nCheck your loca
+ l broadcaster for live coverage and replays.\nSource feed: https://api.jo
+ lpi.ca/ergast/f1/2026.json
+LOCATION:Silverstone Circuit - Silverstone\, UK
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260703T153000Z
+DTEND:20260703T163000Z
+URL:https://en.wikipedia.org/wiki/2026_British_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 British Grand Prix: Sprint Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r9-sprint@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 British Grand Prix: Sprint
+DESCRIPTION:Sprint for the British Grand Prix.\nCheck your local broadcast
+ er for live coverage and replays.\nSource feed: https://api.jolpi.ca/erga
+ st/f1/2026.json
+LOCATION:Silverstone Circuit - Silverstone\, UK
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260704T110000Z
+DTEND:20260704T120000Z
+URL:https://en.wikipedia.org/wiki/2026_British_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 British Grand Prix: Sprint
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r9-qualifying@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 British Grand Prix: Qualifying
+DESCRIPTION:Qualifying for the British Grand Prix.\nCheck your local broad
+ caster for live coverage and replays.\nSource feed: https://api.jolpi.ca/
+ ergast/f1/2026.json
+LOCATION:Silverstone Circuit - Silverstone\, UK
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260704T150000Z
+DTEND:20260704T163000Z
+URL:https://en.wikipedia.org/wiki/2026_British_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 British Grand Prix: Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r9-race@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Race: British Grand Prix
+DESCRIPTION:British Grand Prix race day at Silverstone Circuit.\nCheck ESP
+ N/F1 TV/local listings during race week for coverage.\nSource feed: https
+ ://api.jolpi.ca/ergast/f1/2026.json
+LOCATION:Silverstone Circuit - Silverstone\, UK
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260705T140000Z
+DTEND:20260705T163000Z
+URL:https://en.wikipedia.org/wiki/2026_British_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:F1 Race: British Grand Prix
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r10-practice-1@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Belgian Grand Prix: Practice 1
+DESCRIPTION:Practice 1 for the Belgian Grand Prix.\nCheck your local broad
+ caster for live coverage and replays.\nSource feed: https://api.jolpi.ca/
+ ergast/f1/2026.json
+LOCATION:Circuit de Spa-Francorchamps - Spa\, Belgium
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260717T113000Z
+DTEND:20260717T123000Z
+URL:https://en.wikipedia.org/wiki/2026_Belgian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Belgian Grand Prix: Practice 1
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r10-practice-2@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Belgian Grand Prix: Practice 2
+DESCRIPTION:Practice 2 for the Belgian Grand Prix.\nCheck your local broad
+ caster for live coverage and replays.\nSource feed: https://api.jolpi.ca/
+ ergast/f1/2026.json
+LOCATION:Circuit de Spa-Francorchamps - Spa\, Belgium
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260717T150000Z
+DTEND:20260717T160000Z
+URL:https://en.wikipedia.org/wiki/2026_Belgian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Belgian Grand Prix: Practice 2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r10-practice-3@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Belgian Grand Prix: Practice 3
+DESCRIPTION:Practice 3 for the Belgian Grand Prix.\nCheck your local broad
+ caster for live coverage and replays.\nSource feed: https://api.jolpi.ca/
+ ergast/f1/2026.json
+LOCATION:Circuit de Spa-Francorchamps - Spa\, Belgium
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260718T103000Z
+DTEND:20260718T113000Z
+URL:https://en.wikipedia.org/wiki/2026_Belgian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Belgian Grand Prix: Practice 3
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r10-qualifying@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Belgian Grand Prix: Qualifying
+DESCRIPTION:Qualifying for the Belgian Grand Prix.\nCheck your local broad
+ caster for live coverage and replays.\nSource feed: https://api.jolpi.ca/
+ ergast/f1/2026.json
+LOCATION:Circuit de Spa-Francorchamps - Spa\, Belgium
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260718T140000Z
+DTEND:20260718T153000Z
+URL:https://en.wikipedia.org/wiki/2026_Belgian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Belgian Grand Prix: Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r10-race@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Race: Belgian Grand Prix
+DESCRIPTION:Belgian Grand Prix race day at Circuit de Spa-Francorchamps.\n
+ Check ESPN/F1 TV/local listings during race week for coverage.\nSource fe
+ ed: https://api.jolpi.ca/ergast/f1/2026.json
+LOCATION:Circuit de Spa-Francorchamps - Spa\, Belgium
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260719T130000Z
+DTEND:20260719T153000Z
+URL:https://en.wikipedia.org/wiki/2026_Belgian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:F1 Race: Belgian Grand Prix
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r11-practice-1@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Hungarian Grand Prix: Practice 1
+DESCRIPTION:Practice 1 for the Hungarian Grand Prix.\nCheck your local bro
+ adcaster for live coverage and replays.\nSource feed: https://api.jolpi.c
+ a/ergast/f1/2026.json
+LOCATION:Hungaroring - Budapest\, Hungary
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260724T113000Z
+DTEND:20260724T123000Z
+URL:https://en.wikipedia.org/wiki/2026_Hungarian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Hungarian Grand Prix: Practice 1
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r11-practice-2@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Hungarian Grand Prix: Practice 2
+DESCRIPTION:Practice 2 for the Hungarian Grand Prix.\nCheck your local bro
+ adcaster for live coverage and replays.\nSource feed: https://api.jolpi.c
+ a/ergast/f1/2026.json
+LOCATION:Hungaroring - Budapest\, Hungary
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260724T150000Z
+DTEND:20260724T160000Z
+URL:https://en.wikipedia.org/wiki/2026_Hungarian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Hungarian Grand Prix: Practice 2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r11-practice-3@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Hungarian Grand Prix: Practice 3
+DESCRIPTION:Practice 3 for the Hungarian Grand Prix.\nCheck your local bro
+ adcaster for live coverage and replays.\nSource feed: https://api.jolpi.c
+ a/ergast/f1/2026.json
+LOCATION:Hungaroring - Budapest\, Hungary
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260725T103000Z
+DTEND:20260725T113000Z
+URL:https://en.wikipedia.org/wiki/2026_Hungarian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Hungarian Grand Prix: Practice 3
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r11-qualifying@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Hungarian Grand Prix: Qualifying
+DESCRIPTION:Qualifying for the Hungarian Grand Prix.\nCheck your local bro
+ adcaster for live coverage and replays.\nSource feed: https://api.jolpi.c
+ a/ergast/f1/2026.json
+LOCATION:Hungaroring - Budapest\, Hungary
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260725T140000Z
+DTEND:20260725T153000Z
+URL:https://en.wikipedia.org/wiki/2026_Hungarian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Hungarian Grand Prix: Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r11-race@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Race: Hungarian Grand Prix
+DESCRIPTION:Hungarian Grand Prix race day at Hungaroring.\nCheck ESPN/F1 T
+ V/local listings during race week for coverage.\nSource feed: https://api
+ .jolpi.ca/ergast/f1/2026.json
+LOCATION:Hungaroring - Budapest\, Hungary
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260726T130000Z
+DTEND:20260726T153000Z
+URL:https://en.wikipedia.org/wiki/2026_Hungarian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:F1 Race: Hungarian Grand Prix
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r12-practice-1@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Dutch Grand Prix: Practice 1
+DESCRIPTION:Practice 1 for the Dutch Grand Prix.\nCheck your local broadca
+ ster for live coverage and replays.\nSource feed: https://api.jolpi.ca/er
+ gast/f1/2026.json
+LOCATION:Circuit Park Zandvoort - Zandvoort\, Netherlands
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260821T103000Z
+DTEND:20260821T113000Z
+URL:https://en.wikipedia.org/wiki/2026_Dutch_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Dutch Grand Prix: Practice 1
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r12-sprint-qualifying@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Dutch Grand Prix: Sprint Qualifying
+DESCRIPTION:Sprint Qualifying for the Dutch Grand Prix.\nCheck your local 
+ broadcaster for live coverage and replays.\nSource feed: https://api.jolp
+ i.ca/ergast/f1/2026.json
+LOCATION:Circuit Park Zandvoort - Zandvoort\, Netherlands
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260821T143000Z
+DTEND:20260821T153000Z
+URL:https://en.wikipedia.org/wiki/2026_Dutch_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Dutch Grand Prix: Sprint Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r12-sprint@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Dutch Grand Prix: Sprint
+DESCRIPTION:Sprint for the Dutch Grand Prix.\nCheck your local broadcaster
+  for live coverage and replays.\nSource feed: https://api.jolpi.ca/ergast
+ /f1/2026.json
+LOCATION:Circuit Park Zandvoort - Zandvoort\, Netherlands
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260822T100000Z
+DTEND:20260822T110000Z
+URL:https://en.wikipedia.org/wiki/2026_Dutch_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Dutch Grand Prix: Sprint
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r12-qualifying@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Dutch Grand Prix: Qualifying
+DESCRIPTION:Qualifying for the Dutch Grand Prix.\nCheck your local broadca
+ ster for live coverage and replays.\nSource feed: https://api.jolpi.ca/er
+ gast/f1/2026.json
+LOCATION:Circuit Park Zandvoort - Zandvoort\, Netherlands
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260822T140000Z
+DTEND:20260822T153000Z
+URL:https://en.wikipedia.org/wiki/2026_Dutch_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Dutch Grand Prix: Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r12-race@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Race: Dutch Grand Prix
+DESCRIPTION:Dutch Grand Prix race day at Circuit Park Zandvoort.\nCheck ES
+ PN/F1 TV/local listings during race week for coverage.\nSource feed: http
+ s://api.jolpi.ca/ergast/f1/2026.json
+LOCATION:Circuit Park Zandvoort - Zandvoort\, Netherlands
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260823T130000Z
+DTEND:20260823T153000Z
+URL:https://en.wikipedia.org/wiki/2026_Dutch_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:F1 Race: Dutch Grand Prix
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r13-practice-1@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Italian Grand Prix: Practice 1
+DESCRIPTION:Practice 1 for the Italian Grand Prix.\nCheck your local broad
+ caster for live coverage and replays.\nSource feed: https://api.jolpi.ca/
+ ergast/f1/2026.json
+LOCATION:Autodromo Nazionale di Monza - Monza\, Italy
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260904T103000Z
+DTEND:20260904T113000Z
+URL:https://en.wikipedia.org/wiki/2026_Italian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Italian Grand Prix: Practice 1
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r13-practice-2@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Italian Grand Prix: Practice 2
+DESCRIPTION:Practice 2 for the Italian Grand Prix.\nCheck your local broad
+ caster for live coverage and replays.\nSource feed: https://api.jolpi.ca/
+ ergast/f1/2026.json
+LOCATION:Autodromo Nazionale di Monza - Monza\, Italy
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260904T140000Z
+DTEND:20260904T150000Z
+URL:https://en.wikipedia.org/wiki/2026_Italian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Italian Grand Prix: Practice 2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r13-practice-3@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Italian Grand Prix: Practice 3
+DESCRIPTION:Practice 3 for the Italian Grand Prix.\nCheck your local broad
+ caster for live coverage and replays.\nSource feed: https://api.jolpi.ca/
+ ergast/f1/2026.json
+LOCATION:Autodromo Nazionale di Monza - Monza\, Italy
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260905T103000Z
+DTEND:20260905T113000Z
+URL:https://en.wikipedia.org/wiki/2026_Italian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Italian Grand Prix: Practice 3
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r13-qualifying@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Italian Grand Prix: Qualifying
+DESCRIPTION:Qualifying for the Italian Grand Prix.\nCheck your local broad
+ caster for live coverage and replays.\nSource feed: https://api.jolpi.ca/
+ ergast/f1/2026.json
+LOCATION:Autodromo Nazionale di Monza - Monza\, Italy
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260905T140000Z
+DTEND:20260905T153000Z
+URL:https://en.wikipedia.org/wiki/2026_Italian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Italian Grand Prix: Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r13-race@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Race: Italian Grand Prix
+DESCRIPTION:Italian Grand Prix race day at Autodromo Nazionale di Monza.\n
+ Check ESPN/F1 TV/local listings during race week for coverage.\nSource fe
+ ed: https://api.jolpi.ca/ergast/f1/2026.json
+LOCATION:Autodromo Nazionale di Monza - Monza\, Italy
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260906T130000Z
+DTEND:20260906T153000Z
+URL:https://en.wikipedia.org/wiki/2026_Italian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:F1 Race: Italian Grand Prix
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r14-practice-1@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Spanish Grand Prix: Practice 1
+DESCRIPTION:Practice 1 for the Spanish Grand Prix.\nCheck your local broad
+ caster for live coverage and replays.\nSource feed: https://api.jolpi.ca/
+ ergast/f1/2026.json
+LOCATION:Madring - Madrid\, Spain
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260911T113000Z
+DTEND:20260911T123000Z
+URL:https://en.wikipedia.org/wiki/2026_Spanish_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Spanish Grand Prix: Practice 1
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r14-practice-2@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Spanish Grand Prix: Practice 2
+DESCRIPTION:Practice 2 for the Spanish Grand Prix.\nCheck your local broad
+ caster for live coverage and replays.\nSource feed: https://api.jolpi.ca/
+ ergast/f1/2026.json
+LOCATION:Madring - Madrid\, Spain
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260911T150000Z
+DTEND:20260911T160000Z
+URL:https://en.wikipedia.org/wiki/2026_Spanish_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Spanish Grand Prix: Practice 2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r14-practice-3@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Spanish Grand Prix: Practice 3
+DESCRIPTION:Practice 3 for the Spanish Grand Prix.\nCheck your local broad
+ caster for live coverage and replays.\nSource feed: https://api.jolpi.ca/
+ ergast/f1/2026.json
+LOCATION:Madring - Madrid\, Spain
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260912T103000Z
+DTEND:20260912T113000Z
+URL:https://en.wikipedia.org/wiki/2026_Spanish_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Spanish Grand Prix: Practice 3
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r14-qualifying@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Spanish Grand Prix: Qualifying
+DESCRIPTION:Qualifying for the Spanish Grand Prix.\nCheck your local broad
+ caster for live coverage and replays.\nSource feed: https://api.jolpi.ca/
+ ergast/f1/2026.json
+LOCATION:Madring - Madrid\, Spain
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260912T140000Z
+DTEND:20260912T153000Z
+URL:https://en.wikipedia.org/wiki/2026_Spanish_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Spanish Grand Prix: Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r14-race@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Race: Spanish Grand Prix
+DESCRIPTION:Spanish Grand Prix race day at Madring.\nCheck ESPN/F1 TV/loca
+ l listings during race week for coverage.\nSource feed: https://api.jolpi
+ .ca/ergast/f1/2026.json
+LOCATION:Madring - Madrid\, Spain
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260913T130000Z
+DTEND:20260913T153000Z
+URL:https://en.wikipedia.org/wiki/2026_Spanish_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:F1 Race: Spanish Grand Prix
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r15-practice-1@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Azerbaijan Grand Prix: Practice 1
+DESCRIPTION:Practice 1 for the Azerbaijan Grand Prix.\nCheck your local br
+ oadcaster for live coverage and replays.\nSource feed: https://api.jolpi.
+ ca/ergast/f1/2026.json
+LOCATION:Baku City Circuit - Baku\, Azerbaijan
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260924T083000Z
+DTEND:20260924T093000Z
+URL:https://en.wikipedia.org/wiki/2026_Azerbaijan_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Azerbaijan Grand Prix: Practice 1
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r15-practice-2@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Azerbaijan Grand Prix: Practice 2
+DESCRIPTION:Practice 2 for the Azerbaijan Grand Prix.\nCheck your local br
+ oadcaster for live coverage and replays.\nSource feed: https://api.jolpi.
+ ca/ergast/f1/2026.json
+LOCATION:Baku City Circuit - Baku\, Azerbaijan
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260924T120000Z
+DTEND:20260924T130000Z
+URL:https://en.wikipedia.org/wiki/2026_Azerbaijan_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Azerbaijan Grand Prix: Practice 2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r15-practice-3@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Azerbaijan Grand Prix: Practice 3
+DESCRIPTION:Practice 3 for the Azerbaijan Grand Prix.\nCheck your local br
+ oadcaster for live coverage and replays.\nSource feed: https://api.jolpi.
+ ca/ergast/f1/2026.json
+LOCATION:Baku City Circuit - Baku\, Azerbaijan
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260925T083000Z
+DTEND:20260925T093000Z
+URL:https://en.wikipedia.org/wiki/2026_Azerbaijan_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Azerbaijan Grand Prix: Practice 3
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r15-qualifying@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Azerbaijan Grand Prix: Qualifying
+DESCRIPTION:Qualifying for the Azerbaijan Grand Prix.\nCheck your local br
+ oadcaster for live coverage and replays.\nSource feed: https://api.jolpi.
+ ca/ergast/f1/2026.json
+LOCATION:Baku City Circuit - Baku\, Azerbaijan
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260925T120000Z
+DTEND:20260925T133000Z
+URL:https://en.wikipedia.org/wiki/2026_Azerbaijan_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Azerbaijan Grand Prix: Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r15-race@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Race: Azerbaijan Grand Prix
+DESCRIPTION:Azerbaijan Grand Prix race day at Baku City Circuit.\nCheck ES
+ PN/F1 TV/local listings during race week for coverage.\nSource feed: http
+ s://api.jolpi.ca/ergast/f1/2026.json
+LOCATION:Baku City Circuit - Baku\, Azerbaijan
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260926T110000Z
+DTEND:20260926T133000Z
+URL:https://en.wikipedia.org/wiki/2026_Azerbaijan_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:F1 Race: Azerbaijan Grand Prix
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r16-practice-1@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Singapore Grand Prix: Practice 1
+DESCRIPTION:Practice 1 for the Singapore Grand Prix.\nCheck your local bro
+ adcaster for live coverage and replays.\nSource feed: https://api.jolpi.c
+ a/ergast/f1/2026.json
+LOCATION:Marina Bay Street Circuit - Marina Bay\, Singapore
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261009T083000Z
+DTEND:20261009T093000Z
+URL:https://en.wikipedia.org/wiki/2026_Singapore_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Singapore Grand Prix: Practice 1
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r16-sprint-qualifying@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Singapore Grand Prix: Sprint Qualifying
+DESCRIPTION:Sprint Qualifying for the Singapore Grand Prix.\nCheck your lo
+ cal broadcaster for live coverage and replays.\nSource feed: https://api.
+ jolpi.ca/ergast/f1/2026.json
+LOCATION:Marina Bay Street Circuit - Marina Bay\, Singapore
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261009T123000Z
+DTEND:20261009T133000Z
+URL:https://en.wikipedia.org/wiki/2026_Singapore_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Singapore Grand Prix: Sprint Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r16-sprint@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Singapore Grand Prix: Sprint
+DESCRIPTION:Sprint for the Singapore Grand Prix.\nCheck your local broadca
+ ster for live coverage and replays.\nSource feed: https://api.jolpi.ca/er
+ gast/f1/2026.json
+LOCATION:Marina Bay Street Circuit - Marina Bay\, Singapore
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261010T090000Z
+DTEND:20261010T100000Z
+URL:https://en.wikipedia.org/wiki/2026_Singapore_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Singapore Grand Prix: Sprint
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r16-qualifying@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Singapore Grand Prix: Qualifying
+DESCRIPTION:Qualifying for the Singapore Grand Prix.\nCheck your local bro
+ adcaster for live coverage and replays.\nSource feed: https://api.jolpi.c
+ a/ergast/f1/2026.json
+LOCATION:Marina Bay Street Circuit - Marina Bay\, Singapore
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261010T130000Z
+DTEND:20261010T143000Z
+URL:https://en.wikipedia.org/wiki/2026_Singapore_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Singapore Grand Prix: Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r16-race@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Race: Singapore Grand Prix
+DESCRIPTION:Singapore Grand Prix race day at Marina Bay Street Circuit.\nC
+ heck ESPN/F1 TV/local listings during race week for coverage.\nSource fee
+ d: https://api.jolpi.ca/ergast/f1/2026.json
+LOCATION:Marina Bay Street Circuit - Marina Bay\, Singapore
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261011T120000Z
+DTEND:20261011T143000Z
+URL:https://en.wikipedia.org/wiki/2026_Singapore_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:F1 Race: Singapore Grand Prix
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r17-practice-1@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 United States Grand Prix: Practice 1
+DESCRIPTION:Practice 1 for the United States Grand Prix.\nCheck your local
+  broadcaster for live coverage and replays.\nSource feed: https://api.jol
+ pi.ca/ergast/f1/2026.json
+LOCATION:Circuit of the Americas - Austin\, USA
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261023T173000Z
+DTEND:20261023T183000Z
+URL:https://en.wikipedia.org/wiki/2026_United_States_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 United States Grand Prix: Practice 1
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r17-practice-2@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 United States Grand Prix: Practice 2
+DESCRIPTION:Practice 2 for the United States Grand Prix.\nCheck your local
+  broadcaster for live coverage and replays.\nSource feed: https://api.jol
+ pi.ca/ergast/f1/2026.json
+LOCATION:Circuit of the Americas - Austin\, USA
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261023T210000Z
+DTEND:20261023T220000Z
+URL:https://en.wikipedia.org/wiki/2026_United_States_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 United States Grand Prix: Practice 2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r17-practice-3@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 United States Grand Prix: Practice 3
+DESCRIPTION:Practice 3 for the United States Grand Prix.\nCheck your local
+  broadcaster for live coverage and replays.\nSource feed: https://api.jol
+ pi.ca/ergast/f1/2026.json
+LOCATION:Circuit of the Americas - Austin\, USA
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261024T173000Z
+DTEND:20261024T183000Z
+URL:https://en.wikipedia.org/wiki/2026_United_States_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 United States Grand Prix: Practice 3
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r17-qualifying@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 United States Grand Prix: Qualifying
+DESCRIPTION:Qualifying for the United States Grand Prix.\nCheck your local
+  broadcaster for live coverage and replays.\nSource feed: https://api.jol
+ pi.ca/ergast/f1/2026.json
+LOCATION:Circuit of the Americas - Austin\, USA
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261024T210000Z
+DTEND:20261024T223000Z
+URL:https://en.wikipedia.org/wiki/2026_United_States_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 United States Grand Prix: Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r17-race@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Race: United States Grand Prix
+DESCRIPTION:United States Grand Prix race day at Circuit of the Americas.\
+ nCheck ESPN/F1 TV/local listings during race week for coverage.\nSource f
+ eed: https://api.jolpi.ca/ergast/f1/2026.json
+LOCATION:Circuit of the Americas - Austin\, USA
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261025T200000Z
+DTEND:20261025T223000Z
+URL:https://en.wikipedia.org/wiki/2026_United_States_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:F1 Race: United States Grand Prix
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r18-practice-1@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Mexico City Grand Prix: Practice 1
+DESCRIPTION:Practice 1 for the Mexico City Grand Prix.\nCheck your local b
+ roadcaster for live coverage and replays.\nSource feed: https://api.jolpi
+ .ca/ergast/f1/2026.json
+LOCATION:Autódromo Hermanos Rodríguez - Mexico City\, Mexico
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261030T183000Z
+DTEND:20261030T193000Z
+URL:https://en.wikipedia.org/wiki/2026_Mexico_City_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Mexico City Grand Prix: Practice 1
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r18-practice-2@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Mexico City Grand Prix: Practice 2
+DESCRIPTION:Practice 2 for the Mexico City Grand Prix.\nCheck your local b
+ roadcaster for live coverage and replays.\nSource feed: https://api.jolpi
+ .ca/ergast/f1/2026.json
+LOCATION:Autódromo Hermanos Rodríguez - Mexico City\, Mexico
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261030T220000Z
+DTEND:20261030T230000Z
+URL:https://en.wikipedia.org/wiki/2026_Mexico_City_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Mexico City Grand Prix: Practice 2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r18-practice-3@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Mexico City Grand Prix: Practice 3
+DESCRIPTION:Practice 3 for the Mexico City Grand Prix.\nCheck your local b
+ roadcaster for live coverage and replays.\nSource feed: https://api.jolpi
+ .ca/ergast/f1/2026.json
+LOCATION:Autódromo Hermanos Rodríguez - Mexico City\, Mexico
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261031T173000Z
+DTEND:20261031T183000Z
+URL:https://en.wikipedia.org/wiki/2026_Mexico_City_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Mexico City Grand Prix: Practice 3
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r18-qualifying@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Mexico City Grand Prix: Qualifying
+DESCRIPTION:Qualifying for the Mexico City Grand Prix.\nCheck your local b
+ roadcaster for live coverage and replays.\nSource feed: https://api.jolpi
+ .ca/ergast/f1/2026.json
+LOCATION:Autódromo Hermanos Rodríguez - Mexico City\, Mexico
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261031T210000Z
+DTEND:20261031T223000Z
+URL:https://en.wikipedia.org/wiki/2026_Mexico_City_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Mexico City Grand Prix: Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r18-race@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Race: Mexico City Grand Prix
+DESCRIPTION:Mexico City Grand Prix race day at Autódromo Hermanos Rodrígue
+ z.\nCheck ESPN/F1 TV/local listings during race week for coverage.\nSourc
+ e feed: https://api.jolpi.ca/ergast/f1/2026.json
+LOCATION:Autódromo Hermanos Rodríguez - Mexico City\, Mexico
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261101T200000Z
+DTEND:20261101T223000Z
+URL:https://en.wikipedia.org/wiki/2026_Mexico_City_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:F1 Race: Mexico City Grand Prix
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r19-practice-1@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Brazilian Grand Prix: Practice 1
+DESCRIPTION:Practice 1 for the Brazilian Grand Prix.\nCheck your local bro
+ adcaster for live coverage and replays.\nSource feed: https://api.jolpi.c
+ a/ergast/f1/2026.json
+LOCATION:Autódromo José Carlos Pace - São Paulo\, Brazil
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261106T153000Z
+DTEND:20261106T163000Z
+URL:https://en.wikipedia.org/wiki/2026_Brazilian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Brazilian Grand Prix: Practice 1
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r19-practice-2@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Brazilian Grand Prix: Practice 2
+DESCRIPTION:Practice 2 for the Brazilian Grand Prix.\nCheck your local bro
+ adcaster for live coverage and replays.\nSource feed: https://api.jolpi.c
+ a/ergast/f1/2026.json
+LOCATION:Autódromo José Carlos Pace - São Paulo\, Brazil
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261106T190000Z
+DTEND:20261106T200000Z
+URL:https://en.wikipedia.org/wiki/2026_Brazilian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Brazilian Grand Prix: Practice 2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r19-practice-3@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Brazilian Grand Prix: Practice 3
+DESCRIPTION:Practice 3 for the Brazilian Grand Prix.\nCheck your local bro
+ adcaster for live coverage and replays.\nSource feed: https://api.jolpi.c
+ a/ergast/f1/2026.json
+LOCATION:Autódromo José Carlos Pace - São Paulo\, Brazil
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261107T143000Z
+DTEND:20261107T153000Z
+URL:https://en.wikipedia.org/wiki/2026_Brazilian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Brazilian Grand Prix: Practice 3
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r19-qualifying@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Brazilian Grand Prix: Qualifying
+DESCRIPTION:Qualifying for the Brazilian Grand Prix.\nCheck your local bro
+ adcaster for live coverage and replays.\nSource feed: https://api.jolpi.c
+ a/ergast/f1/2026.json
+LOCATION:Autódromo José Carlos Pace - São Paulo\, Brazil
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261107T180000Z
+DTEND:20261107T193000Z
+URL:https://en.wikipedia.org/wiki/2026_Brazilian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Brazilian Grand Prix: Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r19-race@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Race: Brazilian Grand Prix
+DESCRIPTION:Brazilian Grand Prix race day at Autódromo José Carlos Pace.\n
+ Check ESPN/F1 TV/local listings during race week for coverage.\nSource fe
+ ed: https://api.jolpi.ca/ergast/f1/2026.json
+LOCATION:Autódromo José Carlos Pace - São Paulo\, Brazil
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261108T170000Z
+DTEND:20261108T193000Z
+URL:https://en.wikipedia.org/wiki/2026_Brazilian_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:F1 Race: Brazilian Grand Prix
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r20-practice-1@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Las Vegas Grand Prix: Practice 1
+DESCRIPTION:Practice 1 for the Las Vegas Grand Prix.\nCheck your local bro
+ adcaster for live coverage and replays.\nSource feed: https://api.jolpi.c
+ a/ergast/f1/2026.json
+LOCATION:Las Vegas Strip Street Circuit - Las Vegas\, USA
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261120T003000Z
+DTEND:20261120T013000Z
+URL:https://en.wikipedia.org/wiki/2026_Las_Vegas_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Las Vegas Grand Prix: Practice 1
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r20-practice-2@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Las Vegas Grand Prix: Practice 2
+DESCRIPTION:Practice 2 for the Las Vegas Grand Prix.\nCheck your local bro
+ adcaster for live coverage and replays.\nSource feed: https://api.jolpi.c
+ a/ergast/f1/2026.json
+LOCATION:Las Vegas Strip Street Circuit - Las Vegas\, USA
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261120T040000Z
+DTEND:20261120T050000Z
+URL:https://en.wikipedia.org/wiki/2026_Las_Vegas_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Las Vegas Grand Prix: Practice 2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r20-practice-3@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Las Vegas Grand Prix: Practice 3
+DESCRIPTION:Practice 3 for the Las Vegas Grand Prix.\nCheck your local bro
+ adcaster for live coverage and replays.\nSource feed: https://api.jolpi.c
+ a/ergast/f1/2026.json
+LOCATION:Las Vegas Strip Street Circuit - Las Vegas\, USA
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261121T003000Z
+DTEND:20261121T013000Z
+URL:https://en.wikipedia.org/wiki/2026_Las_Vegas_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Las Vegas Grand Prix: Practice 3
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r20-qualifying@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Las Vegas Grand Prix: Qualifying
+DESCRIPTION:Qualifying for the Las Vegas Grand Prix.\nCheck your local bro
+ adcaster for live coverage and replays.\nSource feed: https://api.jolpi.c
+ a/ergast/f1/2026.json
+LOCATION:Las Vegas Strip Street Circuit - Las Vegas\, USA
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261121T040000Z
+DTEND:20261121T053000Z
+URL:https://en.wikipedia.org/wiki/2026_Las_Vegas_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Las Vegas Grand Prix: Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r20-race@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Race: Las Vegas Grand Prix
+DESCRIPTION:Las Vegas Grand Prix race day at Las Vegas Strip Street Circui
+ t.\nCheck ESPN/F1 TV/local listings during race week for coverage.\nSourc
+ e feed: https://api.jolpi.ca/ergast/f1/2026.json
+LOCATION:Las Vegas Strip Street Circuit - Las Vegas\, USA
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261122T040000Z
+DTEND:20261122T063000Z
+URL:https://en.wikipedia.org/wiki/2026_Las_Vegas_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:F1 Race: Las Vegas Grand Prix
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r21-practice-1@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Qatar Grand Prix: Practice 1
+DESCRIPTION:Practice 1 for the Qatar Grand Prix.\nCheck your local broadca
+ ster for live coverage and replays.\nSource feed: https://api.jolpi.ca/er
+ gast/f1/2026.json
+LOCATION:Losail International Circuit - Lusail\, Qatar
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261127T133000Z
+DTEND:20261127T143000Z
+URL:https://en.wikipedia.org/wiki/2026_Qatar_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Qatar Grand Prix: Practice 1
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r21-practice-2@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Qatar Grand Prix: Practice 2
+DESCRIPTION:Practice 2 for the Qatar Grand Prix.\nCheck your local broadca
+ ster for live coverage and replays.\nSource feed: https://api.jolpi.ca/er
+ gast/f1/2026.json
+LOCATION:Losail International Circuit - Lusail\, Qatar
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261127T170000Z
+DTEND:20261127T180000Z
+URL:https://en.wikipedia.org/wiki/2026_Qatar_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Qatar Grand Prix: Practice 2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r21-practice-3@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Qatar Grand Prix: Practice 3
+DESCRIPTION:Practice 3 for the Qatar Grand Prix.\nCheck your local broadca
+ ster for live coverage and replays.\nSource feed: https://api.jolpi.ca/er
+ gast/f1/2026.json
+LOCATION:Losail International Circuit - Lusail\, Qatar
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261128T143000Z
+DTEND:20261128T153000Z
+URL:https://en.wikipedia.org/wiki/2026_Qatar_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Qatar Grand Prix: Practice 3
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r21-qualifying@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Qatar Grand Prix: Qualifying
+DESCRIPTION:Qualifying for the Qatar Grand Prix.\nCheck your local broadca
+ ster for live coverage and replays.\nSource feed: https://api.jolpi.ca/er
+ gast/f1/2026.json
+LOCATION:Losail International Circuit - Lusail\, Qatar
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261128T180000Z
+DTEND:20261128T193000Z
+URL:https://en.wikipedia.org/wiki/2026_Qatar_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Qatar Grand Prix: Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r21-race@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Race: Qatar Grand Prix
+DESCRIPTION:Qatar Grand Prix race day at Losail International Circuit.\nCh
+ eck ESPN/F1 TV/local listings during race week for coverage.\nSource feed
+ : https://api.jolpi.ca/ergast/f1/2026.json
+LOCATION:Losail International Circuit - Lusail\, Qatar
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261129T160000Z
+DTEND:20261129T183000Z
+URL:https://en.wikipedia.org/wiki/2026_Qatar_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:F1 Race: Qatar Grand Prix
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r22-practice-1@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Abu Dhabi Grand Prix: Practice 1
+DESCRIPTION:Practice 1 for the Abu Dhabi Grand Prix.\nCheck your local bro
+ adcaster for live coverage and replays.\nSource feed: https://api.jolpi.c
+ a/ergast/f1/2026.json
+LOCATION:Yas Marina Circuit - Abu Dhabi\, UAE
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261204T093000Z
+DTEND:20261204T103000Z
+URL:https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Abu Dhabi Grand Prix: Practice 1
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r22-practice-2@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Abu Dhabi Grand Prix: Practice 2
+DESCRIPTION:Practice 2 for the Abu Dhabi Grand Prix.\nCheck your local bro
+ adcaster for live coverage and replays.\nSource feed: https://api.jolpi.c
+ a/ergast/f1/2026.json
+LOCATION:Yas Marina Circuit - Abu Dhabi\, UAE
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261204T130000Z
+DTEND:20261204T140000Z
+URL:https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Abu Dhabi Grand Prix: Practice 2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r22-practice-3@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Abu Dhabi Grand Prix: Practice 3
+DESCRIPTION:Practice 3 for the Abu Dhabi Grand Prix.\nCheck your local bro
+ adcaster for live coverage and replays.\nSource feed: https://api.jolpi.c
+ a/ergast/f1/2026.json
+LOCATION:Yas Marina Circuit - Abu Dhabi\, UAE
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261205T103000Z
+DTEND:20261205T113000Z
+URL:https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Abu Dhabi Grand Prix: Practice 3
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r22-qualifying@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Abu Dhabi Grand Prix: Qualifying
+DESCRIPTION:Qualifying for the Abu Dhabi Grand Prix.\nCheck your local bro
+ adcaster for live coverage and replays.\nSource feed: https://api.jolpi.c
+ a/ergast/f1/2026.json
+LOCATION:Yas Marina Circuit - Abu Dhabi\, UAE
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261205T140000Z
+DTEND:20261205T153000Z
+URL:https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:F1 Abu Dhabi Grand Prix: Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-r22-race@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:F1 Race: Abu Dhabi Grand Prix
+DESCRIPTION:Abu Dhabi Grand Prix race day at Yas Marina Circuit.\nCheck ES
+ PN/F1 TV/local listings during race week for coverage.\nSource feed: http
+ s://api.jolpi.ca/ergast/f1/2026.json
+LOCATION:Yas Marina Circuit - Abu Dhabi\, UAE
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261206T130000Z
+DTEND:20261206T153000Z
+URL:https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:F1 Race: Abu Dhabi Grand Prix
+END:VALARM
+END:VEVENT
+END:VCALENDAR

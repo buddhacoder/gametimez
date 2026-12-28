@@ -1,0 +1,349 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+PRODID:-//GameTimez//Sports Calendars//EN
+X-WR-CALNAME:GameTimez - Miami Dolphins 2026
+X-WR-TIMEZONE:America/New_York
+X-WR-CALDESC:Miami Dolphins 2026 regular-season calendar with venue and reminder notes.
+BEGIN:VEVENT
+UID:dolphins-2026-401872928@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Dolphins: MIA @ LV
+DESCRIPTION:Miami Dolphins at Las Vegas Raiders.\nWeek 1 - Regular Season.
+ \nConfirm TV network and kickoff changes during game week.\nSource feed: 
+ https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/mia/sche
+ dule?season=2026
+LOCATION:Allegiant Stadium - Las Vegas\, NV
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260913T202500Z
+DTEND:20260913T235500Z
+URL:https://www.miamidolphins.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Dolphins: MIA @ LV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dolphins-2026-401872942@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Dolphins: MIA @ SF
+DESCRIPTION:Miami Dolphins at San Francisco 49ers.\nWeek 2 - Regular Seaso
+ n.\nConfirm TV network and kickoff changes during game week.\nSource feed
+ : https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/mia/sc
+ hedule?season=2026
+LOCATION:Levi's Stadium - Santa Clara\, CA
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260920T202500Z
+DTEND:20260920T235500Z
+URL:https://www.miamidolphins.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Dolphins: MIA @ SF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dolphins-2026-401872952@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Dolphins: KC @ MIA
+DESCRIPTION:Kansas City Chiefs at Miami Dolphins.\nWeek 3 - Regular Season
+ .\nConfirm TV network and kickoff changes during game week.\nSource feed:
+  https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/mia/sch
+ edule?season=2026
+LOCATION:Hard Rock Stadium - Miami Gardens\, FL
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20260927T170000Z
+DTEND:20260927T203000Z
+URL:https://www.miamidolphins.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Dolphins: KC @ MIA
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dolphins-2026-401872974@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Dolphins: MIA @ MIN
+DESCRIPTION:Miami Dolphins at Minnesota Vikings.\nWeek 4 - Regular Season.
+ \nConfirm TV network and kickoff changes during game week.\nSource feed: 
+ https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/mia/sche
+ dule?season=2026
+LOCATION:U.S. Bank Stadium - Minneapolis\, MN
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261004T200500Z
+DTEND:20261004T233500Z
+URL:https://www.miamidolphins.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Dolphins: MIA @ MIN
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dolphins-2026-401872982@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Dolphins: CIN @ MIA
+DESCRIPTION:Cincinnati Bengals at Miami Dolphins.\nWeek 5 - Regular Season
+ .\nConfirm TV network and kickoff changes during game week.\nSource feed:
+  https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/mia/sch
+ edule?season=2026
+LOCATION:Hard Rock Stadium - Miami Gardens\, FL
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261011T170000Z
+DTEND:20261011T203000Z
+URL:https://www.miamidolphins.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Dolphins: CIN @ MIA
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dolphins-2026-401873015@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Dolphins: MIA @ NYJ
+DESCRIPTION:Miami Dolphins at New York Jets.\nWeek 7 - Regular Season.\nCo
+ nfirm TV network and kickoff changes during game week.\nSource feed: http
+ s://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/mia/schedule
+ ?season=2026
+LOCATION:MetLife Stadium - East Rutherford\, NJ
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261025T170000Z
+DTEND:20261025T203000Z
+URL:https://www.miamidolphins.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Dolphins: MIA @ NYJ
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dolphins-2026-401873034@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Dolphins: NE @ MIA
+DESCRIPTION:New England Patriots at Miami Dolphins.\nWeek 8 - Regular Seas
+ on.\nConfirm TV network and kickoff changes during game week.\nSource fee
+ d: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/mia/s
+ chedule?season=2026
+LOCATION:Hard Rock Stadium - Miami Gardens\, FL
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261101T212500Z
+DTEND:20261102T005500Z
+URL:https://www.miamidolphins.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Dolphins: NE @ MIA
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dolphins-2026-401873042@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Dolphins: DET @ MIA
+DESCRIPTION:Detroit Lions at Miami Dolphins.\nWeek 9 - Regular Season.\nCo
+ nfirm TV network and kickoff changes during game week.\nSource feed: http
+ s://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/mia/schedule
+ ?season=2026
+LOCATION:Hard Rock Stadium - Miami Gardens\, FL
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261108T180000Z
+DTEND:20261108T213000Z
+URL:https://www.miamidolphins.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Dolphins: DET @ MIA
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dolphins-2026-401873059@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Dolphins: MIA @ IND
+DESCRIPTION:Miami Dolphins at Indianapolis Colts.\nWeek 10 - Regular Seaso
+ n.\nConfirm TV network and kickoff changes during game week.\nSource feed
+ : https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/mia/sc
+ hedule?season=2026
+LOCATION:Lucas Oil Stadium - Indianapolis\, IN
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261115T180000Z
+DTEND:20261115T213000Z
+URL:https://www.miamidolphins.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Dolphins: MIA @ IND
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dolphins-2026-401873070@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Dolphins: MIA @ BUF
+DESCRIPTION:Miami Dolphins at Buffalo Bills.\nWeek 11 - Regular Season.\nC
+ onfirm TV network and kickoff changes during game week.\nSource feed: htt
+ ps://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/mia/schedul
+ e?season=2026
+LOCATION:Highmark Stadium - Orchard Park\, NY
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261122T180000Z
+DTEND:20261122T213000Z
+URL:https://www.miamidolphins.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Dolphins: MIA @ BUF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dolphins-2026-401873089@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Dolphins: NYJ @ MIA
+DESCRIPTION:New York Jets at Miami Dolphins.\nWeek 12 - Regular Season.\nC
+ onfirm TV network and kickoff changes during game week.\nSource feed: htt
+ ps://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/mia/schedul
+ e?season=2026
+LOCATION:Hard Rock Stadium - Miami Gardens\, FL
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261129T180000Z
+DTEND:20261129T213000Z
+URL:https://www.miamidolphins.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Dolphins: NYJ @ MIA
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dolphins-2026-401873103@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Dolphins: MIA @ DEN
+DESCRIPTION:Miami Dolphins at Denver Broncos.\nWeek 13 - Regular Season.\n
+ Confirm TV network and kickoff changes during game week.\nSource feed: ht
+ tps://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/mia/schedu
+ le?season=2026
+LOCATION:Empower Field at Mile High - Denver\, CO
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261206T210500Z
+DTEND:20261207T003500Z
+URL:https://www.miamidolphins.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Dolphins: MIA @ DEN
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dolphins-2026-401873111@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Dolphins: CHI @ MIA
+DESCRIPTION:Chicago Bears at Miami Dolphins.\nWeek 14 - Regular Season.\nC
+ onfirm TV network and kickoff changes during game week.\nSource feed: htt
+ ps://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/mia/schedul
+ e?season=2026
+LOCATION:Hard Rock Stadium - Miami Gardens\, FL
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261213T180000Z
+DTEND:20261213T213000Z
+URL:https://www.miamidolphins.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Dolphins: CHI @ MIA
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dolphins-2026-401873133@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Dolphins: MIA @ GB
+DESCRIPTION:Miami Dolphins at Green Bay Packers.\nWeek 15 - Regular Season
+ .\nConfirm TV network and kickoff changes during game week.\nSource feed:
+  https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/mia/sch
+ edule?season=2026
+LOCATION:Lambeau Field - Green Bay\, WI
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261220T180000Z
+DTEND:20261220T213000Z
+URL:https://www.miamidolphins.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Dolphins: MIA @ GB
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dolphins-2026-401873150@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Dolphins: LAC @ MIA
+DESCRIPTION:Los Angeles Chargers at Miami Dolphins.\nWeek 16 - Regular Sea
+ son.\nConfirm TV network and kickoff changes during game week.\nSource fe
+ ed: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/mia/
+ schedule?season=2026
+LOCATION:Hard Rock Stadium - Miami Gardens\, FL
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20261227T180000Z
+DTEND:20261227T213000Z
+URL:https://www.miamidolphins.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Dolphins: LAC @ MIA
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dolphins-2026-401873161@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Dolphins: BUF @ MIA
+DESCRIPTION:Buffalo Bills at Miami Dolphins.\nWeek 17 - Regular Season.\nC
+ onfirm TV network and kickoff changes during game week.\nSource feed: htt
+ ps://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/mia/schedul
+ e?season=2026
+LOCATION:Hard Rock Stadium - Miami Gardens\, FL
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20270103T180000Z
+DTEND:20270103T213000Z
+URL:https://www.miamidolphins.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Dolphins: BUF @ MIA
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dolphins-2026-401873180@gametimez.local
+DTSTAMP:20260516T091518Z
+SUMMARY:Dolphins: MIA @ NE
+DESCRIPTION:Miami Dolphins at New England Patriots.\nWeek 18 - Regular Sea
+ son.\nConfirm TV network and kickoff changes during game week.\nSource fe
+ ed: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/mia/
+ schedule?season=2026
+LOCATION:Gillette Stadium - Foxborough\, MA
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTART:20270110T050000Z
+DTEND:20270110T083000Z
+URL:https://www.miamidolphins.com/schedule/
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:Dolphins: MIA @ NE
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Pickleball">
+  <defs>
+    <radialGradient id="g" cx="34%" cy="26%" r="72%">
+      <stop offset="0" stop-color="#fff48a"/>
+      <stop offset="0.52" stop-color="#ffcf1f"/>
+      <stop offset="1" stop-color="#c99300"/>
+    </radialGradient>
+  </defs>
+  <circle cx="80" cy="80" r="70" fill="url(#g)" stroke="#101522" stroke-width="6"/>
+  <g fill="#101522" opacity="0.28">
+    <circle cx="54" cy="48" r="8"/>
+    <circle cx="85" cy="38" r="7"/>
+    <circle cx="112" cy="56" r="8"/>
+    <circle cx="45" cy="82" r="7"/>
+    <circle cx="78" cy="76" r="8"/>
+    <circle cx="113" cy="91" r="7"/>
+    <circle cx="59" cy="116" r="8"/>
+    <circle cx="94" cy="121" r="7"/>
+  </g>
+  <circle cx="58" cy="42" r="12" fill="#ffffff" opacity="0.55"/>
+</svg>

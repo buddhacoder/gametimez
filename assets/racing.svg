@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 140" role="img" aria-label="Racing flag">
+  <path d="M24 128V16" stroke="#f8fafc" stroke-width="9" stroke-linecap="round"/>
+  <path d="M31 20c42-22 78 20 126-2v76c-48 22-84-20-126 2V20Z" fill="#f8fafc" stroke="#101522" stroke-width="5" stroke-linejoin="round"/>
+  <g>
+    <path d="M31 20h126v76H31z" fill="none"/>
+    <rect x="36" y="23" width="24" height="18" fill="#101522"/>
+    <rect x="84" y="23" width="24" height="18" fill="#101522"/>
+    <rect x="132" y="23" width="20" height="18" fill="#101522"/>
+    <rect x="60" y="41" width="24" height="18" fill="#101522"/>
+    <rect x="108" y="41" width="24" height="18" fill="#101522"/>
+    <rect x="36" y="59" width="24" height="18" fill="#101522"/>
+    <rect x="84" y="59" width="24" height="18" fill="#101522"/>
+    <rect x="132" y="59" width="20" height="18" fill="#101522"/>
+    <rect x="60" y="77" width="24" height="16" fill="#101522"/>
+    <rect x="108" y="77" width="24" height="16" fill="#101522"/>
+  </g>
+  <path d="M31 20c42-22 78 20 126-2" fill="none" stroke="#ff2d55" stroke-width="4"/>
+</svg>
