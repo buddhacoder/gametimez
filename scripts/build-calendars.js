@@ -145,7 +145,7 @@ function venueText(venue) {
 }
 
 async function buildWorldCup() {
-  const url = "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=20260611-20260719&limit=200";
+  const url = "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=2026&limit=200";
   const data = await (await fetch(url)).json();
   const events = (data.events || []).map((event) => {
     const { competition, venue } = competitionInfo(event);
